@@ -5,6 +5,7 @@ Musik-Partyspiel: Lied hören, Jahr, Interpret und Titel raten, Punkte sammeln.
 
 - `hit/`: Fertige Webversion mit QR-Code. Sie läuft unter morningshow2grow.eu/hit. Zum Veröffentlichen den Ordner in das Projekt der Webseite kopieren.
 - `bau/mk.py`: Erzeugt `hit/index.html`. Stile und gemeinsame Funktionen kommen aus `claude-version/page.html`. Änderungen an der Webversion hier machen, nicht in `hit/index.html`.
+- `bau/laender.txt`: Herkunftsländer. `bau/laender.py` trägt sie in `hit/songs.json` ein, nach jedem Lauf von `katalog/final.py` ausführen.
 - `bau/hinweise.txt`: Ereignisse je Jahr für die Hinweise im Spiel, mit `|` getrennt.
 - `claude-version/`: Erste Version als Claude-Artifact, ein Handy geht herum. `build.py` setzt die Lieder in `page.html` ein, `ids.py` sucht die YouTube-Links.
 - `katalog/`: Liederliste erweitern. `get.py it` und `get.py dz` laden die Lieder je Interpret von Apple und Deezer, `pick.py` macht Vorschläge, `wahl.txt` enthält die Auswahl mit geprüften Jahren, `final.py` schreibt `hit/songs.json`.
