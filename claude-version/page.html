@@ -84,7 +84,7 @@ const GK=['ph','P','cur','pos','gi','show','G','R','log','msg'];
 const snap=()=>{const o={};for(const k of GK)o[k]=S[k];o.dl=id(S.deck[0]);S.hist.push(JSON.stringify(o));if(S.hist.length>25)S.hist.shift()};
 const nm=s=>s.toLowerCase().replace(/ß/g,'ss').replace(/\(.*?\)/g,m=>s.trim().startsWith('(')?m:'').normalize('NFKD').replace(/[^a-z0-9]/g,'');
 const lev=(a,b)=>{let r=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const n=[i];for(let j=1;j<=b.length;j++)n[j]=Math.min(r[j]+1,n[j-1]+1,r[j-1]+(a[i-1]===b[j-1]?0:1));r=n}return r[b.length]};
-const hit=(g,w)=>{g=nm(g);const one=x=>{x=nm(x);return x.length>0&&(lev(g,x)<=Math.floor(x.length/4)||g.length>=4&&x.includes(g)||x.length>=4&&g.includes(x))};return g.length>0&&[w,...w.split(' & ')].some(one)};
+const hit=(g,w)=>{g=nm(g);const one=x=>{x=nm(x);return x.length>0&&(lev(g,x)<=Math.floor(x.length/4)||g.length>=4&&x.includes(g)||x.length>=4&&g.includes(x))};const um=s=>s.replace(/ä/gi,'ae').replace(/ö/gi,'oe').replace(/ü/gi,'ue'),sy=s=>s.replace(/!(?=\w)/g,'i').replace(/\$/g,'s');return g.length>0&&[w,um(w),sy(w),...w.split(' & ')].some(one)};
 const yp=y=>y?Math.max(0,5-Math.abs(y-song().y)):0,gp=g=>yp(+g.y)+(g.ba?2:0)+(g.bt?2:0);
 const off=y=>{const d=y-song().y,n=Math.abs(d);return !y?'Kein Jahr getippt':!d?'Genau getroffen!':n+(n===1?' Jahr':' Jahre')+(d<0?' zu früh':' zu spät')};
 const seg=(k,o)=>`<div class="seg">${o.map(([v,t])=>`<button data-a="set" data-k="${k}" data-v="${v}" aria-pressed="${String(S[k])===String(v)}">${t}</button>`).join('')}</div>`;
