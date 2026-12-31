@@ -1,6 +1,6 @@
 {
   "name": "hit-jahrgang",
   "private": true,
-  "scripts": {"build": "python3 bau/mk.py", "test": "node tests/qr-version.js"},
+  "scripts": {"build": "python3 bau/mk.py", "test": "node tests/qr-version.js && node tests/qr-countdown.js"},
   "devDependencies": {"peer": "1.0.2", "peerjs": "1.5.5", "qrcode-generator": "2.0.4"}
 }

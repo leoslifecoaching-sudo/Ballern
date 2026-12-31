@@ -9,6 +9,7 @@ Musik-Partyspiel: Lied hören, Jahr, Interpret und Titel raten, Punkte sammeln.
 - `bau/hinweise.txt`: Ereignisse je Jahr für die Hinweise im Spiel, mit `|` getrennt.
 - `claude-version/`: Erste Version als Claude-Artifact, ein Handy geht herum. `build.py` setzt die Lieder in `page.html` ein, `ids.py` sucht die YouTube-Links.
 - `katalog/`: Liederliste erweitern. `get.py it` und `get.py dz` laden die Lieder je Interpret von Apple und Deezer, `pick.py` macht Vorschläge, `wahl.txt` enthält die Auswahl mit geprüften Jahren, `final.py` schreibt `hit/songs.json`.
+- `katalog/mehr.txt` und `mehr.py`: einzeln ausgesuchte Lieder mit Jahr und Land. `mehr.py hol 0 1` sucht sie bei Apple, `mehr.py bau ja` hängt sie an `hit/songs.json` an.
 - `tests/`: Automatische Durchläufe mit Playwright. Einmal `npm install`, dann `npm test`. Playwright muss installiert sein.
 
 Die Schriften liegen auf der Webseite unter `/fonts/`.
