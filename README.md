@@ -13,3 +13,11 @@ Musik-Partyspiel: Lied hören, Jahr, Interpret und Titel raten, Punkte sammeln.
 - `tests/`: Automatische Durchläufe mit Playwright. Einmal `npm install`, dann `npm test`. Playwright muss installiert sein.
 
 Die Schriften liegen auf der Webseite unter `/fonts/`.
+
+# Denker-Quiz
+
+Quiz zum Alleinspielen: Zitate, Denker, Geschichte, Wissen, Mythen, Jahre schätzen. Läuft unter morningshow2grow.eu/denker.
+
+- `denker/`: die fertige App (`index.html` direkt bearbeiten). `sw.js` macht sie offline nutzbar.
+- `bau/fragen.py`: alle Fragen mit Erklärung und Quelle. Nach Änderungen ausführen, es schreibt `denker/fragen.json`. Zahlen als Quelle stehen in `bau/quellen.json`.
+- Test: `node tests/denker.js 1` (Ablauf) und `node tests/denker.js 2` (jede Frage einmal).
