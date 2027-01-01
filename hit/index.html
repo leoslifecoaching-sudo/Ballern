@@ -414,4 +414,4 @@ const local_=raw=>{let s=' '+raw.toLowerCase()+' ',found=false;const no={gen:[],
  fetch('songs.json').then(r=>r.json()).then(l=>{SONGS=l.filter(s=>!(s.h<0)).map(s=>S.fix?.[key(s)]?{...s,y:S.fix[key(s)]}:s);soft()}).catch(()=>{note='Die Liederliste konnte nicht geladen werden. Seite neu laden.';draw()});
 }
 }
-</script></body></html>
+</script><script src="neu.js"></script></body></html>

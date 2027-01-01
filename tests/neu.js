@@ -1,0 +1,15 @@
+/* Aktualisieren: Ziehen, Knopf, Hinweis auf neue Version. node tests/neu.js WEBSITE-ORDNER */
+const W=process.argv[2],{chromium}=require('playwright'),fs=require('fs'),http=require('http'),bad=[],er=[];let stand=null,tot=false;
+http.createServer((q,r)=>{let u=q.url.split('?')[0].replace(/\/$/,'/index.html');if(tot){return q.socket.destroy()}fs.readFile(W+u,(e,d)=>{if(u.endsWith('stand.txt')&&stand)d=stand;r.writeHead(e?404:200,{'cache-control':'max-age=600','content-type':{html:'text/html',js:'text/javascript',svg:'image/svg+xml',json:'application/json'}[u.split('.').pop()]||'application/octet-stream'});r.end(d)})}).listen(9346);
+(async()=>{const b=await chromium.launch(),U='http://localhost:9346/hustlebro/',mk=async app=>{const c=await b.newContext({viewport:{width:360,height:700},hasTouch:true,serviceWorkers:'block'});await c.route('https://ntfy.sh/**',r=>r.abort());if(app)await c.addInitScript(()=>Object.defineProperty(navigator,'standalone',{value:true}));const p=await c.newPage();p.setDefaultTimeout(8000);p.on('pageerror',e=>er.push(e.message));p.cdp=await c.newCDPSession(p);return p};
+const zieh=async(p,bis,los=true)=>{const t=(type,y)=>p.cdp.send('Input.dispatchTouchEvent',{type,touchPoints:type==='touchEnd'?[]:[{x:20,y}]});await t('touchStart',200);for(let y=210;y<=200+bis;y+=20)await t('touchMove',y);if(los)await t('touchEnd')};
+const neu=async(p,f,w)=>{await p.evaluate(()=>window.alt=1);await f();await p.waitForFunction(()=>!window.alt&&document.readyState==='complete').catch(()=>bad.push('lädt nicht neu: '+w))};
+const p=await mk(true);
+for(const u of['','denker/','hit/']){await p.goto(U+u);await p.waitForTimeout(500);await neu(p,()=>zieh(p,180),u);await p.waitForTimeout(300);await p.evaluate(()=>window.alt=1);await zieh(p,60);await p.waitForTimeout(500);if(!await p.evaluate(()=>window.alt))bad.push('kurzer Zug lädt '+u)}
+await p.goto(U);await zieh(p,180,false);await p.waitForTimeout(200);await p.screenshot({path:'ne1.shot.png'});await p.cdp.send('Input.dispatchTouchEvent',{type:'touchCancel',touchPoints:[]});
+if(!/Version vom \d\d\./.test(await p.innerText('main')))bad.push('Version fehlt');await neu(p,()=>p.click('#ak'),'Knopf Menü');await p.goto(U+'denker/');await p.click('nav [data-v=punkte]');await neu(p,()=>p.click('[data-neu]'),'Knopf Quiz');
+/* Mitten in der Frage nicht */
+await p.waitForSelector('main h2, main h3');await p.evaluate(()=>{neu_=1;neu('mix')}).catch(()=>{});await p.evaluate(()=>window.alt=1);await zieh(p,180);await p.waitForTimeout(700);if(!await p.evaluate(()=>window.alt))bad.push('lädt in der Frage');
+stand='anders|x';await p.goto(U);await p.waitForSelector('#zieh.neu');await p.waitForTimeout(400);await p.screenshot({path:'ne2.shot.png'});stand=null;await neu(p,()=>p.click('#zieh'),'Hinweis');await p.waitForTimeout(500);if(await p.locator('#zieh.neu').count())bad.push('Hinweis bleibt');
+tot=true;await zieh(p,180);await p.waitForSelector('text=Kein Internet').catch(()=>bad.push('offline'));
+console.log({bad,er});process.exit(bad.length||er.length?1:0)})().catch(e=>{console.log(e,bad,er);process.exit(1)});
