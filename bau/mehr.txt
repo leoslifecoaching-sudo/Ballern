@@ -902,3 +902,258 @@ j|s|Usain Bolt läuft 100 Meter in 9,58 Sekunden.|2009|Im Berliner Olympiastadio
 j||Die Reaktorkatastrophe von Fukushima.|2011|Deutschland beschloss danach den Atomausstieg.|Nuklearkatastrophe_von_Fukushima
 j|s|Am CERN wird das Higgs-Teilchen gemeldet.|2012|Peter Higgs hatte es 1964 vorhergesagt.|Higgs-Boson
 j||Deutschland gewinnt in Rio die Fußball-WM.|2014|Mario Götze traf in der 113. Minute.|Fußball-Weltmeisterschaft_2014
+h||Welche Firma brachte 2007 das erste iPhone heraus?|Apple|Nokia|Samsung|BlackBerry|Steve Jobs stellte es in San Francisco vor.|iPhone
+h||Wie heißt die Kryptowährung, die 2009 als erste startete?|Bitcoin|Ethereum|Dogecoin|Litecoin|Wer hinter dem Namen Satoshi Nakamoto steckt, ist nicht geklärt.|Bitcoin
+h|s|Unter welchem Namen wurde 2008 das Konzept von Bitcoin veröffentlicht?|Satoshi Nakamoto|Vitalik Buterin|Hal Finney|Craig Wright|Der Name ist ein Pseudonym.|Satoshi_Nakamoto
+h||Welche Firma hat ChatGPT entwickelt?|OpenAI|Google|Meta|Microsoft|ChatGPT ging im November 2022 online.|ChatGPT
+h||Aus welchem Land kommt die Firma hinter TikTok, ByteDance?|China|USA|Südkorea|Japan|In China heißt die App Douyin.|TikTok
+h||Welche App kaufte Facebook 2014 für rund 19 Milliarden Dollar?|WhatsApp|Instagram|Snapchat|Twitter|Gegründet wurde sie von Jan Koum und Brian Acton.|WhatsApp
+h||Welche Foto-App kaufte Facebook 2012 für rund eine Milliarde Dollar?|Instagram|Snapchat|Flickr|Pinterest|Die App war da erst anderthalb Jahre alt.|Instagram
+h||Wer kaufte 2022 Twitter für rund 44 Milliarden Dollar?|Elon Musk|Jeff Bezos|Mark Zuckerberg|Bill Gates|2023 wurde Twitter in X umbenannt.|Twitter
+h||Wie heißt Twitter seit 2023?|X|Threads|Meta|Bluesky|Der blaue Vogel verschwand.|Twitter
+h||Wie nennt sich der Mutterkonzern von Facebook seit 2021?|Meta|Alphabet|X Corp|Horizon|Der Name spielt auf das „Metaversum“ an.|Meta_Platforms
+h|s|Wie heißt der Mutterkonzern von Google seit 2015?|Alphabet|Meta|Omega|Matrix|Gründer sind Larry Page und Sergey Brin.|Alphabet_Inc.
+h||Wer gründete 2010 mit Mike Krieger die App Instagram?|Kevin Systrom|Evan Spiegel|Jack Dorsey|Jan Koum|Zwei Jahre später kaufte Facebook die App.|Instagram
+h||In welchem Land wurde der Musikdienst Spotify gegründet?|Schweden|USA|Deutschland|Finnland|Daniel Ek und Martin Lorentzon gründeten ihn 2006 in Stockholm.|Spotify
+h||Womit fing Netflix in den 1990er-Jahren an?|Mit dem Verleih von DVDs per Post|Mit Kinos|Mit Videospielen|Mit Kabelfernsehen|Das Streaming kam erst 2007 dazu.|Netflix
+h||Welche Serie machte Netflix 2013 mit Kevin Spacey als eigene Produktion bekannt?|House of Cards|Breaking Bad|Mad Men|Homeland|Spacey spielt den Politiker Frank Underwood.|House_of_Cards
+h||Welche südkoreanische Serie wurde 2021 ein Welterfolg bei Netflix?|Squid Game|Parasite|Kingdom|Hellbound|Hochverschuldete Menschen spielen Kinderspiele um ihr Leben.|Squid_Game
+h||Wie hieß das erste YouTube-Video von 2005?|Me at the zoo|Hello World|Charlie Bit My Finger|Evolution of Dance|Mitgründer Jawed Karim steht darin vor Elefanten.|Me_at_the_zoo
+h||Welches Musikvideo knackte 2012 als erstes eine Milliarde Aufrufe bei YouTube?|Gangnam Style|Despacito|Baby|Waka Waka|Der Sänger Psy kommt aus Südkorea.|Gangnam_Style
+h|s|Was ist Gangnam in „Gangnam Style“?|Ein Stadtteil von Seoul|Ein Tanz|Ein Pferd|Ein Modelabel|Das Viertel gilt als reich und schick.|Gangnam_Style
+h||Wer enthüllte 2013 die Massenüberwachung durch den US-Geheimdienst NSA?|Edward Snowden|Julian Assange|Chelsea Manning|Daniel Ellsberg|Snowden bekam Zuflucht in Russland.|Edward_Snowden
+h||Wer gründete 2006 die Plattform WikiLeaks?|Julian Assange|Edward Snowden|Glenn Greenwald|Aaron Swartz|Assange lebte fast sieben Jahre in der Botschaft von Ecuador in London.|Julian_Assange
+h||Welche deutsche Firma entwickelte mit Pfizer einen Impfstoff gegen Corona?|Biontech|CureVac|Bayer|Merck|Der Firmensitz liegt in Mainz, An der Goldgrube.|Biontech
+h||Wer gründete mit Uğur Şahin die Firma Biontech?|Özlem Türeci|Katalin Karikó|Marylyn Addo|Melanie Brinkmann|Christoph Huber war auch dabei.|Biontech
+h||In welcher chinesischen Stadt wurde das Coronavirus Ende 2019 zuerst bekannt?|Wuhan|Shanghai|Peking|Shenzhen|Die WHO sprach im März 2020 von einer Pandemie.|COVID-19-Pandemie
+h||Welcher Berliner Virologe wurde 2020 mit einem NDR-Podcast bekannt?|Christian Drosten|Hendrik Streeck|Lothar Wieler|Karl Lauterbach|Er hatte schon das erste SARS-Virus mitentdeckt.|Christian_Drosten
+h||Welche Fluggesellschaft ging 2017 pleite und war Deutschlands zweitgrößte?|Air Berlin|Germanwings|Condor|Eurowings|Die letzte Maschine landete im Oktober 2017 in Berlin-Tegel.|Air_Berlin
+h||Welcher deutsche Flughafen öffnete 2020 mit neun Jahren Verspätung?|Berlin Brandenburg|München|Leipzig/Halle|Kassel-Calden|Schuld war vor allem die Anlage gegen Brände.|Flughafen_Berlin_Brandenburg
+h||Welches Konzerthaus eröffnete 2017 in Hamburg und wurde viel teurer als geplant?|Elbphilharmonie|Laeiszhalle|Gewandhaus|Isarphilharmonie|Es steht auf einem alten Kaispeicher.|Elbphilharmonie
+h||Welcher deutsche Zahlungsdienst brach 2020 nach einem Bilanzskandal zusammen?|Wirecard|Klarna|Sofort|N26|1,9 Milliarden Euro waren nicht auffindbar.|Wirecard
+h|s|Welcher Wirecard-Manager tauchte 2020 unter?|Jan Marsalek|Markus Braun|Anshu Jain|Thomas Middelhoff|Er flog über Minsk.|Jan_Marsalek
+h||Welcher deutsche Autobauer gab 2015 zu, bei Abgaswerten betrogen zu haben?|Volkswagen|Opel|BMW|Porsche|Eine Software erkannte, wann das Auto auf dem Prüfstand stand.|Abgasskandal
+h||Welche US-Bank ging im September 2008 pleite und verschärfte die Finanzkrise?|Lehman Brothers|Goldman Sachs|Morgan Stanley|JPMorgan Chase|Sie war über 150 Jahre alt.|Lehman_Brothers
+h||Welches Land verließ 2020 die Europäische Union?|Großbritannien|Norwegen|Schweiz|Dänemark|Beim Votum 2016 waren 51,9 Prozent dafür.|EU-Austritt_des_Vereinigten_Königreichs
+h||Welches Land trat 2013 als bisher letztes der EU bei?|Kroatien|Serbien|Rumänien|Albanien|Den Euro hat es dort seit 2023.|Kroatien
+h||Welche Halbinsel besetzte Russland 2014?|Krim|Kola|Kamtschatka|Jütland|2022 folgte der Angriff auf die ganze Ukraine.|Krim
+h||Welchen Beruf hatte Wolodymyr Selenskyj vor seiner Wahl zum Präsidenten?|Komiker und Schauspieler|Boxer|Anwalt für Menschenrechte|General|In einer Serie spielte er einen Lehrer, der Präsident wird.|Wolodymyr_Selenskyj
+h||Welche Brüder aus der Ukraine waren beide Boxweltmeister im Schwergewicht?|Klitschko|Lomatschenko|Ussyk|Schewtschenko|Vitali wurde 2014 Bürgermeister von Kiew.|Vitali_Klitschko
+h||Welcher Papst trat 2013 zurück?|Benedikt XVI.|Johannes Paul II.|Franziskus|Paul VI.|Seit Hunderten Jahren hatte das kein Papst mehr getan.|Benedikt_XVI.
+h||Aus welchem Land kam Papst Franziskus?|Argentinien|Italien|Brasilien|Spanien|Er war der erste Papst aus Amerika.|Franziskus_(Papst)
+h||Welche Schlagzeile hatte die „Bild“ 2005 zur Papstwahl?|Wir sind Papst!|Habemus Ratzinger|Ein Bayer in Rom|Papst Deutschland|Gewählt wurde Joseph Ratzinger.|Wir_sind_Papst!
+h||Welcher deutsche Bundespräsident trat 2010 zurück?|Horst Köhler|Christian Wulff|Joachim Gauck|Johannes Rau|Es ging um ein Interview zur Bundeswehr.|Horst_Köhler
+h||Welcher Bundespräsident trat 2012 nach Berichten über einen Hauskredit zurück?|Christian Wulff|Horst Köhler|Joachim Gauck|Roman Herzog|Ein Gericht sprach ihn später frei.|Christian_Wulff
+h||Welcher Minister trat 2011 wegen Plagiaten in seiner Doktorarbeit zurück?|Karl-Theodor zu Guttenberg|Philipp Rösler|Guido Westerwelle|Andreas Scheuer|Im Netz suchten Freiwillige auf „GuttenPlag Wiki“ nach den Stellen.|Karl-Theodor_zu_Guttenberg
+h||Welcher Satz von Angela Merkel stammt aus dem Sommer 2015?|Wir schaffen das|Mehr Fortschritt wagen|Keine Experimente|Das Boot ist voll|Es ging um die Aufnahme von Geflüchteten.|Wir_schaffen_das
+h||Welches Wort benutzte Olaf Scholz im Februar 2022 für die neue Lage nach dem Angriff auf die Ukraine?|Zeitenwende|Doppel-Wumms|Brandmauer|Ruck|Es wurde zum Wort des Jahres.|Zeitenwende
+h||Wer wurde im Dezember 2021 Bundeskanzler?|Olaf Scholz|Friedrich Merz|Armin Laschet|Robert Habeck|Er führte die erste „Ampel“ im Bund.|Olaf_Scholz
+h||Welche Parteien bildeten ab 2021 die „Ampel“?|SPD, Grüne und FDP|CDU, SPD und Grüne|SPD, Linke und Grüne|CDU, Grüne und FDP|Die Farben Rot, Gelb und Grün gaben ihr den Namen.|Ampelkoalition
+h|s|Was wurde 2011 in Deutschland ausgesetzt?|Die Wehrpflicht|Die Schulpflicht|Der Solidaritätszuschlag|Die Sommerzeit|Auch der Zivildienst endete damit.|Wehrpflicht_in_Deutschland
+h||Was beschloss der Bundestag am 30. Juni 2017?|Die Ehe für alle|Den Mindestlohn|Den Atomausstieg|Das Ende der Roaming-Gebühren|Angela Merkel stimmte mit Nein.|Gleichgeschlechtliche_Ehe
+h||Wie hoch war der erste gesetzliche Mindestlohn in Deutschland 2015?|8,50 Euro|7,00 Euro|10,00 Euro|12,50 Euro|Er gilt pro Stunde.|Mindestlohngesetz_(Deutschland)
+h||Wie hoch war die Abwrackprämie 2009 für ein altes Auto?|2.500 Euro|500 Euro|1.000 Euro|5.000 Euro|Offiziell hieß sie Umweltprämie.|Umweltprämie
+h|s|Wie hieß das billige Ticket für Bus und Bahn im Sommer 2022 nach seinem Preis?|9-Euro-Ticket|19-Euro-Ticket|29-Euro-Ticket|5-Euro-Ticket|Es galt von Juni bis August.|9-Euro-Ticket
+h||Welches Schiff blockierte 2021 tagelang den Suezkanal?|Ever Given|Costa Concordia|Emma Mærsk|Gorch Fock|Es ist rund 400 Meter lang.|Ever_Given
+h||Welches Kreuzfahrtschiff lief 2012 vor der Insel Giglio auf Grund?|Costa Concordia|Queen Mary 2|Estonia|Oasis of the Seas|Kapitän Francesco Schettino kam ins Gefängnis.|Costa_Concordia
+h||Welcher Vulkan legte 2010 den Flugverkehr in Europa lahm?|Eyjafjallajökull|Ätna|Vesuv|Hekla|Er liegt auf Island.|Eyjafjallajökull
+h||Welche Kirche in Paris brannte im April 2019?|Notre-Dame|Sacré-Cœur|Sainte-Chapelle|Saint-Denis|Der Spitzturm stürzte ein.|Kathedrale_Notre-Dame_de_Paris
+h||In welchem Land wurden 2010 nach 69 Tagen 33 Bergleute gerettet?|Chile|Peru|Mexiko|Südafrika|Eine schmale Kapsel holte sie einzeln nach oben.|Grubenunglück_von_San_José
+h||In welchem Land rettete man 2018 eine Jugend-Fußballmannschaft aus einer überfluteten Höhle?|Thailand|Vietnam|Philippinen|Indonesien|Zwölf Jungen und ihr Trainer kamen lebend heraus.|Tham-Luang-Höhle
+h||Auf welchem Fluss landete 2009 ein Passagierflugzeug in New York?|Hudson|East River|Delaware|Potomac|Alle 155 Menschen an Bord überlebten.|US-Airways-Flug_1549
+h||Wie heißt der Pilot, der 2009 im Hudson notlandete?|Chesley Sullenberger|Charles Lindbergh|Chuck Yeager|Frank Abagnale|Tom Hanks spielte ihn im Film „Sully“.|Chesley_Sullenberger
+h|s|Welcher Flug verschwand im März 2014 auf dem Weg nach Peking?|MH370|MH17|AF447|QZ8501|An Bord waren 239 Menschen.|Malaysia-Airlines-Flug_370
+h||Welche Schülerin setzte sich 2018 mit einem Schild vor das schwedische Parlament?|Greta Thunberg|Luisa Neubauer|Malala Yousafzai|Vanessa Nakate|Daraus wurde „Fridays for Future“.|Greta_Thunberg
+h||Wer bekam 2014 mit 17 Jahren den Friedensnobelpreis?|Malala Yousafzai|Greta Thunberg|Nadia Murad|Tawakkol Karman|Die Taliban hatten ihr 2012 in den Kopf geschossen.|Malala_Yousafzai
+h||Welcher US-Präsident bekam 2009 den Friedensnobelpreis?|Barack Obama|Bill Clinton|George W. Bush|Jimmy Carter|Da war er noch kein Jahr im Amt.|Barack_Obama
+h|s|Wer bekam 2007 mit dem Weltklimarat den Friedensnobelpreis?|Al Gore|Kofi Annan|Martti Ahtisaari|Bono|Sein Film heißt „Eine unbequeme Wahrheit“.|Al_Gore
+h||In welcher Stadt wurde 2015 das Klimaabkommen mit dem 1,5-Grad-Ziel beschlossen?|Paris|Kyoto|Kopenhagen|Glasgow|Fast 200 Staaten waren dabei.|Übereinkommen_von_Paris
+h||Wo wurde Osama bin Laden 2011 von US-Soldaten getötet?|Pakistan|Afghanistan|Irak|Jemen|Er lebte in einem Haus in Abbottabad.|Osama_bin_Laden
+h||In welchem Land begann Ende 2010 der Arabische Frühling?|Tunesien|Ägypten|Libyen|Syrien|Auslöser war die Selbstverbrennung des Händlers Mohamed Bouazizi.|Arabischer_Frühling
+h|s|Auf welchem Platz in Kairo protestierten 2011 Hunderttausende?|Tahrir-Platz|Taksim-Platz|Maidan|Syntagma-Platz|Präsident Mubarak trat nach 18 Tagen zurück.|Tahrir-Platz
+h||Wie heißt der Platz in Kiew, der den Protesten von 2013 und 2014 den Namen gab?|Maidan|Tahrir|Taksim|Roter Platz|Das Wort heißt einfach „Platz“.|Euromaidan
+h||Welcher Mann starb 2020 in Minneapolis, weil ein Polizist auf seinem Hals kniete?|George Floyd|Eric Garner|Trayvon Martin|Rodney King|Danach gingen weltweit Menschen auf die Straße.|Tötung_von_George_Floyd
+h||Gegen welchen Filmproduzenten gab es 2017 die Vorwürfe, die #MeToo auslösten?|Harvey Weinstein|Woody Allen|Roman Polański|Quentin Tarantino|Den Ausdruck „Me Too“ hatte Tarana Burke schon 2006 benutzt.|MeToo
+h||Welches Gebäude stürmten Anhänger von Donald Trump am 6. Januar 2021?|Das Kapitol|Das Weiße Haus|Das Pentagon|Den Trump Tower|Dort sollte Bidens Wahlsieg bestätigt werden.|Sturm_auf_das_Kapitol_in_Washington_2021
+h||Gegen wen gewann Donald Trump 2016 die Präsidentschaftswahl?|Hillary Clinton|Joe Biden|Mitt Romney|Bernie Sanders|Clinton hatte insgesamt fast drei Millionen Stimmen mehr.|Präsidentschaftswahl_in_den_Vereinigten_Staaten_2016
+h||Wer wurde 2021 als erste Frau Vizepräsidentin der USA?|Kamala Harris|Hillary Clinton|Sarah Palin|Nancy Pelosi|Ihre Mutter kam aus Indien, ihr Vater aus Jamaika.|Kamala_Harris
+h||Wie lange war Elizabeth II. Königin, als sie 2022 starb?|70 Jahre|50 Jahre|60 Jahre|80 Jahre|Ihr Nachfolger ist Charles III.|Elisabeth_II.
+h||Wen heiratete Prinz Harry 2018?|Meghan Markle|Kate Middleton|Chelsy Davy|Pippa Middleton|Sie war durch die Serie „Suits“ bekannt.|Meghan,_Duchess_of_Sussex
+h|s|Welcher Staat entstand 2011 und ist der jüngste in der UNO?|Südsudan|Kosovo|Osttimor|Montenegro|Die Hauptstadt ist Juba.|Südsudan
+h|s|Welches Land erklärte 2008 seine Unabhängigkeit von Serbien?|Kosovo|Montenegro|Bosnien und Herzegowina|Nordmazedonien|Die Hauptstadt ist Pristina.|Kosovo
+h|s|Wie heißt das frühere Swasiland seit 2018?|Eswatini|Lesotho|Botswana|Malawi|König Mswati III. gab den Namen bekannt.|Eswatini
+h|s|Welches Land legte 2019 einen Namensstreit mit Griechenland bei und heißt seitdem anders?|Nordmazedonien|Albanien|Bulgarien|Zypern|Auch eine Region in Griechenland heißt Makedonien.|Nordmazedonien
+h||Wie heißt der NASA-Rover, der 2012 auf dem Mars landete?|Curiosity|Opportunity|Perseverance|Sojourner|Der Name heißt „Neugier“.|Mars_Science_Laboratory
+h||Wie hieß der kleine Hubschrauber, der 2021 auf dem Mars flog?|Ingenuity|Discovery|Dragonfly|Pathfinder|Es war der erste Motorflug auf einem anderen Planeten.|Mars_2020
+h||Was zeigte ein Bild im April 2019 zum allerersten Mal?|Den Schatten eines Schwarzen Lochs|Die Rückseite des Mondes|Einen Planeten bei einem anderen Stern|Den Urknall|Es liegt in der Galaxie M87.|Messier_87
+h||Was wies man 2015 zum ersten Mal direkt nach, obwohl Einstein es schon 1916 vorhergesagt hatte?|Gravitationswellen|Schwarze Löcher|Antimaterie|Dunkle Energie|Zwei Schwarze Löcher waren zusammengestoßen.|Gravitationswelle
+h||Wie heißt das große Weltraumteleskop, das Weihnachten 2021 startete?|James Webb|Hubble|Kepler|Spitzer|Sein Spiegel ist 6,5 Meter groß.|James-Webb-Weltraumteleskop
+h||Was wurde Pluto 2006 aberkannt?|Der Status als Planet|Sein Name|Sein Mond|Seine Umlaufbahn|Seitdem gilt er als Zwergplanet.|Pluto
+h||Welcher deutsche Astronaut war 2018 Kommandant der Raumstation ISS?|Alexander Gerst|Matthias Maurer|Thomas Reiter|Ulrich Walter|Er war der erste Deutsche auf diesem Posten.|Alexander_Gerst
+h||Welche Firma brachte 2020 als erste private Firma Menschen zur Raumstation ISS?|SpaceX|Blue Origin|Boeing|Virgin Galactic|Die Kapsel heißt Crew Dragon.|SpaceX
+h|s|Was schoss SpaceX 2018 mit der ersten Falcon Heavy ins All?|Ein Auto von Tesla|Einen Flügel|Eine Statue|Ein Wohnmobil|Am Steuer sitzt die Puppe „Starman“.|Falcon_Heavy
+h||Welcher Österreicher sprang 2012 aus rund 39 Kilometern Höhe?|Felix Baumgartner|Hermann Maier|Niki Lauda|Reinhold Messner|Das Projekt hieß Red Bull Stratos.|Felix_Baumgartner
+h||Wer wurde 2010 bis 2013 viermal in Folge Formel-1-Weltmeister?|Sebastian Vettel|Lewis Hamilton|Fernando Alonso|Nico Rosberg|Er fuhr für Red Bull.|Sebastian_Vettel
+h||Welcher Deutsche wurde 2016 Formel-1-Weltmeister und hörte dann sofort auf?|Nico Rosberg|Sebastian Vettel|Nico Hülkenberg|Timo Glock|Auch sein Vater Keke war Weltmeister.|Nico_Rosberg
+h||Wer schoss 2014 das Siegtor für Deutschland im WM-Finale?|Mario Götze|Thomas Müller|Miroslav Klose|André Schürrle|Die Vorlage kam von André Schürrle.|Mario_Götze
+h||Wie ging das WM-Halbfinale 2014 zwischen Brasilien und Deutschland aus?|1:7|0:1|2:4|3:5|Nach 29 Minuten stand es schon 0:5.|Fußball-Weltmeisterschaft_2014
+h||Wer überholte bei der WM 2014 den Brasilianer Ronaldo als WM-Rekordtorschütze?|Miroslav Klose|Thomas Müller|Lionel Messi|Cristiano Ronaldo|Er kam auf 16 Tore bei Weltmeisterschaften.|Miroslav_Klose
+h||Welches Land gewann die Fußball-WM 2006 in Deutschland?|Italien|Frankreich|Deutschland|Brasilien|Im Finale entschied das Elfmeterschießen.|Fußball-Weltmeisterschaft_2006
+h||Wer sah im WM-Finale 2006 nach einem Kopfstoß die Rote Karte?|Zinédine Zidane|Marco Materazzi|Thierry Henry|Gennaro Gattuso|Es war das letzte Spiel seiner Karriere.|Zinédine_Zidane
+h||Wer war 2006 Trainer der deutschen Nationalmannschaft beim „Sommermärchen“?|Jürgen Klinsmann|Joachim Löw|Rudi Völler|Jupp Heynckes|Joachim Löw war sein Assistent.|Jürgen_Klinsmann
+h||Wer drehte den Film „Deutschland. Ein Sommermärchen“?|Sönke Wortmann|Fatih Akin|Til Schweiger|Wim Wenders|Er drehte auch „Das Wunder von Bern“.|Deutschland._Ein_Sommermärchen
+h||Welches laute Instrument prägte die Fußball-WM 2010 in Südafrika?|Vuvuzela|Didgeridoo|Dudelsack|Sousafon|Bei manchen Sendern konnte man den Ton herausfiltern.|Vuvuzela
+h||Welches Tier tippte bei der WM 2010 alle deutschen Spiele richtig?|Krake Paul|Elefant Nelly|Ziege Heidi|Papagei Mani|Er lebte im Aquarium in Oberhausen.|Paul_(Krake)
+h||Wer gewann 2010 die Fußball-WM in Südafrika?|Spanien|Niederlande|Deutschland|Uruguay|Andrés Iniesta traf in der Verlängerung.|Fußball-Weltmeisterschaft_2010
+h||Wer wurde 2018 Fußball-Weltmeister in Russland?|Frankreich|Kroatien|Belgien|England|Deutschland schied schon in der Vorrunde aus.|Fußball-Weltmeisterschaft_2018
+h||Mit welchem Land wurde Lionel Messi 2022 Weltmeister?|Argentinien|Spanien|Uruguay|Brasilien|Das Finale gegen Frankreich ging ins Elfmeterschießen.|Fußball-Weltmeisterschaft_2022
+h||In welchem Land fand die Fußball-WM 2022 statt?|Katar|Saudi-Arabien|Kuwait|Bahrain|Sie lief wegen der Hitze im November und Dezember.|Fußball-Weltmeisterschaft_2022
+h||Welche Mannschaft gewann 2016 überraschend die englische Meisterschaft?|Leicester City|Tottenham Hotspur|West Ham United|FC Everton|Die Wettquote lag vorher bei 5000 zu 1.|Leicester_City
+h||Welches kleine Land warf England bei der EM 2016 raus und machte das „Huh“ bekannt?|Island|Wales|Irland|Albanien|Das Land hat weniger Einwohner als viele deutsche Großstädte.|Fußball-Europameisterschaft_2016
+h||Welcher Verein gewann 2013 das rein deutsche Finale der Champions League?|FC Bayern München|Borussia Dortmund|FC Schalke 04|Bayer 04 Leverkusen|Arjen Robben traf in der 89. Minute.|UEFA_Champions_League_2012/13
+h||Wer war bis 2015 Trainer von Borussia Dortmund und ging dann zum FC Liverpool?|Jürgen Klopp|Thomas Tuchel|Ottmar Hitzfeld|Julian Nagelsmann|2019 gewann er mit Liverpool die Champions League.|Jürgen_Klopp
+h||Für welche Summe wechselte Neymar 2017 zu Paris Saint-Germain?|222 Millionen Euro|22 Millionen Euro|94 Millionen Euro|500 Millionen Euro|Das war mit Abstand Weltrekord.|Neymar
+h||In welcher Sportart wurde Michael Phelps zum erfolgreichsten Olympioniken?|Schwimmen|Turnen|Leichtathletik|Rudern|Allein 2008 in Peking gewann er acht Goldmedaillen.|Michael_Phelps
+h||Aus welchem Land kommt der Sprinter Usain Bolt?|Jamaika|USA|Trinidad und Tobago|Bahamas|Seine Siegerpose sieht aus wie ein Blitz.|Usain_Bolt
+h||Welcher Deutsche führte die Dallas Mavericks 2011 zum NBA-Titel?|Dirk Nowitzki|Detlef Schrempf|Dennis Schröder|Franz Wagner|Er spielte 21 Saisons für denselben Verein.|Dirk_Nowitzki
+h||Welcher Radprofi verlor 2012 alle sieben Siege bei der Tour de France wegen Dopings?|Lance Armstrong|Jan Ullrich|Alberto Contador|Floyd Landis|2013 gab er es bei Oprah Winfrey zu.|Lance_Armstrong
+h||Welche deutsche Tennisspielerin gewann 2016 zwei Grand-Slam-Turniere?|Angelique Kerber|Steffi Graf|Sabine Lisicki|Andrea Petković|2018 kam noch Wimbledon dazu.|Angelique_Kerber
+h||Wer lief 2019 in Wien als Erster einen Marathon unter zwei Stunden?|Eliud Kipchoge|Haile Gebrselassie|Mo Farah|Kenenisa Bekele|Als Weltrekord zählt der Lauf nicht, weil Tempomacher sich abwechselten.|Eliud_Kipchoge
+h||Wer gewann 2010 für Deutschland den Eurovision Song Contest?|Lena Meyer-Landrut|Nicole|Guildo Horn|Michael Schulte|Ihr Lied hieß „Satellite“.|Lena_Meyer-Landrut
+h||Mit welchem Lied gewann Lena 2010 den Eurovision Song Contest?|Satellite|Taken by a Stranger|Euphoria|Waterloo|Ausgesucht hatte sie Stefan Raabs Castingshow.|Satellite_(Lied)
+h||Welche Künstlerin gewann 2014 mit Bart und Abendkleid den Eurovision Song Contest?|Conchita Wurst|Loreen|Ruslana|Netta|Das Lied hieß „Rise Like a Phoenix“.|Conchita_Wurst
+h||Welche Band gewann 2021 für Italien den Eurovision Song Contest?|Måneskin|Lordi|Il Volo|Kalush Orchestra|Der Name ist dänisch und heißt „Mondschein“.|Måneskin
+h||Welche finnische Band gewann 2006 in Monsterkostümen den Eurovision Song Contest?|Lordi|HIM|Nightwish|The Rasmus|Das Lied hieß „Hard Rock Hallelujah“.|Lordi
+h||Welche Sängerin veröffentlichte die Alben „19“, „21“ und „25“?|Adele|Amy Winehouse|Duffy|Dua Lipa|Die Zahlen stehen für ihr Alter, als sie daran arbeitete.|Adele
+h||Welche Sängerin von „Rehab“ starb 2011 mit 27 Jahren?|Amy Winehouse|Whitney Houston|Duffy|Aaliyah|Ihr Album „Back to Black“ gewann mehrere Grammys.|Amy_Winehouse
+h||Welcher Popstar starb am 25. Juni 2009?|Michael Jackson|Prince|Whitney Houston|George Michael|Er probte gerade für eine Konzertreihe in London.|Michael_Jackson
+h||Welcher Musiker starb 2016 zwei Tage nach seinem Album „Blackstar“?|David Bowie|Prince|Leonard Cohen|George Michael|Es erschien an seinem 69. Geburtstag.|David_Bowie
+h||Welche Sängerin trug 2010 bei einer Preisverleihung ein Kleid aus Fleisch?|Lady Gaga|Katy Perry|Rihanna|Madonna|Das war bei den MTV Video Music Awards.|Lady_Gaga
+h||Welche Sängerin nahm ihre alten Alben ab 2021 als „Taylor’s Version“ neu auf?|Taylor Swift|Taylor Momsen|Ariana Grande|Selena Gomez|Die Rechte an den alten Aufnahmen waren verkauft worden.|Taylor_Swift
+h||Aus welchem Land kommt die Boygroup BTS?|Südkorea|Japan|China|Thailand|Ihre Fans nennen sich „Army“.|BTS_(Band)
+h||Wer sang 2017 den Hit „Despacito“ mit Daddy Yankee?|Luis Fonsi|Enrique Iglesias|Ricky Martin|Juanes|Beide kommen aus Puerto Rico.|Despacito
+h||Welcher Musiker bekam 2016 den Nobelpreis für Literatur?|Bob Dylan|Leonard Cohen|Bruce Springsteen|Paul Simon|Zur Verleihung kam er nicht. Patti Smith sang für ihn.|Bob_Dylan
+h||Welcher schwedische DJ schuf „Wake Me Up“ und starb 2018 mit 28 Jahren?|Avicii|Swedish House Mafia|Alesso|Basshunter|Er hieß Tim Bergling.|Avicii
+h||Welche Brüder aus Magdeburg wurden 2005 mit „Durch den Monsun“ berühmt?|Bill und Tom Kaulitz|Die Lochis|Alec und Sascha Völkel|Die Atzen|Die Band heißt Tokio Hotel.|Tokio_Hotel
+h||Welche Sängerin landete 2013 mit „Atemlos durch die Nacht“ einen Riesenhit?|Helene Fischer|Andrea Berg|Beatrice Egli|Vanessa Mai|Geschrieben hat es Kristina Bach.|Atemlos_durch_die_Nacht
+h||Welcher Rapper trägt bei Auftritten eine Pandamaske?|Cro|Sido|Casper|Marteria|Sein Hit „Easy“ kam 2011 heraus.|Cro_(Rapper)
+h||Welcher Rapper trug anfangs eine silberne Totenkopfmaske?|Sido|Bushido|Cro|Kool Savas|Die Maske wurde mit „Mein Block“ bekannt.|Sido
+h||Welcher Film von James Cameron kam 2009 ins Kino und spielt auf dem Mond Pandora?|Avatar|Interstellar|Gravity|Prometheus|Er löste Camerons „Titanic“ als erfolgreichsten Film ab.|Avatar_–_Aufbruch_nach_Pandora
+h||Wer spielte 2008 den Joker in „The Dark Knight“ und bekam nach seinem Tod den Oscar?|Heath Ledger|Joaquin Phoenix|Jack Nicholson|Jared Leto|Er war im Januar 2008 mit 28 Jahren gestorben.|Heath_Ledger
+h||Welcher Film gewann 2020 als erster nicht englischsprachiger den Oscar als bester Film?|Parasite|Roma|Tiger & Dragon|Das Leben der Anderen|Regie führte Bong Joon-ho aus Südkorea.|Parasite_(Film)
+h||Welcher deutsche Film über die Stasi gewann 2007 den Oscar?|Das Leben der Anderen|Good Bye, Lenin!|Der Untergang|Barbara|Ulrich Mühe spielt den Abhörer.|Das_Leben_der_Anderen
+h||Welcher Österreicher gewann für „Inglourious Basterds“ und „Django Unchained“ je einen Oscar?|Christoph Waltz|Arnold Schwarzenegger|Klaus Maria Brandauer|Tobias Moretti|Regie führte beide Male Quentin Tarantino.|Christoph_Waltz
+h||Wofür bekam Leonardo DiCaprio 2016 seinen ersten Oscar?|The Revenant|Titanic|Inception|The Wolf of Wall Street|Er spielt einen Trapper, den ein Bär angreift.|Leonardo_DiCaprio
+h||Welcher Film wurde bei den Oscars 2017 irrtümlich als bester Film ausgerufen?|La La Land|Moonlight|Arrival|Hidden Figures|Gewonnen hatte „Moonlight“. Der falsche Umschlag war schuld.|La_La_Land
+h||Wer führte Regie bei „Inception“, „Interstellar“ und „Oppenheimer“?|Christopher Nolan|Ridley Scott|Denis Villeneuve|David Fincher|Er drehte auch drei Batman-Filme.|Christopher_Nolan
+h||Welche zwei Filme starteten im Juli 2023 am selben Tag und wurden zusammen zum Netz-Hit?|Barbie und Oppenheimer|Avatar 2 und Top Gun|Dune und Barbie|Oppenheimer und Napoleon|Das Kofferwort dafür ist „Barbenheimer“.|Barbenheimer
+h||Wer führte Regie beim Film „Barbie“ von 2023?|Greta Gerwig|Sofia Coppola|Kathryn Bigelow|Emerald Fennell|Margot Robbie spielt die Hauptrolle.|Barbie_(Film)
+h|s|Welche Frau gewann 2010 als erste den Oscar für die beste Regie?|Kathryn Bigelow|Jane Campion|Sofia Coppola|Greta Gerwig|Ihr Film war „Tödliches Kommando – The Hurt Locker“.|Kathryn_Bigelow
+h||Welcher Disneyfilm machte 2013 das Lied „Let It Go“ bekannt?|Die Eiskönigin|Vaiana|Rapunzel|Merida|Auf Deutsch heißt es „Lass jetzt los“.|Die_Eiskönigin_–_Völlig_unverfroren
+h||Wer spielt Tony Stark in den „Iron Man“-Filmen?|Robert Downey Jr.|Chris Evans|Mark Ruffalo|Ben Affleck|Mit „Iron Man“ begann 2008 die Filmreihe von Marvel.|Robert_Downey_Jr.
+h||Wer spielte ab 2006 James Bond?|Daniel Craig|Pierce Brosnan|Timothy Dalton|Clive Owen|Sein erster Bond war „Casino Royale“.|Daniel_Craig
+h||Welche Serie erzählt von einem Chemielehrer, der Drogen herstellt?|Breaking Bad|Better Call Saul|Narcos|Ozark|Bryan Cranston spielt Walter White.|Breaking_Bad
+h||Auf wessen Büchern beruht die Serie „Game of Thrones“?|George R. R. Martin|J. R. R. Tolkien|Andrzej Sapkowski|Terry Pratchett|Die Buchreihe heißt auf Deutsch „Das Lied von Eis und Feuer“.|Game_of_Thrones
+h||Wie heißt die erste deutsche Netflix-Serie, die 2017 startete?|Dark|Babylon Berlin|How to Sell Drugs Online (Fast)|Barbaren|Sie spielt in der erfundenen Stadt Winden.|Dark_(Fernsehserie)
+h||In welchem Jahrzehnt beginnt die Serie „Babylon Berlin“?|In den 1920ern|In den 1940ern|In den 1960ern|In den 1980ern|Vorlage sind Krimis von Volker Kutscher.|Babylon_Berlin
+h||Wer spielt in den „Twilight“-Filmen den Vampir Edward?|Robert Pattinson|Taylor Lautner|Zac Efron|Daniel Radcliffe|Später spielte er Batman.|Robert_Pattinson
+h||Wer schrieb die Buchreihe „Die Tribute von Panem“?|Suzanne Collins|Stephenie Meyer|Veronica Roth|Cornelia Funke|Im Film spielt Jennifer Lawrence die Katniss.|Die_Tribute_von_Panem
+h||Wer schrieb den Roman „Tschick“ von 2010?|Wolfgang Herrndorf|Daniel Kehlmann|Benedict Wells|Sven Regener|Zwei Jungen fahren mit einem geklauten Lada los.|Tschick
+h||Wer schrieb „Er ist wieder da“, den Roman über Hitler in der Gegenwart?|Timur Vermes|Oliver Pocher|Marc-Uwe Kling|Jan Böhmermann|Das Buch kostete zum Start 19,33 Euro.|Er_ist_wieder_da
+h||Wer schrieb „Die Känguru-Chroniken“?|Marc-Uwe Kling|Horst Evers|Sebastian Fitzek|Tommy Jaud|Das Känguru ist Kommunist und mag Schnapspralinen.|Die_Känguru-Chroniken
+h||Wer schrieb den Roman „Feuchtgebiete“ von 2008?|Charlotte Roche|Sarah Kuttner|Juli Zeh|Helene Hegemann|Sie wurde als Moderatorin bei Viva bekannt.|Feuchtgebiete
+h||Wer schrieb den Bestseller „Eine kurze Geschichte der Menschheit“?|Yuval Noah Harari|Stephen Hawking|Jared Diamond|Richard David Precht|Der Historiker lehrt in Jerusalem.|Yuval_Noah_Harari
+h||Wer erfand das Videospiel Minecraft?|Markus Persson|Shigeru Miyamoto|Gabe Newell|Hideo Kojima|Im Netz heißt der Schwede „Notch“.|Minecraft
+h||Für welche Summe kaufte Microsoft 2014 die Firma hinter Minecraft?|2,5 Milliarden Dollar|250 Millionen Dollar|25 Millionen Dollar|10 Milliarden Dollar|Die Firma heißt Mojang und sitzt in Stockholm.|Mojang_Studios
+h||Bei welchem Handyspiel liefen 2016 Massen durch die Städte, um Monster zu fangen?|Pokémon Go|Clash of Clans|Ingress|Candy Crush|Entwickelt hat es die Firma Niantic.|Pokémon_Go
+h||Welche Firma machte das Handyspiel „Angry Birds“?|Rovio aus Finnland|King aus Schweden|Zynga aus den USA|Supercell aus Finnland|Mit Schleudervögeln geht es gegen Schweine.|Angry_Birds
+h||Welche Konsole von Nintendo kam 2006 mit Bewegungssteuerung heraus?|Wii|GameCube|Switch|Nintendo 64|Der beiliegende Sporttitel heißt „Wii Sports“.|Wii
+h||Welcher Elektroauto-Konzern baute eine Fabrik in Grünheide bei Berlin?|Tesla|BYD|Polestar|Rivian|Sie öffnete im März 2022.|Tesla_Gigafactory_Berlin-Brandenburg
+h||Nach wem ist die Autofirma Tesla benannt?|Nach dem Erfinder Nikola Tesla|Nach einem Stern|Nach der Tochter von Elon Musk|Nach einer Stadt in Kroatien|Gegründet wurde sie 2003 von Martin Eberhard und Marc Tarpenning.|Tesla,_Inc.
+h||Welches soziale Netzwerk war in Deutschland um 2008 beliebt und machte das „Gruscheln“ bekannt?|StudiVZ|Myspace|Lokalisten|Xing|2022 wurde es abgeschaltet.|StudiVZ
+h||Welches Wort wurde 2010 zum Anglizismus des Jahres: „etwas online veröffentlichen, das geheim war“?|leaken|liken|googeln|posten|Das Wort hängt mit WikiLeaks zusammen.|Leak
+h||Welches Jugendwort wurde 2020 gewählt?|lost|cringe|Babo|Läuft bei dir|Die Abstimmung macht der Verlag Langenscheidt.|Jugendwort_des_Jahres_(Deutschland)
+h||Welches Jugendwort wurde 2013 gewählt und heißt so viel wie Boss?|Babo|YOLO|Smombie|Alpha-Kevin|Bekannt machte es der Rapper Haftbefehl.|Jugendwort_des_Jahres_(Deutschland)
+h|s|Was ist ein „Smombie“, das Jugendwort 2015?|Jemand, der nur aufs Smartphone schaut|Ein müder Schüler|Ein Fan von Zombiefilmen|Ein Raucher|Das Wort mischt „Smartphone“ und „Zombie“.|Smombie
+h||Was gaben sich 2014 Millionen Menschen über den Kopf?|Eiswasser für die ALS-Forschung|Farbpulver für den Frieden|Mehl für Hungernde|Konfetti für Kinder|Die Aktion hieß Ice Bucket Challenge.|ALS_Ice_Bucket_Challenge
+h||Welches Tier zeigt die Spaßwährung Dogecoin?|Hund|Katze|Frosch|Affe|Das Bild zeigt die Shiba-Inu-Hündin Kabosu.|Dogecoin
+h||Wie heißt die Assistentin, die 2011 mit dem iPhone 4s kam?|Siri|Alexa|Cortana|Bixby|Alexa gehört zu Amazon.|Siri_(Software)
+h||Wofür steht die Abkürzung KI?|Künstliche Intelligenz|Kreative Information|Kommunikatives Internet|Kybernetische Interaktion|Auf Englisch: AI, artificial intelligence.|Künstliche_Intelligenz
+h|s|Wofür steht GPT in ChatGPT?|Generative Pre-trained Transformer|General Purpose Technology|Global Personal Trainer|Graphic Processing Tool|Der „Transformer“ ist eine Bauweise für neuronale Netze von 2017.|ChatGPT
+h|s|Was löste das Programm AlphaFold?|Es sagt die Form von Proteinen voraus|Es übersetzt Hieroglyphen|Es faltet Origami|Es steuert Flugzeuge|Es kommt von DeepMind, der Firma hinter AlphaGo.|AlphaFold
+h||Welche Datenschutzregel gilt seit Mai 2018 in der ganzen EU?|DSGVO|StVO|TKG|BAföG|Die Abkürzung steht für Datenschutz-Grundverordnung.|Datenschutz-Grundverordnung
+h||Was ist in der EU seit 2021 als Wegwerfartikel verboten?|Strohhalme aus Plastik|Teebeutel|Papiertüten|Getränkedosen|Auch Plastikbesteck und Wattestäbchen aus Plastik sind betroffen.|Trinkhalm
+h||Seit wann dürfen in der EU keine Gebühren fürs Roaming mehr anfallen?|2017|2007|2012|2022|Seitdem surft man im EU-Ausland meist wie zu Hause.|Roaming
+h||In welcher Stadt fand 2017 der G20-Gipfel mit schweren Krawallen statt?|Hamburg|Berlin|Frankfurt|München|Im Schanzenviertel brannten Barrikaden.|G20-Gipfel_in_Hamburg_2017
+h||Bei welcher Veranstaltung in Duisburg starben 2010 im Gedränge 21 Menschen?|Loveparade|Rock am Ring|Mayday|Karneval|Danach gab es sie nie wieder.|Unglück_bei_der_Loveparade_2010
+h||Welcher Ort an der Ahr wurde 2021 durch die Flut bekannt?|Bad Neuenahr-Ahrweiler|Bad Godesberg|Bad Kreuznach|Bad Ems|Über 130 Menschen starben allein im Ahrtal.|Hochwasser_in_West-_und_Mitteleuropa_2021
+h|s|Wie hieß der Orkan, der im Januar 2007 über Deutschland zog und den Bahnverkehr stoppte?|Kyrill|Lothar|Wiebke|Xynthia|Zum ersten Mal stellte die Bahn bundesweit den Fernverkehr ein.|Orkan_Kyrill
+h||Wie hieß der Problembär, der 2006 in Bayern erschossen wurde?|Bruno|Knut|Balu|Petzi|Er war der erste wilde Braunbär in Deutschland seit 170 Jahren.|JJ1
+h||Welcher Eisbär wurde 2007 im Berliner Zoo zum Weltstar?|Knut|Bruno|Flocke|Lars|Sein Pfleger Thomas Dörflein zog ihn mit der Flasche groß.|Knut_(Eisbär)
+h||Welcher Satiriker löste 2016 mit einem Gedicht über Erdoğan eine Staatsaffäre aus?|Jan Böhmermann|Oliver Welke|Martin Sonneborn|Dieter Nuhr|Danach strich der Bundestag den Paragrafen zur Majestätsbeleidigung.|Böhmermann-Affäre
+h||Welche Satirezeitschrift in Paris wurde im Januar 2015 Ziel eines Anschlags?|Charlie Hebdo|Le Canard enchaîné|Titanic|Private Eye|Weltweit schrieben Menschen danach „Je suis Charlie“.|Charlie_Hebdo
+h||Welches YouTube-Video von Rezo sorgte 2019 vor der Europawahl für Wirbel?|Die Zerstörung der CDU|Die Wahrheit über Berlin|Tschüss Angela|Rettet das Netz|Rezo ist an seinen blauen Haaren zu erkennen.|Die_Zerstörung_der_CDU
+h||Welche Show moderierte Stefan Raab ab 2006, in der Kandidaten gegen ihn antraten?|Schlag den Raab|TV total|Wok-WM|Wetten, dass..?|Im Jackpot lagen mindestens 500.000 Euro.|Schlag_den_Raab
+h||Wer moderierte „Wetten, dass..?“ nach Thomas Gottschalk?|Markus Lanz|Jörg Pilawa|Günther Jauch|Hape Kerkeling|2014 endete die Show, später gab es Ausgaben mit Gottschalk.|Wetten,_dass..?
+h|s|Wer lief den Jakobsweg und schrieb darüber „Ich bin dann mal weg“?|Hape Kerkeling|Thomas Gottschalk|Dieter Hallervorden|Paulo Coelho|Das Buch von 2006 war monatelang die Nummer 1.|Ich_bin_dann_mal_weg
+h|s|Wie heißt das Ehepaar, das 2019 mit Michael Kremer den Wirtschaftsnobelpreis bekam?|Esther Duflo und Abhijit Banerjee|Bill und Melinda Gates|Carmen Reinhart und Kenneth Rogoff|Janet Yellen und George Akerlof|Sie erforschen, was gegen Armut hilft.|Esther_Duflo
+h|s|Welcher Deutsche bekam 2020 den Physik-Nobelpreis für das Schwarze Loch in unserer Galaxie?|Reinhard Genzel|Klaus Hasselmann|Theodor Hänsch|Peter Grünberg|Andrea Ghez bekam ihn mit ihm zusammen, Roger Penrose zur anderen Hälfte.|Reinhard_Genzel
+h|s|Welcher Hamburger Klimaforscher bekam 2021 den Physik-Nobelpreis?|Klaus Hasselmann|Reinhard Genzel|Mojib Latif|Stefan Rahmstorf|Da war er fast 90 Jahre alt.|Klaus_Hasselmann
+h|s|Wofür gab es 2010 den Physik-Nobelpreis, entdeckt mithilfe von Klebeband?|Graphen|Supraleiter|Glasfaser|Neutrinos|Das Material ist nur ein Atom dick.|Graphen
+h|s|Welcher Mathematiker lehnte 2010 eine Million Dollar für den Beweis der Poincaré-Vermutung ab?|Grigori Perelman|Andrew Wiles|Terence Tao|Peter Scholze|Auch die Fields-Medaille wollte er nicht.|Grigori_Jakowlewitsch_Perelman
+h|s|Welcher deutsche Mathematiker bekam 2018 die Fields-Medaille?|Peter Scholze|Gerd Faltings|Günter Ziegler|Albrecht Beutelspacher|Mit 24 war er schon Professor in Bonn.|Peter_Scholze
+h|s|Welche ausgestorbene Menschenform entdeckte man 2010 an einem Fingerknochen aus Sibirien?|Denisova-Mensch|Neandertaler|Homo naledi|Homo floresiensis|Svante Pääbo aus Leipzig bekam 2022 den Nobelpreis.|Denisova-Mensch
+h|s|Wessen Skelett fand man 2012 unter einem Parkplatz in Leicester?|Richard III.|Heinrich VIII.|König Artus|William Shakespeare|Shakespeare schrieb über ihn ein Drama.|Richard_III.
+h|s|Welches Gemälde wurde 2017 für 450 Millionen Dollar versteigert?|Salvator Mundi|Der Schrei|Die Sonnenblumen|Das Mädchen mit dem Perlenohrring|Es wird Leonardo da Vinci zugeschrieben, darüber wird gestritten.|Leonardo_da_Vinci
+h|s|Welcher chinesische Künstler stellte 2010 in London 100 Millionen Sonnenblumenkerne aus Porzellan aus?|Ai Weiwei|Zhang Xiaogang|Cai Guo-Qiang|Yue Minjun|2011 saß er in China 81 Tage in Haft.|Ai_Weiwei
+h|s|Was wurde mit Hilfe der „Panama Papers“ 2016 aufgedeckt?|Briefkastenfirmen von Reichen|Doping im Radsport|Abhören von Handys|Gefälschte Kunst|Die Daten gingen zuerst an die „Süddeutsche Zeitung“.|Panama_Papers
+h|s|Welcher Reporter des „Spiegel“ erfand bis 2018 Geschichten und flog auf?|Claas Relotius|Juan Moreno|Georg Mascolo|Günter Wallraff|Sein Kollege Juan Moreno deckte es auf.|Claas_Relotius
+h|s|Welche Stadt wurde 2005 vom Hurrikan Katrina überflutet?|New Orleans|Miami|Houston|Tampa|Die Dämme brachen, rund 80 Prozent der Stadt standen unter Wasser.|Hurrikan_Katrina
+h|s|Welcher frühere Staatschef starb 2013 und hatte 27 Jahre im Gefängnis gesessen?|Nelson Mandela|Fidel Castro|Hugo Chávez|Michail Gorbatschow|Er wurde 95 Jahre alt.|Nelson_Mandela
+h|s|Wer starb 2018 und schrieb „Eine kurze Geschichte der Zeit“?|Stephen Hawking|Carl Sagan|Peter Higgs|Steven Weinberg|Er starb am 14. März, dem Geburtstag von Albert Einstein.|Stephen_Hawking
+h||Aus welchem Land kommt Papst Leo XIV., der 2025 gewählt wurde?|USA|Italien|Peru|Philippinen|Er heißt Robert Francis Prevost und stammt aus Chicago.|Leo_XIV.
+h||Wer wurde im Mai 2025 Bundeskanzler?|Friedrich Merz|Olaf Scholz|Markus Söder|Boris Pistorius|Gewählt wurde er erst im zweiten Wahlgang.|Friedrich_Merz
+h||Welcher Verein wurde 2024 als erster ohne eine einzige Niederlage deutscher Meister?|Bayer 04 Leverkusen|FC Bayern München|Borussia Dortmund|RB Leipzig|Trainer war Xabi Alonso.|Bayer_04_Leverkusen
+h|s|Welche Autorin bekam 2024 den Literaturnobelpreis?|Han Kang|Margaret Atwood|Annie Ernaux|Olga Tokarczuk|Sie kommt aus Südkorea und schrieb „Die Vegetarierin“.|Han_Kang
+h|s|Worum ging es beim Physik-Nobelpreis 2024 für John Hopfield und Geoffrey Hinton?|Künstliche neuronale Netze|Schwarze Löcher|Laser|Supraleiter|Auf ihrer Arbeit baut maschinelles Lernen auf.|Geoffrey_Hinton
+h||Aus welchem Museum wurden im Oktober 2025 in wenigen Minuten Kronjuwelen gestohlen?|Louvre in Paris|Prado in Madrid|Tower in London|Grünes Gewölbe in Dresden|Die Diebe kamen mit einem Möbellift an das Fenster.|Louvre
+h||In welchem Jahr gingen die letzten deutschen Atomkraftwerke vom Netz?|2023|2011|2017|2020|Es waren Isar 2, Emsland und Neckarwestheim 2.|Kernkraftwerk_Emsland
+h||Aus welchem Dresdner Museum stahl eine Bande 2019 Juwelen von August dem Starken?|Grünes Gewölbe|Zwinger|Albertinum|Frauenkirche|Die meisten Stücke tauchten 2022 wieder auf.|Grünes_Gewölbe
+j||Der Brand der Kathedrale Notre-Dame in Paris.|2019|Der Spitzturm stürzte ein, die Türme blieben stehen.|Kathedrale_Notre-Dame_de_Paris
+j||YouTube geht online.|2005|Ein Jahr später kaufte Google die Plattform.|YouTube
+j||Twitter startet.|2006|Eine Nachricht durfte nur 140 Zeichen lang sein.|Twitter
+j||Die Insolvenz der Bank Lehman Brothers.|2008|Die Finanzkrise erfasste danach die ganze Welt.|Lehman_Brothers
+j||Michael Jackson stirbt.|2009|Er wurde 50 Jahre alt.|Michael_Jackson
+j||Lena gewinnt den Eurovision Song Contest.|2010|Ihr Lied hieß „Satellite“.|Lena_Meyer-Landrut
+j||Steve Jobs stirbt.|2011|Kurz vorher hatte er die Leitung von Apple abgegeben.|Steve_Jobs
+j||Felix Baumgartner springt aus der Stratosphäre.|2012|Er war dabei schneller als der Schall.|Felix_Baumgartner
+j||Papst Benedikt XVI. tritt zurück.|2013|Nachfolger wurde Franziskus.|Benedikt_XVI.
+j||Edward Snowden enthüllt die Überwachung durch die NSA.|2013|Er traf die Journalisten in einem Hotel in Hongkong.|Edward_Snowden
+j||Der Abgasskandal bei Volkswagen fliegt auf.|2015|Martin Winterkorn trat zurück.|Abgasskandal
+j||Großbritannien stimmt für den Brexit.|2016|Gegangen ist das Land erst Anfang 2020.|EU-Austritt_des_Vereinigten_Königreichs
+j||Pokémon Go kommt heraus.|2016|In Düsseldorf trafen sich Massen auf einer Brücke an der Königsallee.|Pokémon_Go
+j||Die Elbphilharmonie in Hamburg wird eröffnet.|2017|Geplant war die Eröffnung ursprünglich für 2010.|Elbphilharmonie
+j||Die Wehrpflicht wird in Deutschland ausgesetzt.|2011|Verteidigungsminister war da schon Thomas de Maizière.|Wehrpflicht_in_Deutschland
+j||Deutschland führt den gesetzlichen Mindestlohn ein.|2015|Er lag am Anfang bei 8,50 Euro.|Mindestlohngesetz_(Deutschland)
+j||Der Flughafen Berlin Brandenburg öffnet.|2020|Der erste Termin war 2011 geplant.|Flughafen_Berlin_Brandenburg
+j||ChatGPT geht online.|2022|Nach fünf Tagen hatte es eine Million Nutzer.|ChatGPT
+j||Queen Elizabeth II. stirbt.|2022|Sie wurde 96 Jahre alt.|Elisabeth_II.
+j|s|Pluto verliert seinen Status als Planet.|2006|Das beschloss die Astronomische Union in Prag.|Pluto
+j|s|Der Vulkan Eyjafjallajökull stoppt den Flugverkehr in Europa.|2010|Die Asche trieb bis nach Mitteleuropa.|Eyjafjallajökull
+j|s|Kroatien tritt der EU bei.|2013|Es war das 28. Mitglied.|Kroatien
+j|s|Die Loveparade in Duisburg endet in einer Katastrophe.|2010|21 Menschen starben im Gedränge.|Unglück_bei_der_Loveparade_2010
+j|s|Die Ever Given steckt im Suezkanal fest.|2021|Sechs Tage ging dort nichts mehr.|Ever_Given
+j|s|Spotify wird in Stockholm gegründet.|2006|Öffentlich nutzen konnte man den Dienst ab 2008.|Spotify
+j|s|Das erste direkte Signal von Gravitationswellen wird gemessen.|2015|Bekannt gegeben wurde es im Februar danach.|Gravitationswelle
+j|s|Air Berlin stellt den Flugbetrieb ein.|2017|Es war Deutschlands zweitgrößte Fluggesellschaft.|Air_Berlin
+j|s|Das Spiel „Grand Theft Auto V“ erscheint.|2013|In drei Tagen brachte es eine Milliarde Dollar ein.|Grand_Theft_Auto_V
+j|s|Der Film „Avatar“ startet im Kino.|2009|Er löste „Titanic“ als erfolgreichsten Film ab.|Avatar_–_Aufbruch_nach_Pandora
+j|s|In London findet zum dritten Mal Olympia statt.|2012|Davor waren die Spiele 1908 und 1948 dort.|Olympische_Sommerspiele_2012
+z||Stay hungry. Stay foolish.|Rede an der Universität Stanford, 2005|Steve Jobs|Bill Gates|Elon Musk|Mark Zuckerberg|Er zitierte damit selbst den „Whole Earth Catalog“.|Steve_Jobs
+z||Wir schaffen das.|Pressekonferenz, 2015|Angela Merkel|Gerhard Schröder|Joachim Gauck|Sigmar Gabriel|Es ging um die Aufnahme von Geflüchteten.|Wir_schaffen_das
+z||Yes, we can!|Wahlkampf, 2008|Barack Obama|Bill Clinton|Joe Biden|Hillary Clinton|Auf Deutsch: Ja, wir können das.|Barack_Obama
+z||Ich bin schwul, und das ist auch gut so.|Parteitag, 2001|Klaus Wowereit|Guido Westerwelle|Ole von Beust|Volker Beck|Kurz danach wurde er Regierender Bürgermeister von Berlin.|Klaus_Wowereit
+z||Das Internet ist für uns alle Neuland.|Pressekonferenz, 2013|Angela Merkel|Edmund Stoiber|Peter Altmaier|Horst Seehofer|Neben ihr stand Barack Obama.|Neuland
+z|s|Whatever it takes.|Rede in London, 2012|Mario Draghi|Christine Lagarde|Wolfgang Schäuble|Angela Merkel|Er leitete die Europäische Zentralbank und versprach, alles für den Euro zu tun.|Mario_Draghi
+z||How dare you? Wie könnt ihr es wagen?|Rede bei den Vereinten Nationen, 2019|Greta Thunberg|Malala Yousafzai|Luisa Neubauer|Emma Watson|Sie warf den Mächtigen Untätigkeit beim Klima vor.|Greta_Thunberg
+z|s|Ein Kind, ein Lehrer, ein Buch und ein Stift können die Welt verändern.|Rede bei den Vereinten Nationen, 2013|Malala Yousafzai|Michelle Obama|Greta Thunberg|Nelson Mandela|Sie hielt die Rede an ihrem 16. Geburtstag.|Malala_Yousafzai
