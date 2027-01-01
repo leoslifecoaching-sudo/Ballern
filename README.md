@@ -1,10 +1,11 @@
 # Ballern
-# Hit-Jahrgang
+# Ohrwurm (früher Hit-Jahrgang)
 
 Musik-Partyspiel: Lied hören, Jahr, Interpret und Titel raten, Punkte sammeln.
 
 - `hit/`: Fertige Webversion mit QR-Code. Sie läuft unter morningshow2grow.eu/hit. Zum Veröffentlichen den Ordner in das Projekt der Webseite kopieren.
-- `bau/mk.py`: Erzeugt `hit/index.html`. Stile und gemeinsame Funktionen kommen aus `claude-version/page.html`. Änderungen an der Webversion hier machen, nicht in `hit/index.html`.
+- `hit/index.html`: direkt bearbeiten. `bau/app.py` übersetzt es für ältere Fernseher-Browser (braucht `npm install`).
+- Spielarten: nur Handys (`#host`, läuft von allein), großer Bildschirm (`#TV`, kurz morningshow2grow.eu/tv), Anzeige eines laufenden Spiels (`#TV` plus Code). Test: `node tests/qr-modi.js WEBSITE-ORDNER`.
 - `bau/laender.txt`: Herkunftsländer. `bau/laender.py` trägt sie in `hit/songs.json` ein, nach jedem Lauf von `katalog/final.py` ausführen.
 - `bau/hinweise.txt`: Ereignisse je Jahr für die Hinweise im Spiel, mit `|` getrennt.
 - `claude-version/`: Erste Version als Claude-Artifact, ein Handy geht herum. `build.py` setzt die Lieder in `page.html` ein, `ids.py` sucht die YouTube-Links.
@@ -24,7 +25,7 @@ Quiz allein oder gegen Freunde: Zitate, Denker, Geschichte, Wissen, Mythen, Jahr
 - `bau/mehr.txt`: Allgemeinwissen, eine Frage pro Zeile.
 - `bau/fragen.py`: die übrigen Fragen mit Erklärung und Quelle. Nach Änderungen ausführen, es schreibt `denker/fragen.json`. Zahlen als Quelle stehen in `bau/quellen.json`.
 - Test: `node tests/denker.js 1` (Ablauf) und `node tests/denker.js 2` (jede Frage einmal).
-- `denker/duell.js`: Modus gegen Freunde (Raum, Joker, Sonderfragen, ewige Rangliste). Verbindung über PeerJS wie beim Hit-Jahrgang. Test: `node tests/duell.js`.
+- `denker/duell.js`: Modus gegen Freunde (Raum, Joker, Sonderfragen, ewige Rangliste). Verbindung über PeerJS wie beim Ohrwurm. Test: `node tests/duell.js`.
 - `denker/zug.js`: Abwechselnd spielen, ohne gleichzeitig online zu sein. Der Spielstand steckt im Link. Test: `node tests/zug.js`.
 - `bau/logo.py`: zeichnet das Spielefabrik-Logo (braucht fonttools und brotli).
 - `hustlebro/`: App mit Menü für alle Spiele, neue Spiele in `spiele.js` eintragen. `bau/app.py` baut alles in die Website, Test: `node tests/app.js WEBSITE-ORDNER`.
