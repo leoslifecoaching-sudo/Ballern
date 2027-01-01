@@ -1,0 +1,164 @@
+t||Wer baute 1941 mit der Z3 den ersten funktionsfähigen programmgesteuerten Digitalrechner?|Konrad Zuse|Alan Turing|John von Neumann|Howard Aiken|Der Berliner Ingenieur arbeitete dafür mit Telefon-Relais. Die Z3 wurde im Krieg zerstört.|Zuse_Z3
+t||Wer entwickelte Ende der 1980er am CERN das World Wide Web?|Tim Berners-Lee|Bill Gates|Vint Cerf|Steve Wozniak|Er schlug es 1989 vor, damit Forschende ihr Wissen leichter teilen können.|Tim_Berners-Lee
+t||Wer druckte in Mainz um 1450 mit beweglichen Lettern aus Metall?|Johannes Gutenberg|Albrecht Dürer|Lucas Cranach|Aldus Manutius|Seine berühmte Bibel hat meist 42 Zeilen pro Seite. In Ostasien druckte man schon früher mit beweglichen Zeichen.|Johannes_Gutenberg
+t||Wer verbesserte ab 1765 die Dampfmaschine entscheidend durch einen getrennten Kondensator?|James Watt|George Stephenson|Thomas Newcomen|Isambard Kingdom Brunel|Erfunden hat er sie nicht. Newcomens Maschine lief schon 1712.|James_Watt
+t||Wer meldete 1886 ein Fahrzeug mit Gasmotor zum Patent an, das als erstes modernes Auto gilt?|Carl Benz|Gottlieb Daimler|Henry Ford|Nicolaus Otto|Seine Frau Bertha machte 1888 mit einem späteren Modell die erste lange Fahrt: von Mannheim nach Pforzheim.|Benz_Patent-Motorwagen_Nummer_1
+t||Wo kaufte Bertha Benz 1888 auf ihrer berühmten Fahrt den Treibstoff?|In einer Apotheke|An einem Bahnhof|In einer Brauerei|Auf einem Markt|In Wiesloch bekam sie Ligroin, ein Reinigungsmittel. Die Apotheke gilt als erste Tankstelle der Welt.|Bertha_Benz
+t||Wem gelangen ab 1891 die ersten wiederholten Gleitflüge?|Otto Lilienthal|Ferdinand von Zeppelin|Hugo Junkers|Louis Blériot|Er studierte den Flug der Störche. 1896 stürzte er ab und starb am Tag darauf.|Otto_Lilienthal
+t||Wer entdeckte 1895 in Würzburg die X-Strahlen?|Wilhelm Conrad Röntgen|Heinrich Hertz|Max von Laue|Robert Bunsen|Er bekam 1901 den allerersten Nobelpreis für Physik und verzichtete auf ein Patent.|Wilhelm_Conrad_R%C3%B6ntgen
+t||Wer wies Ende der 1880er als Erster elektromagnetische Wellen im Labor nach?|Heinrich Hertz|Guglielmo Marconi|Nikola Tesla|Michael Faraday|Nach ihm ist die Einheit für Schwingungen pro Sekunde benannt.|Heinrich_Hertz
+t|s|Wer schrieb 1843 ein Verfahren für Babbages Rechenmaschine auf, das oft als erstes Computerprogramm gilt?|Ada Lovelace|Mary Somerville|Grace Hopper|Sophie Germain|Ihr Vater war der Dichter Lord Byron. Wie viel davon von ihr selbst stammt, wird diskutiert.|Ada_Lovelace
+t|s|Welche Hollywood-Schauspielerin meldete 1941 ein Patent für eine Funksteuerung mit Frequenzsprüngen an?|Hedy Lamarr|Greta Garbo|Ingrid Bergman|Rita Hayworth|Gemeinsam mit dem Komponisten George Antheil. Es sollte Torpedos vor Störsendern schützen.|Hedy_Lamarr
+t|s|Welche Informatikerin prägte mit ihrer Arbeit an Compilern die Sprache COBOL?|Grace Hopper|Margaret Hamilton|Ada Lovelace|Katherine Johnson|In ihrem Team klebte man 1947 eine echte Motte ins Logbuch, als „ersten tatsächlichen Fall eines gefundenen Bugs“.|Grace_Hopper
+t|s|Wer leitete die Entwicklung der Bordsoftware für das Apollo-Programm am MIT?|Margaret Hamilton|Katherine Johnson|Grace Hopper|Wernher von Braun|Ein Foto zeigt sie neben einem Papierstapel, so hoch wie sie selbst: der ausgedruckte Code.|Margaret_Hamilton_(Wissenschaftlerin)
+t||Wie hieß der erste künstliche Satellit, der 1957 ins All flog?|Sputnik 1|Explorer 1|Luna 2|Telstar|Die sowjetische Kugel piepste rund drei Wochen lang aus dem All.|Sputnik_1
+t||Wer war 1961 der erste Mensch im Weltall?|Juri Gagarin|Neil Armstrong|Alan Shepard|Alexei Leonow|Sein Flug mit Wostok 1 dauerte weniger als zwei Stunden.|Juri_Alexejewitsch_Gagarin
+t||Wer flog 1963 als erste Frau ins All?|Walentina Tereschkowa|Sally Ride|Swetlana Sawizkaja|Mae Jemison|Sie war vorher Arbeiterin in einer Textilfabrik und Fallschirmspringerin.|Walentina_Wladimirowna_Tereschkowa
+t|s|Wer schickte 1971 die erste E-Mail zwischen zwei Computern im Netz und wählte dafür das @-Zeichen?|Ray Tomlinson|Vint Cerf|Tim Berners-Lee|Paul Baran|Was genau drinstand, wusste er später nicht mehr. Es war nur ein Test.|Ray_Tomlinson
+t|s|Wofür steht das G in 5G?|Generation|Gigabit|Global|Gigahertz|Es ist die fünfte Generation des Mobilfunks.|5G
+t||Was erfand Alfred Nobel, der Stifter der Nobelpreise?|Das Dynamit|Das Schießpulver|Den Kunstdünger|Das Streichholz|Das Patent bekam er 1867. Sein Testament von 1895 stiftete die Preise.|Alfred_Nobel
+t|s|Welches Verfahren macht aus Luftstickstoff Ammoniak und damit Dünger für Milliarden Menschen?|Haber-Bosch-Verfahren|Bessemer-Verfahren|Fischer-Tropsch-Synthese|Solvay-Verfahren|Fritz Haber forschte auch an Giftgas für den Ersten Weltkrieg. Segen und Schrecken in einer Person.|Haber-Bosch-Verfahren
+t||Aus welchem Land stammt die Firma LEGO?|Dänemark|Schweden|Deutschland|Niederlande|Der Name kommt von „leg godt“: spiel gut. Der heutige Stein wurde 1958 zum Patent angemeldet.|Lego
+t|s|Wer baute 1800 die erste Batterie, eine Säule aus Kupfer, Zink und feuchter Pappe?|Alessandro Volta|Luigi Galvani|André-Marie Ampère|Georg Simon Ohm|Nach ihm ist die Einheit Volt benannt.|Alessandro_Volta
+t|s|Welcher Arzt erkannte 1847 in Wien, dass Händewaschen Mütter vor dem Kindbettfieber schützt?|Ignaz Semmelweis|Robert Koch|Rudolf Virchow|Sigmund Freud|Viele Kollegen lehnten ihn ab. Er starb 1865 in einer Anstalt.|Ignaz_Semmelweis
+t||Womit schützte Edward Jenner 1796 ein Kind vor den Pocken?|Mit Kuhpocken|Mit Schimmelpilzen|Mit Chinarinde|Mit Schlangengift|Vom lateinischen Wort für Kuh, „vacca“, kommt das Wort Vakzine.|Edward_Jenner
+t|s|Welcher Forscher fand 1882 den Erreger der Tuberkulose?|Robert Koch|Louis Pasteur|Emil von Behring|Paul Ehrlich|Er bekam dafür 1905 den Medizin-Nobelpreis.|Robert_Koch
+t|s|Wer fand ein Mittel, das als erstes gezielt gegen Syphilis wirkte, und nannte so etwas „Zauberkugel“?|Paul Ehrlich|Robert Koch|Gerhard Domagk|Alexander Fleming|Salvarsan kam 1910 auf den Markt.|Paul_Ehrlich
+t|s|Welche Frau gewann 2020 zusammen mit Jennifer Doudna den Chemie-Nobelpreis für die Genschere CRISPR/Cas9?|Emmanuelle Charpentier|Frances Arnold|Katalin Karikó|Ada Yonath|Die Französin forscht in Berlin.|Emmanuelle_Charpentier
+t|s|Wer bekam 2023 mit Drew Weissman den Medizin-Nobelpreis für die Grundlagen der mRNA-Impfstoffe?|Katalin Karikó|Özlem Türeci|Emmanuelle Charpentier|Tu Youyou|Jahrelang bekam sie für ihre Idee kaum Fördergeld.|Katalin_Karik%C3%B3
+t||Welches Passagierschiff sank im April 1912 auf seiner ersten Fahrt?|Titanic|Lusitania|Britannic|Queen Mary|Rund 1.500 Menschen starben im Nordatlantik.|RMS_Titanic
+t|s|Was verbrannte 1937 beim Landen in Lakehurst?|Das Luftschiff Hindenburg|Ein Raketenflugzeug|Das Flugboot Do X|Eine Montgolfière|Es war mit brennbarem Wasserstoff gefüllt. 36 Menschen starben.|LZ_129
+l||Wer schrieb „Die Verwandlung“, in der ein Mann als Ungeziefer aufwacht?|Franz Kafka|Hermann Hesse|Thomas Mann|Robert Musil|Kafka bat seinen Freund Max Brod, den Nachlass zu verbrennen. Brod tat es nicht.|Franz_Kafka
+l||Welcher Roman beginnt mit „Nennt mich Ismael“?|Moby-Dick|Robinson Crusoe|Die Schatzinsel|Der alte Mann und das Meer|Mit diesem Buch wurde Herman Melville erst lange nach seinem Tod weltberühmt.|Moby-Dick
+l||Wer schrieb „1984“ und „Farm der Tiere“?|George Orwell|Aldous Huxley|Ray Bradbury|H. G. Wells|Er hieß eigentlich Eric Arthur Blair.|George_Orwell
+l||Wer schrieb „Schöne neue Welt“?|Aldous Huxley|George Orwell|Jules Verne|Ray Bradbury|In dem Roman von 1932 hält die Droge Soma die Menschen bei Laune.|Sch%C3%B6ne_neue_Welt
+l||Wer begann mit 18 Jahren, die Geschichte von Frankenstein zu schreiben?|Mary Shelley|Jane Austen|Charlotte Brontë|Emily Dickinson|Die Idee entstand 1816 am Genfersee, in einem verregneten „Jahr ohne Sommer“.|Mary_Shelley
+l||Wem verkauft Faust seine Seele?|Mephisto|Samiel|Luzifer|Alberich|Goethe arbeitete rund 60 Jahre an dem Stoff.|Faust._Eine_Trag%C3%B6die.
+l||Wer schrieb „Nathan der Weise“ mit der berühmten Ringparabel?|Gotthold Ephraim Lessing|Friedrich Schiller|Heinrich von Kleist|Christoph Martin Wieland|Das Stück von 1779 wirbt für Toleranz zwischen Judentum, Christentum und Islam.|Nathan_der_Weise
+l||Wer schrieb den Roman „Buddenbrooks“ und bekam 1929 den Literaturnobelpreis?|Thomas Mann|Heinrich Mann|Hermann Hesse|Gerhart Hauptmann|Der Roman erzählt vom Abstieg einer Lübecker Kaufmannsfamilie.|Buddenbrooks
+l||Wer schrieb „Der Steppenwolf“ und „Siddhartha“?|Hermann Hesse|Stefan Zweig|Robert Musil|Rainer Maria Rilke|1946 bekam er den Literaturnobelpreis.|Hermann_Hesse
+l||Von wem ist die „Dreigroschenoper“, mit Musik von Kurt Weill?|Bertolt Brecht|Erich Kästner|Frank Wedekind|Ödön von Horváth|Aus ihr stammt „Die Moritat von Mackie Messer“.|Die_Dreigroschenoper
+l|s|Welcher Dichter schrieb „Denk ich an Deutschland in der Nacht, dann bin ich um den Schlaf gebracht“?|Heinrich Heine|Georg Büchner|Ferdinand Freiligrath|Kurt Tucholsky|Er schrieb es 1843 im Exil in Paris. Im Gedicht sehnt er sich auch nach seiner Mutter.|Nachtgedanken_(Heine)
+l|s|Wer schrieb die „Todesfuge“?|Paul Celan|Nelly Sachs|Else Lasker-Schüler|Gottfried Benn|Celans Eltern kamen in einem Lager in Transnistrien ums Leben. Aus dem Gedicht stammt die Zeile „der Tod ist ein Meister aus Deutschland“.|Todesfuge
+l|s|Welcher Dichter verbrachte die zweite Hälfte seines Lebens in einem Turm in Tübingen?|Friedrich Hölderlin|Eduard Mörike|Novalis|Clemens Brentano|Der Schreiner Ernst Zimmer nahm ihn 1807 auf. Hölderlin blieb dort 36 Jahre, bis zu seinem Tod.|Friedrich_H%C3%B6lderlin
+l|s|Wer schrieb „Woyzeck“, starb mit 23 Jahren und gab einem großen Literaturpreis den Namen?|Georg Büchner|Heinrich von Kleist|Christian Dietrich Grabbe|Ludwig Börne|Büchner wurde auch als Revolutionär gesucht. Von ihm stammt „Friede den Hütten! Krieg den Palästen!“|Georg_B%C3%BCchner
+l||Welcher Dichter führt uns in der „Göttlichen Komödie“ durch Hölle, Läuterungsberg und Paradies?|Dante Alighieri|Francesco Petrarca|Giovanni Boccaccio|Torquato Tasso|Durch die Hölle führt ihn der römische Dichter Vergil.|G%C3%B6ttliche_Kom%C3%B6die
+l||Welcher Ritter kämpft gegen Windmühlen?|Don Quijote|Parzival|Lancelot|Götz von Berlichingen|Miguel de Cervantes veröffentlichte den ersten Teil 1605.|Don_Quijote
+l||Wie heißt die Königin von Dänemark in Shakespeares „Hamlet“?|Gertrude|Ophelia|Cordelia|Portia|Sie ist Hamlets Mutter und heiratet den Mörder seines Vaters.|Hamlet
+l||Wer schrieb „Krieg und Frieden“ und „Anna Karenina“?|Leo Tolstoi|Fjodor Dostojewski|Anton Tschechow|Iwan Turgenew|Mit 82 lief er heimlich von zu Hause weg und starb auf einem kleinen Bahnhof.|Lew_Nikolajewitsch_Tolstoi
+l|s|Welcher Roman spielt am 16. Juni 1904 in Dublin?|Ulysses|Mrs Dalloway|Das Bildnis des Dorian Gray|Dracula|James-Joyce-Fans feiern den Tag jedes Jahr als Bloomsday.|Ulysses
+l|s|Welcher Autor lehnte 1964 den Literaturnobelpreis ab?|Jean-Paul Sartre|Samuel Beckett|Albert Camus|Boris Pasternak|Er wollte sich nicht zur Institution machen lassen. Pasternak musste 1958 auf Druck der Sowjetunion verzichten.|Jean-Paul_Sartre
+l|s|Wer schrieb „Hundert Jahre Einsamkeit“?|Gabriel García Márquez|Pablo Neruda|Jorge Luis Borges|Mario Vargas Llosa|Es spielt im erfundenen Dorf Macondo. 1982 bekam der Kolumbianer den Nobelpreis.|Hundert_Jahre_Einsamkeit
+l|s|Wer bekam als erste Frau den Literaturnobelpreis, 1909?|Selma Lagerlöf|Bertha von Suttner|Pearl S. Buck|Sigrid Undset|Die Schwedin schrieb auch „Nils Holgersson“.|Selma_Lagerl%C3%B6f
+l||Wer malte die Decke der Sixtinischen Kapelle?|Michelangelo|Leonardo da Vinci|Raffael|Sandro Botticelli|Er sah sich vor allem als Bildhauer. Die Decke entstand von 1508 bis 1512.|Sixtinische_Kapelle
+l||Welches Bild malte Picasso 1937 nach der Bombardierung einer baskischen Stadt?|Guernica|Les Demoiselles d’Avignon|Der Schrei|Die Erschießung der Aufständischen|Die Stadt wurde von der deutschen Legion Condor und italienischen Flugzeugen zerstört.|Guernica_(Bild)
+l||Wer malte „Der Schrei“?|Edvard Munch|Egon Schiele|Ernst Ludwig Kirchner|James Ensor|Der Norweger schuf davon mehrere Fassungen.|Der_Schrei
+l|s|Wer malte „Der Kuss“ mit viel echtem Gold?|Gustav Klimt|Egon Schiele|Alfons Mucha|Oskar Kokoschka|Das Bild hängt im Belvedere in Wien.|Der_Kuss_(Klimt)
+l|s|Wer stellte 1917 ein Urinal als Kunstwerk unter dem Titel „Fountain“ vor?|Marcel Duchamp|Man Ray|Salvador Dalí|Joseph Beuys|Signiert war es mit „R. Mutt“. Die Ausstellung zeigte es nicht.|Fountain_(Duchamp)
+l||Welche mexikanische Malerin machte ihren Schmerz zum Thema vieler Selbstbildnisse?|Frida Kahlo|Tamara de Lempicka|Georgia O’Keeffe|Leonora Carrington|Seit einem Busunglück mit 18 lebte sie mit schweren Verletzungen.|Frida_Kahlo
+l||Wer komponierte „Die Zauberflöte“?|Wolfgang Amadeus Mozart|Ludwig van Beethoven|Joseph Haydn|Carl Maria von Weber|Uraufführung war am 30. September 1791 in Wien. Gut zwei Monate später starb Mozart.|Die_Zauberfl%C3%B6te
+l|s|Wer leitete 1829 die Wiederaufführung von Bachs Matthäus-Passion und machte Bach wieder bekannt?|Felix Mendelssohn Bartholdy|Robert Schumann|Franz Liszt|Johannes Brahms|Er war erst 20 Jahre alt.|Felix_Mendelssohn_Bartholdy
+l|s|Bei welchem Ballett von Strawinsky kam es 1913 in Paris zum Skandal?|Le sacre du printemps|Schwanensee|Der Feuervogel|Petruschka|Im Publikum wurde gelacht, gepfiffen und gestritten. Heute ist es ein Klassiker.|Le_sacre_du_printemps
+l|s|Wie viele Sekunden Stille stecken in John Cages berühmtem Stück „4′33″“?|273|100|180|433|4 Minuten und 33 Sekunden. Musik ist dann, was im Raum zu hören ist.|4%E2%80%B233%E2%80%B3
+w||Welches chemische Element hat das Symbol Au?|Gold|Silber|Aluminium|Argon|Vom lateinischen „aurum“.|Gold
+w||Welches Gas macht den größten Teil unserer Luft aus?|Stickstoff|Sauerstoff|Kohlendioxid|Argon|Rund 78 Prozent. Sauerstoff kommt nur auf etwa 21.|Luft
+w|s|Welches ist das häufigste Element im Universum?|Wasserstoff|Helium|Sauerstoff|Kohlenstoff|Sterne gewinnen ihre Energie, indem sie ihn zu Helium verschmelzen.|Wasserstoff
+w||Welche Stadt liegt auf zwei Kontinenten?|Istanbul|Kairo|Athen|Tiflis|Der Bosporus trennt den europäischen vom asiatischen Teil.|Istanbul
+w||Welches Land hat die meisten Zeitzonen, wenn man alle Gebiete mitzählt?|Frankreich|Russland|USA|China|Wegen der Überseegebiete sind es zwölf. Russland hat elf, China nur eine.|Zeitzone
+w||Welches ist der flächenmäßig kleinste Staat der Welt?|Vatikanstadt|Monaco|San Marino|Liechtenstein|Nicht einmal ein halber Quadratkilometer.|Vatikanstadt
+w||Wie heißt die Hauptstadt von Kanada?|Ottawa|Toronto|Montreal|Vancouver|Königin Victoria wählte sie 1857 aus.|Ottawa
+w|s|Wie heißt die Hauptstadt der Türkei?|Ankara|Istanbul|Izmir|Antalya|Seit 1923, dem Jahr, in dem Atatürk die Republik ausrief.|Ankara
+w|s|Welcher See ist der tiefste der Erde?|Baikalsee|Tanganjikasee|Kaspisches Meer|Titicacasee|Über 1.600 Meter tief. Er enthält rund ein Fünftel des flüssigen Süßwassers an der Oberfläche.|Baikalsee
+w|s|Welches Land grenzt an die meisten anderen Staaten, gemeinsam mit Russland?|China|Brasilien|Indien|Deutschland|Beide haben je 14 Nachbarstaaten.|Volksrepublik_China
+w||Welches Organ bildet das Insulin?|Bauchspeicheldrüse|Leber|Niere|Milz|Insulin senkt den Blutzucker. 1922 wurde damit erstmals ein Mensch behandelt.|Insulin
+w|s|Welche Blutgruppe gilt als Universalspender für rote Blutkörperchen?|0 negativ|AB positiv|A positiv|B negativ|Karl Landsteiner entdeckte die Blutgruppen 1900/1901 in Wien.|AB0-System
+w|s|Wie heißt der kleinste Knochen im menschlichen Körper?|Steigbügel|Amboss|Hammer|Steißbein|Er sitzt im Mittelohr und ist nur etwa 3 Millimeter groß.|Steigb%C3%BCgel_(Anatomie)
+w||Wie nennt man den Vorgang, mit dem Pflanzen aus Licht, Wasser und CO₂ Zucker machen?|Fotosynthese|Osmose|Gärung|Zellatmung|Nebenbei entsteht der Sauerstoff, den wir atmen.|Photosynthese
+w|s|Welches Säugetier kann aktiv fliegen?|Fledermaus|Flughörnchen|Gleitbeutler|Kolugo|Die anderen drei gleiten nur.|Flederm%C3%A4use
+w|s|Welche Tiere legen Eier und säugen trotzdem ihre Jungen?|Schnabeltiere|Koalas|Gürteltiere|Pinguine|Auch die Ameisenigel tun das. Es gibt sie nur in Australien und Neuguinea.|Schnabeltier
+w||Wie viele Zähne hat ein vollständiges Gebiss bei Erwachsenen, mit Weisheitszähnen?|32|28|30|36|Das Milchgebiss hat nur 20.|Gebiss
+w|s|Wie nennt man eine Zahl mit genau zwei Teilern, der 1 und sich selbst, und welche ist die kleinste?|Primzahl, die 2|Primzahl, die 1|Quadratzahl, die 4|Primzahl, die 3|Die 2 ist auch die einzige gerade Primzahl.|Primzahl
+w|s|Welcher Mathematiker soll als Kind die Zahlen von 1 bis 100 blitzschnell zusammengezählt haben?|Carl Friedrich Gauß|Leonhard Euler|Gottfried Wilhelm Leibniz|Bernhard Riemann|Das Ergebnis ist 5.050. Die Geschichte ist eine gern erzählte Anekdote.|Carl_Friedrich_Gau%C3%9F
+w|s|Wie lautet Newtons zweites Gesetz in Kurzform?|Kraft gleich Masse mal Beschleunigung|Energie gleich Masse mal Licht|Druck gleich Kraft mal Fläche|Arbeit gleich Kraft durch Weg|Es steht in seiner „Principia“ von 1687.|Newtonsche_Gesetze
+w|s|Wie heißt die Grenze um ein Schwarzes Loch, hinter der nichts mehr zurückkommt?|Ereignishorizont|Photosphäre|Roche-Grenze|Akkretionsscheibe|2019 zeigte ein Netz aus Radioteleskopen das erste Bild vom Schatten eines Schwarzen Lochs.|Ereignishorizont
+w|s|Auf welchem Himmelskörper steht der Olympus Mons, der höchste Vulkan im Sonnensystem?|Mars|Venus|Io|Mond|Er ist über 20 Kilometer hoch.|Olympus_Mons
+w|s|Welcher Wissenschaftler stellte 1912 die Theorie vor, dass Kontinente wandern?|Alfred Wegener|Alexander von Humboldt|Charles Lyell|Ernst Haeckel|Viele lachten ihn aus. Erst in den 1960ern setzte sich die Plattentektonik durch.|Alfred_Wegener
+w|s|Wer ordnete 1869 die Elemente so, dass er noch unbekannte vorhersagen konnte?|Dmitri Mendelejew|Antoine Lavoisier|John Dalton|Justus von Liebig|Gallium, Scandium und Germanium wurden später gefunden und passten in seine Lücken.|Dmitri_Iwanowitsch_Mendelejew
+g||Welches Ereignis am 14. Juli 1789 wurde zum Symbol der Französischen Revolution?|Der Sturm auf die Bastille|Die Hinrichtung des Königs|Der Ballhausschwur|Napoleons Krönung|Im Gefängnis saßen an dem Tag nur sieben Gefangene.|Sturm_auf_die_Bastille
+g||Welche Stadt begrub der Vesuv im Jahr 79 unter Asche?|Pompeji|Syrakus|Karthago|Ostia|Auch Herculaneum ging unter. Plinius der Jüngere beschrieb den Ausbruch in Briefen.|Pompeji
+g||Welcher Vertrag beendete 1648 den Dreißigjährigen Krieg?|Der Westfälische Friede|Der Augsburger Religionsfriede|Der Friede von Utrecht|Der Wiener Kongress|Verhandelt wurde in Münster und Osnabrück.|Westf%C3%A4lischer_Friede
+g|s|Welche Königin regierte Großbritannien fast 64 Jahre und prägte ein ganzes Zeitalter?|Victoria|Elisabeth I.|Anne|Maria Stuart|Von 1837 bis 1901. Länger schaffte es nur Elisabeth II.|Victoria_(Vereinigtes_K%C3%B6nigreich)
+g|s|Wer segelte als Erster mit einer Flotte los, die am Ende die ganze Erde umrundete, und starb unterwegs?|Ferdinand Magellan|Vasco da Gama|James Cook|Francis Drake|Er starb 1521 auf den Philippinen. Von rund 240 Männern kamen auf dem Schiff Victoria nur 18 zurück.|Ferdinand_Magellan
+g|s|Welcher Herrscher ließ die Terrakotta-Armee für sein Grab bauen?|Qin Shihuangdi|Kublai Khan|Dschingis Khan|Ashoka|Bauern entdeckten sie 1974 beim Graben eines Brunnens.|Terrakotta-Armee
+g|s|Wie hieß die Geheimpolizei der DDR im vollen Namen?|Ministerium für Staatssicherheit|Amt für Volksschutz|Komitee für Sicherheit|Zentrale Volkspolizei|Zuletzt hatte sie rund 91.000 hauptamtliche Mitarbeitende.|Ministerium_f%C3%BCr_Staatssicherheit
+g||Wer war der erste Bundeskanzler der Bundesrepublik?|Konrad Adenauer|Ludwig Erhard|Theodor Heuss|Willy Brandt|Er wurde 1949 mit einer Stimme Mehrheit gewählt, seiner eigenen eingerechnet.|Konrad_Adenauer
+g||Welcher Kanzler kniete 1970 am Mahnmal des Warschauer Ghettos?|Willy Brandt|Helmut Schmidt|Kurt Georg Kiesinger|Helmut Kohl|1971 bekam er den Friedensnobelpreis.|Kniefall_von_Warschau
+g|s|Welche Familie finanzierte in Florenz die Kunst der Renaissance?|Medici|Borgia|Sforza|Fugger|Ihr Reichtum kam aus dem Bankgeschäft.|Medici
+g|s|Welche Seuche tötete im 14. Jahrhundert etwa ein Drittel der Menschen in Europa?|Die Pest|Die Cholera|Die Pocken|Die Spanische Grippe|Das Bakterium wird meist durch Flöhe übertragen.|Schwarzer_Tod
+g|s|In welchem Land durften Frauen als Erstes landesweit wählen, seit 1893?|Neuseeland|Finnland|Frankreich|USA|Kate Sheppard hatte die Bewegung angeführt.|Frauenwahlrecht
+g|s|In welcher Stadt wurde 1914 Erzherzog Franz Ferdinand erschossen?|Sarajevo|Belgrad|Wien|Budapest|Wenige Wochen später begann der Erste Weltkrieg.|Attentat_von_Sarajevo
+g|s|Welche Stadt eroberten die Osmanen 1453 und beendeten damit das Byzantinische Reich?|Konstantinopel|Damaskus|Bagdad|Kairo|Sultan Mehmed II. führte die Belagerung an. Heute heißt die Stadt Istanbul.|Eroberung_von_Konstantinopel_(1453)
+g|s|Wie hieß die Partei, in der Nelson Mandela gegen die Apartheid kämpfte?|ANC|SWAPO|FRELIMO|ZANU|Er saß 27 Jahre im Gefängnis und wurde 1994 Präsident.|Nelson_Mandela
+d||Welcher Philosoph war der Lehrer Alexanders des Großen?|Aristoteles|Platon|Sokrates|Diogenes|Aristoteles selbst war 20 Jahre lang an Platons Akademie.|Aristoteles
+d||Wer schrieb mit Friedrich Engels das „Kommunistische Manifest“?|Karl Marx|Ferdinand Lassalle|Wladimir Lenin|August Bebel|Es erschien 1848 in London. Marx stammte aus Trier.|Manifest_der_Kommunistischen_Partei
+d||Welcher Denker schrieb „Der Fürst“ über Macht ohne Illusionen?|Niccolò Machiavelli|Thomas Hobbes|Thomas Morus|Erasmus von Rotterdam|Das Buch erschien 1532, erst nach seinem Tod.|Der_F%C3%BCrst
+d|s|Welcher Philosoph beschreibt den Naturzustand als „Krieg aller gegen alle“?|Thomas Hobbes|John Locke|Jean-Jacques Rousseau|David Hume|Sein „Leviathan“ von 1651 fordert deshalb einen starken Staat.|Leviathan_(Thomas_Hobbes)
+d|s|Wer prägte den Begriff „Schleier des Nichtwissens“ für ein Gedankenspiel über Gerechtigkeit?|John Rawls|Robert Nozick|Karl Popper|Jürgen Habermas|Gerecht sind Regeln, die du wählen würdest, ohne deinen Platz in der Gesellschaft zu kennen.|Schleier_des_Nichtwissens
+d|s|Wessen Regel lautet sinngemäß: Handle nur so, dass deine Maxime ein allgemeines Gesetz werden könnte?|Immanuel Kant|Jeremy Bentham|Baruch de Spinoza|John Stuart Mill|Das ist der kategorische Imperativ.|Kategorischer_Imperativ
+d|s|Welcher Philosoph verdiente sein Geld mit dem Schleifen von Linsen und wurde aus seiner Gemeinde verbannt?|Baruch de Spinoza|René Descartes|Gottfried Wilhelm Leibniz|Blaise Pascal|Er war 23, als ihn die jüdische Gemeinde in Amsterdam 1656 ausschloss.|Baruch_de_Spinoza
+d|s|Welcher Philosoph verlangte, dass wissenschaftliche Sätze widerlegbar sein müssen?|Karl Popper|Thomas S. Kuhn|Paul Feyerabend|Ludwig Wittgenstein|Ein Satz wie „Alle Schwäne sind weiß“ kippt durch einen einzigen schwarzen Schwan.|Karl_Popper
+d|s|Wer prägte den Begriff „Paradigmenwechsel“ für Umbrüche in der Wissenschaft?|Thomas S. Kuhn|Karl Popper|Max Weber|Michel Foucault|Sein Buch über wissenschaftliche Revolutionen erschien 1962.|Paradigmenwechsel
+d|s|Welche Schule gründete Zenon von Kition um 300 v. Chr. in einer bemalten Säulenhalle?|Die Stoa|Die Akademie|Den Kynismus|Die Skepsis|Die Halle hieß „Stoa poikile“, daher der Name.|Stoa
+d|s|Welcher Philosoph lehrte in seinem Garten, dass Seelenruhe und Freundschaft glücklich machen?|Epikur|Zenon von Kition|Pyrrhon|Heraklit|Mit Schlemmen hatte das wenig zu tun: Brot und Wasser reichten ihm oft.|Epikur
+d|s|Welche Britin forderte 1792 in einem Buch gleiche Bildung für Frauen?|Mary Wollstonecraft|Emmeline Pankhurst|Mary Shelley|Harriet Taylor Mill|Ihre Tochter war Mary Shelley, die „Frankenstein“ schrieb.|Mary_Wollstonecraft
+d|s|Welche Universalgelehrte und Äbtissin schrieb im 12. Jahrhundert über Heilkunde, Musik und Visionen?|Hildegard von Bingen|Mechthild von Magdeburg|Teresa von Ávila|Katharina von Siena|2012 nahm der Papst sie in den Heiligenkalender der Weltkirche auf und machte sie zur Kirchenlehrerin.|Hildegard_von_Bingen
+d|s|Wer entwickelte die Bedürfnispyramide, die man aus vielen Kursen kennt?|Abraham Maslow|Carl Rogers|Erik Erikson|B. F. Skinner|Die Pyramiden-Zeichnung selbst stammt nicht von ihm, sondern von späteren Autoren.|Maslowsche_Bed%C3%BCrfnishierarchie
+d|s|Welcher persische Gelehrte schrieb den „Kanon der Medizin“, der jahrhundertelang auch in Europa gelehrt wurde?|Avicenna (Ibn Sina)|Averroes (Ibn Ruschd)|Al-Chwarizmi|Omar Chayyam|Er lebte von etwa 980 bis 1037.|Avicenna
+d|s|Von wessen Namen kommt das Wort „Algorithmus“?|Al-Chwarizmi|Archimedes|Al-Kindi|Ada Lovelace|Der Gelehrte arbeitete im 9. Jahrhundert in Bagdad. Auch „Algebra“ geht auf ein Buch von ihm zurück.|Al-Chwarizmi
+z||Alle Tiere sind gleich, aber einige sind gleicher als andere.|Farm der Tiere, 1945 (übersetzt)|George Orwell|Aldous Huxley|Franz Kafka|Bertolt Brecht|So lautet am Ende das letzte Gebot der Schweine.|Farm_der_Tiere
+z||Alle glücklichen Familien sind einander ähnlich; jede unglückliche Familie ist auf ihre Weise unglücklich.|Erster Satz eines Romans, als Buch 1878 erschienen|Leo Tolstoi|Fjodor Dostojewski|Thomas Mann|Theodor Fontane|So beginnt „Anna Karenina“.|Anna_Karenina
+z||… es ist Zeit. Der Sommer war sehr groß.|Gedicht „Herbsttag“, geschrieben 1902|Rainer Maria Rilke|Hermann Hesse|Eduard Mörike|Stefan George|Davor steht nur ein Wort: „Herr:“|Herbsttag
+z||Und jedem Anfang wohnt ein Zauber inne.|Gedicht „Stufen“, 1941|Hermann Hesse|Rainer Maria Rilke|Erich Kästner|Joseph von Eichendorff|Es steht auch in seinem Roman „Das Glasperlenspiel“.|Stufen_(Hermann_Hesse)
+z||Man sieht nur mit dem Herzen gut. Das Wesentliche ist für die Augen unsichtbar.|Der kleine Prinz, 1943|Antoine de Saint-Exupéry|Michael Ende|Khalil Gibran|Victor Hugo|Das Geheimnis verrät der Fuchs. Der Autor war Pilot und verschwand 1944 auf einem Flug.|Der_kleine_Prinz
+z||Es gibt nichts Gutes, außer: Man tut es.|Epigramm „Moral“, 1936|Erich Kästner|Wilhelm Busch|Kurt Tucholsky|Joachim Ringelnatz|Ganz kurz, ganz klar. Er schrieb auch „Emil und die Detektive“.|Erich_K%C3%A4stner
+z|s|Dort, wo man Bücher verbrennt, verbrennt man auch am Ende Menschen.|Tragödie „Almansor“, 1823|Heinrich Heine|Bertolt Brecht|Carl von Ossietzky|Thomas Mann|Über 100 Jahre später verbrannten die Nazis auch seine Bücher.|Almansor_(Heine)
+z||Wer immer strebend sich bemüht, den können wir erlösen.|Drama, 1832|Johann Wolfgang von Goethe|Friedrich Schiller|Gotthold Ephraim Lessing|Novalis|Das verkünden die Engel am Ende von „Faust II“.|Faust._Der_Trag%C3%B6die_zweiter_Teil
+z||Früh übt sich, was ein Meister werden will.|Drama, 1804|Friedrich Schiller|Johann Wolfgang von Goethe|Heinrich von Kleist|Wilhelm Busch|Aus „Wilhelm Tell“.|Wilhelm_Tell_(Schiller)
+z|s|Ich habe einen Traum, dass meine vier kleinen Kinder eines Tages nicht nach ihrer Hautfarbe beurteilt werden.|Rede in Washington, 1963 (gekürzt, übersetzt)|Martin Luther King|Malcolm X|Nelson Mandela|John F. Kennedy|Vor über 200.000 Menschen am Lincoln Memorial.|I_Have_a_Dream
+z|s|Wovon man nicht sprechen kann, darüber muss man schweigen.|Letzter Satz eines Buches, 1921|Ludwig Wittgenstein|Martin Heidegger|Theodor W. Adorno|Karl Popper|Satz 7 des „Tractatus“. Danach kommt nichts mehr.|Tractatus_logico-philosophicus
+z|s|Der Mensch ist dazu verurteilt, frei zu sein.|Vortrag über den Existentialismus, 1945|Jean-Paul Sartre|Albert Camus|Martin Heidegger|Friedrich Nietzsche|Wir suchen uns nicht aus, geboren zu werden. Danach sind wir verantwortlich für alles, was wir tun.|Der_Existentialismus_ist_ein_Humanismus
+z|s|Der Mensch ist dem Menschen ein Wolf.|Komödie „Asinaria“, 3. oder 2. Jh. v. Chr. (sprichwörtlich verkürzt)|Plautus|Cicero|Seneca|Ovid|Bekannt wurde der Satz durch Thomas Hobbes, der ihn 1642 aufgriff.|Homo_homini_lupus
+m||Die Chinesen haben in ihrem ganzen Land nur eine offizielle Zeitzone.|1|Seit etwa 1949 gilt offiziell überall Peking-Zeit. Im Westen geht die Sonne deshalb sehr spät auf.|Zeitzone
+m||Bananen sind botanisch gesehen Beeren.|1|Erdbeeren dagegen nicht. Sie sind Sammelnussfrüchte.|Beere
+m||Thomas Edison hat als Erster eine Glühlampe gebaut.|0|Andere waren früher dran, zum Beispiel Joseph Swan. Edison machte sie ab 1879 alltagstauglich.|Gl%C3%BChlampe
+m||Kamele speichern Wasser in ihren Höckern.|0|Die Höcker bestehen aus Fett, einem Vorrat für schlechte Zeiten.|Kamele
+m||Haare und Nägel wachsen nach dem Tod weiter.|0|Die Haut trocknet aus und zieht sich zurück. Darum sieht es nur so aus.|Leichenerscheinung
+m||Der Eiffelturm ist im Sommer höher als im Winter.|1|Eisen dehnt sich bei Wärme aus. Es geht um mehrere Zentimeter.|Eiffelturm
+m||Oxford hatte schon eine Universität, als das Aztekenreich entstand.|1|In Oxford wurde schon um 1096 gelehrt. Tenochtitlan wurde erst 1325 gegründet.|University_of_Oxford
+m||Kleopatra lebte näher an der Mondlandung als am Bau der Cheops-Pyramide.|1|Die Pyramide war bei ihrer Geburt schon rund 2.500 Jahre alt. Bis zur Mondlandung dauerte es nur gut 2.000.|Kleopatra_VII.
+m||Glas ist eine sehr langsam fließende Flüssigkeit, darum sind alte Kirchenfenster unten dicker.|0|Glas ist ein fester Stoff. Alte Scheiben waren durch die Herstellung ungleich dick.|Glas
+m||Im Weltall ist Schall nicht zu hören, weil es dort fast keine Luft gibt.|1|Schall braucht einen Stoff, der schwingt. Der Knall bei Explosionen im Weltraum-Kino ist also erfunden.|Schall
+m||Strauße stecken bei Gefahr den Kopf in den Sand.|0|Sie rennen weg oder legen sich flach auf den Boden. Von Weitem sieht das dann so aus.|Afrikanischer_Strau%C3%9F
+m||Nero spielte Geige, während Rom brannte.|0|Die Geige gab es damals noch gar nicht. Nach Tacitus war Nero zu Beginn des Brandes nicht in der Stadt.|Gro%C3%9Fer_Brand_Roms
+m||Spinat enthält außergewöhnlich viel Eisen.|0|Er enthält Eisen, aber nicht mehr als viele andere Lebensmittel, etwa Linsen.|Spinat
+m||Honig kann bei richtiger Lagerung extrem lange haltbar sein.|1|Er enthält wenig Wasser und ist sauer. Das mögen Bakterien nicht.|Honig
+j||Die Berliner Mauer fällt.|1989|Am Abend des 9. November, nach einer missverständlichen Pressekonferenz von Günter Schabowski.|Berliner_Mauer
+j||Neil Armstrong betritt als erster Mensch den Mond.|1969|Am 21. Juli nach deutscher Zeit, mit Buzz Aldrin.|Apollo_11
+j||Kolumbus erreicht Amerika.|1492|Er hielt wohl bis zuletzt daran fest, Asien erreicht zu haben.|Christoph_Kolumbus
+j||Luther veröffentlicht seine 95 Thesen.|1517|Ob er sie wirklich an die Kirchentür schlug, ist umstritten.|95_Thesen
+j|s|Apple stellt das erste iPhone vor.|2007|Steve Jobs kündigte am 9. Januar drei Geräte an: iPod, Telefon und Internetgerät. Es war nur eins.|IPhone_(1._Generation)
+j|s|Newtons „Principia“ erscheint.|1687|Darin stehen die Gesetze der Bewegung und der Schwerkraft.|Philosophiae_Naturalis_Principia_Mathematica
+j|s|Darwins „Über die Entstehung der Arten“ erscheint.|1859|An der Idee hatte er rund 20 Jahre gearbeitet.|%C3%9Cber_die_Entstehung_der_Arten
+j|s|Einstein veröffentlicht die Spezielle Relativitätstheorie.|1905|In seinem „Wunderjahr“ arbeitete er noch am Patentamt in Bern.|Annus_mirabilis
+j||Der Eiffelturm wird eröffnet.|1889|Zur Weltausstellung in Paris. Eigentlich sollte er nach 20 Jahren wieder weg.|Eiffelturm
+j|s|In Deutschland fährt die erste Eisenbahn mit Dampflok: von Nürnberg nach Fürth.|1835|Die Lokomotive hieß „Adler“.|Ludwigseisenbahn
+j|s|Die USA erklären ihre Unabhängigkeit.|1776|Die Erklärung vom 4. Juli schrieb vor allem Thomas Jefferson.|Unabh%C3%A4ngigkeitserkl%C3%A4rung_der_Vereinigten_Staaten
+j|s|Die Reaktorkatastrophe von Tschernobyl.|1986|Am 26. April explodierte Block 4.|Nuklearkatastrophe_von_Tschernobyl
+j|s|Das Schaf Dolly kommt zur Welt.|1996|Das erste Säugetier, das aus einer erwachsenen Körperzelle geklont wurde.|Dolly_(Schaf)
+j|s|Shakespeare stirbt in Stratford.|1616|Am 23. April. Cervantes starb fast zur gleichen Zeit.|William_Shakespeare
+j|s|Die Brüder Montgolfier lassen Menschen im Heißluftballon fliegen.|1783|In Paris. Vorher hatten sie ein Schaf, eine Ente und einen Hahn getestet.|Montgolfi%C3%A8re
+j|s|Napoleon verliert die Schlacht bei Waterloo.|1815|Danach wurde er nach St. Helena verbannt.|Schlacht_bei_Waterloo
+j||Deutschland wird wiedervereinigt.|1990|Seitdem ist der 3. Oktober Feiertag.|Deutsche_Wiedervereinigung
+j|s|Howard Carter findet das Grab von Tutanchamun.|1922|Im Tal der Könige, mit fast vollständigem Grabschatz.|Tutanchamun
+j|s|Die erste Herztransplantation bei einem Menschen gelingt.|1967|Christiaan Barnard operierte in Kapstadt. Der Patient lebte noch 18 Tage.|Christiaan_Barnard
+j|s|Goethes „Die Leiden des jungen Werthers“ erscheint.|1774|Das Buch machte den 25-Jährigen in ganz Europa berühmt.|Die_Leiden_des_jungen_Werthers

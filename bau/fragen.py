@@ -219,9 +219,17 @@ j("J. R. R. Tolkien wird in Südafrika geboren.",1892,"Im Ersten Weltkrieg verlo
 j("„Peter Pan“ kommt in London auf die Bühne.",1904,"Der Junge, der nicht erwachsen werden wollte.",124,"Erwachsen werden heißt nicht, das innere Kind zu verlieren.")
 if __name__=="__main__":
     h=os.path.dirname(os.path.abspath(__file__));u=json.load(open(h+"/quellen.json"))
+    # mehr.txt: Allgemeinwissen. Art|s = schwer|Frage|richtig|3 falsche|Erklärung|Artikel. Zitate mit Werk, Mythen mit 1/0, Jahre mit Jahr
+    for l in open(h+"/mehr.txt").read().strip().split("\n"):
+        k,s,*x=l.split("|");W="https://de.wikipedia.org/wiki/"+x[-1]
+        if k=="z":z(x[0],x[1],x[2],"|".join(x[3:6]),x[6],W)
+        elif k=="m":m(x[0],x[1]=="1",x[2],W)
+        elif k=="j":j(x[0],int(x[1]),x[2],W)
+        else:{"d":d,"g":g,"w":w}.get(k,w)(x[0],x[1],"|".join(x[2:5]),x[5],W);F[-1]["k"]=k
+        if s:F[-1]["h"]=1
     for i,f in enumerate(F):
         if f["s"] in("pilz","digitalis"):f["s"]=u[f["s"]]
-        if isinstance(f["s"],int):f["s"]=u[str(f["s"])]
+        if isinstance(f["s"],int):f["s"]=u[str(f["s"])];f["o"]=1  # o = aus der eigenen Redaktion
         f["i"]=hashlib.md5((f["k"]+f.get("z",f["q"])).encode()).hexdigest()[:6]
         if not f["g"]:f.pop("g")
     json.dump(F,open(h+"/../denker/fragen.json","w"),ensure_ascii=False,separators=(",",":"))
