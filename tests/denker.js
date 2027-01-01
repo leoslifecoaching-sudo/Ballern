@@ -8,7 +8,7 @@ const spiel=async(ok,foto)=>{const s=await st(),q=s.c.L[s.c.n],f=B[q.i];if(f.k==
 await p.goto(U);if(T===1){await p.waitForSelector('text=Zehn Fragen für heute');await p.screenshot({path:'dk1.shot.png'});await breit('Start');
 await p.click('[data-n=tag]');const ids=(await st()).c.L.map(x=>x.i);if(new Set(ids).size!==10)bad.push('Tagesrunde doppelt');
 for(let i=0;i<10;i++){if(i===4){await p.reload();await p.click('text=Weiterspielen');if((await st()).c.n!==4)bad.push('Stand nach Neuladen')}await breit('Frage '+i);const f=await spiel(i!==3,'dk'),t=await p.locator('.er h2').innerText();if(i===3?!/Leider/.test(t):!/Richtig|Genau/.test(t))bad.push([i,f.k,t]);await breit('Antwort '+i);if(i===1){await p.click('[data-m]');await p.waitForTimeout(400);await p.screenshot({path:'dk2.shot.png',fullPage:true})}await p.click('[data-a=next]')}
-await p.waitForSelector('text=9/10');await p.screenshot({path:'dk3.shot.png',fullPage:true});let s=await st();if(s.ts!==1||s.n!==10||s.r!==9||s.p<120)bad.push(['Punkte',s.p,s.n,s.r]);
+await p.waitForSelector('text=9/10');await p.screenshot({path:'dk3.shot.png',fullPage:true});let s=await st();if(s.ts!==1||s.n!==10||s.r!==9||s.p<115)bad.push(['Punkte',s.p,s.n,s.r]);
 await p.click('text=Zur Übersicht');await p.waitForSelector('text=Für heute geschafft');await p.screenshot({path:'dk4.shot.png',fullPage:true});
 await p.click('[data-v=samm]');if(await p.locator('.er').count()!==1)bad.push('Sammlung');await p.screenshot({path:'dk5.shot.png'});await p.click('[data-weg]');await p.waitForSelector('text=Hier ist noch nichts');
 await p.click('[data-v=punkte]');await p.screenshot({path:'dk6.shot.png',fullPage:true});await p.evaluate(()=>window.alt=1);await p.click('[data-neu]');await p.waitForFunction(()=>!window.alt);

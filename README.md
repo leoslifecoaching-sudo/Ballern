@@ -21,3 +21,4 @@ Quiz zum Alleinspielen: Zitate, Denker, Geschichte, Wissen, Mythen, Jahre schät
 - `denker/`: die fertige App (`index.html` direkt bearbeiten). `sw.js` macht sie offline nutzbar.
 - `bau/fragen.py`: alle Fragen mit Erklärung und Quelle. Nach Änderungen ausführen, es schreibt `denker/fragen.json`. Zahlen als Quelle stehen in `bau/quellen.json`.
 - Test: `node tests/denker.js 1` (Ablauf) und `node tests/denker.js 2` (jede Frage einmal).
+- `denker/duell.js`: Modus gegen Freunde (Raum, Joker, Sonderfragen, ewige Rangliste). Verbindung über PeerJS wie beim Hit-Jahrgang. Test: `node tests/duell.js`.
