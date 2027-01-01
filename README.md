@@ -28,3 +28,4 @@ Quiz allein oder gegen Freunde: Zitate, Denker, Geschichte, Wissen, Mythen, Jahr
 - `denker/zug.js`: Abwechselnd spielen, ohne gleichzeitig online zu sein. Der Spielstand steckt im Link. Test: `node tests/zug.js`.
 - `bau/logo.py`: zeichnet das HustleBro-Logo (braucht fonttools und brotli).
 - `hustlebro/`: App mit Menü für alle Spiele, neue Spiele in `spiele.js` eintragen. `bau/app.py` baut alles in die Website, Test: `node tests/app.js WEBSITE-ORDNER`.
+- `denker/post.js`: verschlüsselte Züge und Push über ntfy.sh, `denker/geraet.js`: App und Browser verbinden, Kontakte. Tests: `node tests/post.js ORDNER`, `node tests/geraet.js ORDNER` (ntfy ist dort nachgebaut).
