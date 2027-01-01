@@ -1,6 +1,6 @@
 /* node tests/denker.js 1 (Ablauf) oder 2 (jede Frage einmal) */
 const T=+(process.argv[2]||1);const R=require('path').join(__dirname,'..'),{chromium}=require('playwright'),fs=require('fs'),http=require('http');
-const F=JSON.parse(fs.readFileSync(R+'/denker/fragen.json')),B=Object.fromEntries(F.map(f=>[f.i,f])),FO=R+'/../morningshow2grow-links/fonts/';
+const F=JSON.parse(fs.readFileSync(R+'/denker/fragen.json')).filter(f=>!f.x),B=Object.fromEntries(F.map(f=>[f.i,f])),FO=R+'/../morningshow2grow-links/fonts/';
 http.createServer((q,r)=>{let u=q.url.split('?')[0].replace(/\/$/,'/index.html');const f=u.startsWith('/fonts/')?FO+u.slice(7):R+u;fs.readFile(f,(e,d)=>{r.writeHead(e?404:200,{'content-type':f.endsWith('svg')?'image/svg+xml':f.endsWith('html')?'text/html':f.endsWith('js')?'text/javascript':f.endsWith('json')?'application/json':'application/octet-stream'});r.end(d)})}).listen(9310+T);
 (async()=>{const b=await chromium.launch(),er=[],bad=[],U='http://localhost:'+(9310+T)+'/denker/',c=await b.newContext({viewport:{width:360,height:740}}),p=await c.newPage();p.setDefaultTimeout(8000);p.on('pageerror',e=>er.push(e.message));p.on('console',m=>m.type()==='error'&&er.push(m.text()));
 const st=()=>p.evaluate(()=>JSON.parse(localStorage.dq)),breit=async w=>{if(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1||[...document.querySelectorAll('main *:not(.disc)')].some(e=>e.scrollWidth>e.clientWidth+2&&getComputedStyle(e).display!=='inline')))bad.push('zu breit: '+w)};
@@ -19,6 +19,6 @@ await p.waitForFunction(()=>navigator.serviceWorker.controller);await p.reload()
 for(const [w,h] of [[844,390],[1280,800]]){await p.setViewportSize({width:w,height:h});await p.evaluate(()=>neu('z'));await breit(w);await p.screenshot({path:`dk-${w}.shot.png`})}}else{await p.waitForSelector('.disc');await p.evaluate(()=>save());
 /* Alle Fragen jeder Art einmal: keine doppelt, alles passt auf kleine Handys */
 await p.setViewportSize({width:320,height:568});for(const k of 'zdgwtlmj'){const L=F.filter(f=>f.k===k),ges=new Set(Object.keys((await st()).q).filter(i=>B[i].k===k));const neu=L.length-ges.size;let n=0;while(n<neu){await p.evaluate(()=>zeig('start'));await p.click(`.t[data-n=${k}]`);for(let i=0;i<10&&n<neu;i++){const f=B[(await st()).c.L[(await st()).c.n].i];if(ges.has(f.i)){/* am Ende des Vorrats füllen alte auf */}else{ges.add(f.i);n++}await breit(f.i+' '+k);await spiel(true);await breit(f.i+' A');await p.click('[data-a=next]')}}if(ges.size!==L.length)bad.push(['nicht alle',k])}
-await p.evaluate(()=>zeig('start'));if(!/66 von 66/.test(await p.innerText('main')))bad.push('alle gewusst fehlt');
+await p.evaluate(()=>zeig('start'));if(!new RegExp(F.filter(f=>f.k==='z').length+' von '+F.filter(f=>f.k==='z').length).test(await p.innerText('main')))bad.push('alle gewusst fehlt');
 }
 console.log({bad,er:er.filter(e=>!/ERR_INTERNET/.test(e))});process.exit(bad.length||er.some(e=>!/ERR_INTERNET/.test(e))?1:0)})().catch(e=>{console.log(e);process.exit(1)});

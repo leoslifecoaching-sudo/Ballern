@@ -232,5 +232,9 @@ if __name__=="__main__":
         if isinstance(f["s"],int):f["s"]=u[str(f["s"])];f["o"]=1  # o = aus der eigenen Redaktion
         f["i"]=hashlib.md5((f["k"]+f.get("z",f["q"])).encode()).hexdigest()[:6]
         if not f["g"]:f.pop("g")
+    # raus.txt: keine harten Fakten. Die Fragen werden nicht mehr gestellt (x:1), laufende Spiele und die Sammlung kennen sie noch
+    X={l.split()[0] for l in open(h+"/raus.txt") if l.strip()};assert X<={f["i"] for f in F},X-{f["i"] for f in F}
+    for f in F:
+        if f["i"] in X:f["x"]=1
     json.dump(F,open(h+"/../denker/fragen.json","w"),ensure_ascii=False,separators=(",",":"))
-    from collections import Counter;print(len(F),Counter(f["k"] for f in F))
+    from collections import Counter;print(len(F),Counter(f["k"] for f in F if "x" not in f))
