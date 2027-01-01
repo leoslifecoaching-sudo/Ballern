@@ -1,5 +1,6 @@
 """Baut denker/fragen.json. Jede Frage: Art, Text, richtige Antwort, falsche Antworten, Erklärung, Gedanke, Quelle."""
 import json,os,hashlib
+from urllib.parse import quote
 F=[];P="https://plato.stanford.edu/entries/";Q="https://quoteinvestigator.com/";N="https://www.nobelprize.org/prizes/"
 def z(t,werk,r,f,e,s,g=""):F.append(dict(k="z",z=t,w=werk,q="Von wem ist das?",a=[r]+f.split("|"),e=e,g=g,s=s))
 def d(q,r,f,e,s,g=""):F.append(dict(k="d",q=q,a=[r]+f.split("|"),e=e,g=g,s=s))
@@ -221,7 +222,7 @@ if __name__=="__main__":
     h=os.path.dirname(os.path.abspath(__file__));u=json.load(open(h+"/quellen.json"))
     # mehr.txt: Allgemeinwissen. Art|s = schwer|Frage|richtig|3 falsche|Erklärung|Artikel. Zitate mit Werk, Mythen mit 1/0, Jahre mit Jahr
     for l in open(h+"/mehr.txt").read().strip().split("\n"):
-        k,s,*x=l.split("|");W="https://de.wikipedia.org/wiki/"+x[-1]
+        k,s,*x=l.split("|");W="https://de.wikipedia.org/wiki/"+quote(x[-1],safe="%/,()!:'")
         if k=="z":z(x[0],x[1],x[2],"|".join(x[3:6]),x[6],W)
         elif k=="m":m(x[0],x[1]=="1",x[2],W)
         elif k=="j":j(x[0],int(x[1]),x[2],W)
@@ -232,6 +233,7 @@ if __name__=="__main__":
         if isinstance(f["s"],int):f["s"]=u[str(f["s"])];f["o"]=1  # o = aus der eigenen Redaktion
         f["i"]=hashlib.md5((f["k"]+f.get("z",f["q"])).encode()).hexdigest()[:6]
         if not f["g"]:f.pop("g")
+    assert len({f["i"] for f in F})==len(F),"doppelte Kennung"
     # raus.txt: keine harten Fakten. Die Fragen werden nicht mehr gestellt (x:1), laufende Spiele und die Sammlung kennen sie noch
     X={l.split()[0] for l in open(h+"/raus.txt") if l.strip()};assert X<={f["i"] for f in F},X-{f["i"] for f in F}
     for f in F:

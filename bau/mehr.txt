@@ -162,3 +162,743 @@ j||Deutschland wird wiedervereinigt.|1990|Seitdem ist der 3. Oktober Feiertag.|D
 j|s|Howard Carter findet das Grab von Tutanchamun.|1922|Im Tal der Könige, mit fast vollständigem Grabschatz.|Tutanchamun
 j|s|Die erste Herztransplantation bei einem Menschen gelingt.|1967|Christiaan Barnard operierte in Kapstadt. Der Patient lebte noch 18 Tage.|Christiaan_Barnard
 j|s|Goethes „Die Leiden des jungen Werthers“ erscheint.|1774|Das Buch machte den 25-Jährigen in ganz Europa berühmt.|Die_Leiden_des_jungen_Werthers
+z||Gott ist tot! Gott bleibt tot! Und wir haben ihn getötet!|Die fröhliche Wissenschaft, 1882|Friedrich Nietzsche|Arthur Schopenhauer|Karl Marx|Sigmund Freud|Gesagt wird es im Text von einem „tollen Menschen“ auf dem Markt.|Die_fröhliche_Wissenschaft
+z||Ein Gespenst geht um in Europa – das Gespenst des Kommunismus.|Manifest der Kommunistischen Partei, 1848|Karl Marx und Friedrich Engels|Rosa Luxemburg|Lenin|August Bebel|So beginnt das Kommunistische Manifest.|Manifest_der_Kommunistischen_Partei
+z||Alle Menschen werden Brüder, wo dein sanfter Flügel weilt.|An die Freude|Friedrich Schiller|Ludwig van Beethoven|Johann Wolfgang von Goethe|Friedrich Hölderlin|Beethoven vertonte das Gedicht in seiner 9. Sinfonie.|An_die_Freude
+z||Da steh ich nun, ich armer Tor! Und bin so klug als wie zuvor.|Faust I|Johann Wolfgang von Goethe|Friedrich Schiller|Gotthold Ephraim Lessing|Heinrich Heine|So klagt Faust am Anfang in seinem Studierzimmer.|Faust._Eine_Tragödie
+z||Wer reitet so spät durch Nacht und Wind?|Ballade, 1782|Johann Wolfgang von Goethe|Friedrich Schiller|Theodor Fontane|Annette von Droste-Hülshoff|Die Ballade heißt „Erlkönig“.|Erlkönig_(Ballade)
+z||Walle! walle manche Strecke, dass, zum Zwecke, Wasser fließe.|Ballade, 1797|Johann Wolfgang von Goethe|Friedrich Schiller|Eduard Mörike|Ludwig Uhland|Es ist „Der Zauberlehrling“.|Der_Zauberlehrling
+z||Fest gemauert in der Erden steht die Form, aus Lehm gebrannt.|Gedicht, 1799|Friedrich Schiller|Johann Wolfgang von Goethe|Theodor Storm|Friedrich Gottlieb Klopstock|So beginnt „Das Lied von der Glocke“.|Das_Lied_von_der_Glocke
+z||Sein oder Nichtsein, das ist hier die Frage.|Hamlet|William Shakespeare|Christopher Marlowe|Friedrich Schiller|Samuel Beckett|Hamlet sagt das im dritten Akt.|Sein_oder_Nichtsein,_das_ist_hier_die_Frage
+z||Erst kommt das Fressen, dann kommt die Moral.|Theaterstück, 1928|Bertolt Brecht|Kurt Tucholsky|Karl Marx|Heinrich Böll|Aus der „Dreigroschenoper“.|Die_Dreigroschenoper
+z||Ich weiß nicht, was soll es bedeuten, dass ich so traurig bin.|Gedicht, 1824|Heinrich Heine|Joseph von Eichendorff|Clemens Brentano|Eduard Mörike|Es ist das Lied von der Loreley.|Loreley
+z||Es war, als hätt’ der Himmel die Erde still geküsst.|Mondnacht, 1837|Joseph von Eichendorff|Eduard Mörike|Novalis|Heinrich Heine|Robert Schumann hat das Gedicht vertont.|Mondnacht_(Eichendorff)
+z||Jemand musste Josef K. verleumdet haben, denn ohne dass er etwas Böses getan hätte, wurde er eines Morgens verhaftet.|Romananfang, 1925|Franz Kafka|Robert Musil|Alfred Döblin|Max Frisch|So beginnt „Der Process“.|Der_Process
+z||Heute ist Mama gestorben. Vielleicht auch gestern, ich weiß nicht.|Romananfang, 1942|Albert Camus|Jean-Paul Sartre|Marcel Proust|Samuel Beckett|So beginnt „Der Fremde“.|Der_Fremde
+z||Lange Zeit bin ich früh schlafen gegangen.|Romananfang, 1913|Marcel Proust|Gustave Flaubert|Albert Camus|Émile Zola|So beginnt „Auf der Suche nach der verlorenen Zeit“.|Auf_der_Suche_nach_der_verlorenen_Zeit
+z||Es war die beste und die schlimmste Zeit.|Romananfang, 1859|Charles Dickens|Victor Hugo|Oscar Wilde|Mark Twain|So beginnt „Eine Geschichte aus zwei Städten“.|Eine_Geschichte_aus_zwei_Städten
+z||Wir sind Zwerge auf den Schultern von Riesen.|12. Jahrhundert, überliefert von Johannes von Salisbury|Bernhard von Chartres|Isaac Newton|Albertus Magnus|Roger Bacon|Newton übernahm das Bild über 500 Jahre später.|Zwerge_auf_den_Schultern_von_Riesen
+z||Alea iacta est. Der Würfel ist gefallen.|Am Rubikon, 49 v. Chr.|Gaius Iulius Caesar|Augustus|Cicero|Hannibal|Überliefert hat es der Schriftsteller Sueton.|Alea_iacta_est
+z||Im Übrigen bin ich der Meinung, dass Karthago zerstört werden muss.|Schluss vieler Reden|Cato der Ältere|Cicero|Scipio|Gaius Iulius Caesar|146 v. Chr. wurde Karthago wirklich zerstört.|Ceterum_censeo_Carthaginem_esse_delendam
+z||Ich kam, ich sah, ich siegte.|Nach der Schlacht bei Zela, 47 v. Chr.|Gaius Iulius Caesar|Alexander der Große|Napoleon|Augustus|Auf Latein: Veni, vidi, vici.|Veni,_vidi,_vici
+z||Carpe diem. Pflücke den Tag.|Oden, 23 v. Chr.|Horaz|Ovid|Vergil|Seneca|Oft wird es mit „Nutze den Tag“ übersetzt.|Carpe_diem
+z||O Zeiten, o Sitten!|Rede gegen Catilina, 63 v. Chr.|Cicero|Gaius Iulius Caesar|Cato der Ältere|Tacitus|Auf Latein: O tempora, o mores!|O_tempora,_o_mores
+z||Die Würde des Menschen ist unantastbar.|23. Mai 1949|Das Grundgesetz|Die Bibel|Die Weimarer Verfassung|Immanuel Kant|Es ist der erste Satz von Artikel 1.|Grundgesetz_für_die_Bundesrepublik_Deutschland
+z||Ich bin ein Berliner.|Rathaus Schöneberg, 1963|John F. Kennedy|Ronald Reagan|Willy Brandt|Ernst Reuter|Dass er sich dabei als Gebäck bezeichnet habe, ist eine Legende.|Ich_bin_ein_Berliner
+z||Jetzt wächst zusammen, was zusammengehört.|November 1989|Willy Brandt|Helmut Kohl|Richard von Weizsäcker|Hans-Dietrich Genscher|In seiner berühmten Rede am Schöneberger Rathaus stand der Satz wohl erst später.|Willy_Brandt
+z||Ihr Völker der Welt, schaut auf diese Stadt!|Rede vor dem Reichstag, 1948|Ernst Reuter|Willy Brandt|Konrad Adenauer|John F. Kennedy|Berlin war gerade von der Sowjetunion blockiert.|Ernst_Reuter
+z||Niemand hat die Absicht, eine Mauer zu errichten.|Pressekonferenz, 15. Juni 1961|Walter Ulbricht|Erich Honecker|Nikita Chruschtschow|Günter Schabowski|Zwei Monate später stand die Mauer.|Walter_Ulbricht
+z||Mr. Gorbachev, tear down this wall!|Brandenburger Tor, 1987|Ronald Reagan|John F. Kennedy|George Bush|Margaret Thatcher|Zwei Jahre später fiel die Mauer wirklich.|Tear_down_this_wall!
+z||Ich habe nichts zu bieten als Blut, Mühsal, Tränen und Schweiß.|Rede im Unterhaus, 1940|Winston Churchill|Franklin D. Roosevelt|Charles de Gaulle|Neville Chamberlain|Es war seine erste Rede als Premierminister.|Winston_Churchill
+z||Das Einzige, was wir zu fürchten haben, ist die Furcht selbst.|Antrittsrede, 1933|Franklin D. Roosevelt|Winston Churchill|John F. Kennedy|Abraham Lincoln|Die USA steckten tief in der Wirtschaftskrise.|Franklin_D._Roosevelt
+z||Ein kleiner Schritt für einen Menschen, ein riesiger Sprung für die Menschheit.|21. Juli 1969|Neil Armstrong|Buzz Aldrin|Juri Gagarin|John F. Kennedy|In den USA war es noch der 20. Juli.|Neil_Armstrong
+z||Gott würfelt nicht.|Brief an Max Born, 1926 (sinngemäß)|Albert Einstein|Niels Bohr|Werner Heisenberg|Max Planck|Ihm gefiel der Zufall in der Quantenphysik nicht.|Albert_Einstein
+z||Gebt mir einen festen Punkt, und ich hebe die Welt aus den Angeln.|Antike Überlieferung|Archimedes|Pythagoras|Euklid|Aristoteles|Er meinte die Kraft des Hebels.|Archimedes
+z||Hier stehe ich und kann nicht anders.|Reichstag zu Worms, 1521 (so nicht sicher belegt)|Martin Luther|Jan Hus|Thomas Müntzer|Ulrich von Hutten|In den Akten des Reichstags steht der Satz so nicht.|Martin_Luther
+z||Die Axt im Haus erspart den Zimmermann.|Theaterstück, 1804|Friedrich Schiller|Johann Wolfgang von Goethe|Wilhelm Busch|Heinrich von Kleist|Aus „Wilhelm Tell“.|Wilhelm_Tell_(Schiller)
+z||Dieses war der erste Streich, doch der zweite folgt sogleich.|Bildergeschichte, 1865|Wilhelm Busch|Heinrich Hoffmann|Joachim Ringelnatz|Erich Kästner|Aus „Max und Moritz“.|Max_und_Moritz
+z||Ein Buch muss die Axt sein für das gefrorene Meer in uns.|Brief an Oskar Pollak, 1904|Franz Kafka|Rainer Maria Rilke|Thomas Mann|Friedrich Nietzsche|Er war damals 20 Jahre alt.|Franz_Kafka
+z||Was darf die Satire? Alles.|Berliner Tageblatt, 1919|Kurt Tucholsky|Erich Kästner|Karl Kraus|Bertolt Brecht|Er schrieb auch unter Namen wie Peter Panter und Theobald Tiger.|Kurt_Tucholsky
+z||Die Religion ist das Opium des Volkes.|1844|Karl Marx|Friedrich Nietzsche|Lenin|Ludwig Feuerbach|Oft wird falsch „Opium für das Volk“ zitiert.|Opium_des_Volkes
+z||Das Ich ist nicht Herr in seinem eigenen Hause.|1917|Sigmund Freud|Carl Gustav Jung|Friedrich Nietzsche|Arthur Schopenhauer|Freud nannte das die dritte Kränkung der Menschheit.|Sigmund_Freud
+z||Die Welt ist meine Vorstellung.|Die Welt als Wille und Vorstellung, 1819|Arthur Schopenhauer|Immanuel Kant|George Berkeley|Friedrich Nietzsche|Es ist der erste Satz seines Hauptwerks.|Die_Welt_als_Wille_und_Vorstellung
+z||Mehr Licht!|Angeblich letzte Worte, 1832|Johann Wolfgang von Goethe|Friedrich Schiller|Ludwig van Beethoven|Heinrich Heine|Dabei war wohl niemand, der es sicher bezeugen kann.|Johann_Wolfgang_von_Goethe
+z||Mit der Dummheit kämpfen Götter selbst vergebens.|Die Jungfrau von Orleans, 1801|Friedrich Schiller|Johann Wolfgang von Goethe|Gotthold Ephraim Lessing|Voltaire|Das sagt im Stück der sterbende Feldherr Talbot.|Die_Jungfrau_von_Orleans_(Schiller)
+d||Wer schrieb „Kritik der reinen Vernunft“?|Immanuel Kant|Georg Wilhelm Friedrich Hegel|Arthur Schopenhauer|Johann Gottlieb Fichte|Kant verließ die Gegend um Königsberg fast nie.|Kritik_der_reinen_Vernunft
+d||Von wem stammt „Ich denke, also bin ich“?|René Descartes|Blaise Pascal|Voltaire|Michel de Montaigne|Auf Latein: Cogito, ergo sum.|Cogito_ergo_sum
+d||Wer schrieb „Also sprach Zarathustra“?|Friedrich Nietzsche|Arthur Schopenhauer|Karl Marx|Martin Heidegger|Richard Strauss machte daraus Musik.|Also_sprach_Zarathustra
+d||Wer schrieb „Die Welt als Wille und Vorstellung“?|Arthur Schopenhauer|Friedrich Nietzsche|Georg Wilhelm Friedrich Hegel|Søren Kierkegaard|Er lebte zuletzt mit seinen Pudeln in Frankfurt.|Arthur_Schopenhauer
+d||Wer schrieb „Phänomenologie des Geistes“?|Georg Wilhelm Friedrich Hegel|Immanuel Kant|Friedrich Wilhelm Joseph Schelling|Edmund Husserl|In Tübingen teilte er sich ein Zimmer mit Hölderlin und Schelling.|Phänomenologie_des_Geistes
+d||Wer schrieb „Sein und Zeit“?|Martin Heidegger|Karl Jaspers|Edmund Husserl|Jean-Paul Sartre|1933 trat er in die NSDAP ein, das belastet sein Werk bis heute.|Sein_und_Zeit
+d||Wer schrieb „Das Sein und das Nichts“?|Jean-Paul Sartre|Albert Camus|Martin Heidegger|Maurice Merleau-Ponty|Es erschien 1943 im besetzten Paris.|Das_Sein_und_das_Nichts
+d||Wer schrieb „Das andere Geschlecht“?|Simone de Beauvoir|Hannah Arendt|Simone Weil|Judith Butler|Der Vatikan setzte es auf die Liste der verbotenen Bücher.|Das_andere_Geschlecht
+d||Wer schrieb „Vita activa“ und „Elemente und Ursprünge totaler Herrschaft“?|Hannah Arendt|Simone de Beauvoir|Edith Stein|Rosa Luxemburg|Sie floh 1933 aus Deutschland.|Hannah_Arendt
+d||Wer schrieb mit Max Horkheimer die „Dialektik der Aufklärung“?|Theodor W. Adorno|Herbert Marcuse|Jürgen Habermas|Walter Benjamin|Geschrieben haben sie es im Exil in Kalifornien.|Dialektik_der_Aufklärung
+d|s|Wer schrieb „Theorie des kommunikativen Handelns“?|Jürgen Habermas|Niklas Luhmann|Theodor W. Adorno|Max Weber|Er gehört zur zweiten Generation der Frankfurter Schule.|Theorie_des_kommunikativen_Handelns
+d|s|Welcher Soziologe organisierte sein Wissen in einem Zettelkasten mit rund 90.000 Zetteln?|Niklas Luhmann|Max Weber|Jürgen Habermas|Georg Simmel|Er bezeichnete den Kasten als Gesprächspartner.|Niklas_Luhmann
+d|s|Wer schrieb „Die protestantische Ethik und der Geist des Kapitalismus“?|Max Weber|Karl Marx|Émile Durkheim|Werner Sombart|Er beschrieb auch die „Entzauberung der Welt“.|Max_Weber
+d||Wer schrieb „Der Wohlstand der Nationen“?|Adam Smith|David Ricardo|John Maynard Keynes|Karl Marx|Berühmt wurde daraus die „unsichtbare Hand“.|Adam_Smith
+d||Wer schrieb „Das Kapital“?|Karl Marx|Friedrich Engels|Ferdinand Lassalle|Adam Smith|Die Bände 2 und 3 gab Engels nach seinem Tod heraus.|Das_Kapital
+d|s|Welcher Ökonom empfahl, dass der Staat in der Krise Geld ausgibt?|John Maynard Keynes|Friedrich August von Hayek|Milton Friedman|Adam Smith|1919 warnte er vor den harten Folgen von Versailles.|John_Maynard_Keynes
+d||Wer schrieb „Vom Gesellschaftsvertrag“?|Jean-Jacques Rousseau|Voltaire|Montesquieu|Denis Diderot|Seine eigenen fünf Kinder gab er ins Findelhaus.|Vom_Gesellschaftsvertrag_oder_Prinzipien_des_Staatsrechtes
+d||Welcher Denker beschrieb die Teilung der Staatsgewalt in drei Teile?|Montesquieu|Voltaire|Thomas Hobbes|Jean-Jacques Rousseau|Das Buch heißt „Vom Geist der Gesetze“, 1748.|Charles_de_Secondat,_Baron_de_Montesquieu
+d||Wer schrieb „Candide“ und saß in der Bastille?|Voltaire|Denis Diderot|Jean-Jacques Rousseau|Montesquieu|Er hieß eigentlich François-Marie Arouet.|Voltaire
+d||Wer gab mit d’Alembert die große französische „Encyclopédie“ heraus?|Denis Diderot|Voltaire|Montesquieu|Nicolas de Condorcet|Sie hat über 70.000 Artikel.|Denis_Diderot
+d||Welcher englische Philosoph sah den Menschen bei der Geburt als leeres Blatt?|John Locke|Thomas Hobbes|David Hume|Francis Bacon|Der lateinische Ausdruck dafür ist „tabula rasa“.|John_Locke
+d|s|Welcher Philosoph weckte Kant nach dessen Worten aus dem „dogmatischen Schlummer“?|David Hume|John Locke|George Berkeley|Gottfried Wilhelm Leibniz|Er zweifelte daran, dass wir Ursache und Wirkung wirklich sehen.|David_Hume
+d|s|Welcher Philosoph meinte „Sein ist Wahrgenommenwerden“?|George Berkeley|John Locke|David Hume|Thomas Reid|Die Universitätsstadt in Kalifornien ist nach ihm benannt.|George_Berkeley
+d||Wer nannte unsere Welt „die beste aller möglichen Welten“?|Gottfried Wilhelm Leibniz|Voltaire|Immanuel Kant|Baruch de Spinoza|Er baute auch eine Rechenmaschine. Voltaire machte sich über ihn lustig.|Gottfried_Wilhelm_Leibniz
+d||Wer schrieb „Utopia“ und wurde unter Heinrich VIII. geköpft?|Thomas Morus|Francis Bacon|Erasmus von Rotterdam|Tommaso Campanella|Utopia bedeutet „Nicht-Ort“.|Thomas_Morus
+d||Wer schrieb „Lob der Torheit“?|Erasmus von Rotterdam|Thomas Morus|Martin Luther|Philipp Melanchthon|Das Buch ist seinem Freund Thomas Morus gewidmet.|Erasmus_von_Rotterdam
+d||Wer machte den Essay mit seinen „Essais“ zu einer eigenen Form?|Michel de Montaigne|René Descartes|Blaise Pascal|François Rabelais|Er schrieb sie im Turm seines Schlosses. Seine Frage: „Was weiß ich?“|Michel_de_Montaigne
+d||Welcher Philosoph und Mönch wurde 1600 in Rom als Ketzer verbrannt?|Giordano Bruno|Galileo Galilei|Tommaso Campanella|Girolamo Savonarola|Er hielt das Weltall für unendlich.|Giordano_Bruno
+d||Wer schrieb „Der Gottesstaat“ und „Bekenntnisse“?|Augustinus von Hippo|Thomas von Aquin|Anselm von Canterbury|Boethius|Als junger Mann lebte er recht wild.|Augustinus_von_Hippo
+d||Welcher Theologe des 13. Jahrhunderts verband Aristoteles mit dem christlichen Glauben?|Thomas von Aquin|Augustinus|Meister Eckhart|Martin Luther|Sein Hauptwerk heißt „Summa theologica“.|Thomas_von_Aquin
+d|s|Wer schrieb im Kerker den „Trost der Philosophie“?|Boethius|Seneca|Cicero|Thomas Morus|Er wurde um 525 hingerichtet.|Boethius
+d||Nach wem ist das Rasiermesser benannt, das sagt: Nimm die einfachere Erklärung?|Wilhelm von Ockham|Roger Bacon|Duns Scotus|Petrus Abaelardus|Er war Franziskaner und floh vor dem Papst nach München.|Ockhams_Rasiermesser
+d|s|Welcher Philosoph verliebte sich in seine Schülerin Heloisa und wurde dafür entmannt?|Petrus Abaelardus|Thomas von Aquin|Anselm von Canterbury|Bernhard von Clairvaux|Ihre Briefe sind bis heute berühmt.|Petrus_Abaelardus
+d|s|Welcher Gelehrte aus Córdoba erklärte Aristoteles und hieß in Europa Averroes?|Ibn Ruschd|Ibn Sina|Al-Farabi|Al-Kindi|Viele Europäer lasen Aristoteles zuerst mit seinen Kommentaren.|Averroes
+d|s|Welcher jüdische Gelehrte schrieb den „Führer der Unschlüssigen“?|Maimonides|Baruch de Spinoza|Philon von Alexandria|Moses Mendelssohn|Er war auch Arzt am Hof in Ägypten.|Maimonides
+d||Wer war das Vorbild für Lessings „Nathan der Weise“?|Moses Mendelssohn|Maimonides|Baruch de Spinoza|Salomon Maimon|Der Komponist Felix Mendelssohn Bartholdy war sein Enkel.|Moses_Mendelssohn
+d||Welcher Philosoph soll beim Blick in die Sterne in einen Brunnen gefallen sein?|Thales von Milet|Sokrates|Heraklit|Demokrit|Er hielt Wasser für den Ursprung aller Dinge.|Thales
+d||Wie heißt die Schule, die Platon in Athen gründete?|Akademie|Lykeion|Stoa|Kepos|Sie bestand mit Unterbrechungen über 900 Jahre.|Platonische_Akademie
+d||Wie hieß die Schule des Aristoteles in Athen?|Lykeion|Akademie|Stoa|Museion|Von ihr kommt das Wort „Lyzeum“.|Lykeion
+d||Wie ließ der verurteilte Sokrates sein Leben?|Er trank einen Schierlingsbecher|Er wurde gekreuzigt|Er wurde geköpft|Er stürzte sich ins Meer|Zur Flucht wollte er sich nicht überreden lassen.|Sokrates
+d||Mit welchem Paradox zeigte Zenon von Elea Probleme von Raum und Zeit?|Achilles und die Schildkröte|Das Schiff des Theseus|Der Lügner|Der Esel des Buridan|Nach seiner Logik holt Achilles die Schildkröte nie ein.|Achilles_und_die_Schildkröte
+d||Welcher chinesische Denker lehrte Respekt, Ordnung und „was du nicht wünschst, tu keinem an“?|Konfuzius|Laozi|Sunzi|Mengzi|Seine Worte sammelten Schüler in den „Gesprächen“.|Konfuzius
+d||Wem wird das „Daodejing“ zugeschrieben?|Laozi|Konfuzius|Zhuangzi|Buddha|Ob er wirklich gelebt hat, ist unklar.|Daodejing
+d|s|Welcher Denker träumte, er sei ein Schmetterling, und fragte, ob es nicht umgekehrt ist?|Zhuangzi|Laozi|Konfuzius|Mengzi|Der Text ist über 2.000 Jahre alt.|Zhuangzi
+d||Wer schrieb „Die Kunst des Krieges“?|Sunzi|Konfuzius|Clausewitz|Dschingis Khan|Heute wird es auch gern in Managementkursen gelesen.|Die_Kunst_des_Krieges
+d|s|Wer schrieb „Vom Kriege“ und nannte Krieg eine Fortsetzung der Politik mit anderen Mitteln?|Carl von Clausewitz|Helmuth von Moltke|Otto von Bismarck|Sunzi|Seine Frau Marie gab das Buch nach seinem Tod heraus.|Carl_von_Clausewitz
+d||Wie hieß der Buddha der Überlieferung nach mit Namen?|Siddhartha Gautama|Ashoka Maurya|Bodhidharma|Tenzin Gyatso|„Buddha“ ist ein Titel und heißt „der Erwachte“.|Siddhartha_Gautama
+d|s|Welcher indische Kaiser wandte sich nach einem blutigen Krieg dem Buddhismus zu?|Ashoka|Akbar|Chandragupta Maurya|Shah Jahan|Sein Löwenkapitell ist heute das Wappen Indiens.|Ashoka
+d||Wer gründete die Psychoanalyse?|Sigmund Freud|Carl Gustav Jung|Alfred Adler|Wilhelm Wundt|Er floh 1938 aus Wien nach London.|Sigmund_Freud
+d||Welcher Psychologe prägte die Begriffe „introvertiert“ und „extravertiert“?|Carl Gustav Jung|Sigmund Freud|Alfred Adler|Hans Eysenck|Mit Freud zerstritt er sich um 1913.|Carl_Gustav_Jung
+d|s|Wer gründete 1879 in Leipzig das erste Institut für experimentelle Psychologie?|Wilhelm Wundt|Hermann Ebbinghaus|Sigmund Freud|William James|Damit wurde die Psychologie ein eigenes Fach.|Wilhelm_Wundt
+d|s|Welcher Psychologe beschrieb die Stufen der geistigen Entwicklung bei Kindern?|Jean Piaget|Lew Wygotski|Erik Erikson|John Bowlby|Er beobachtete dafür auch seine eigenen drei Kinder.|Jean_Piaget
+d||Welche Ärztin entwickelte den Leitsatz „Hilf mir, es selbst zu tun“?|Maria Montessori|Emmi Pikler|Anna Freud|Ellen Key|Ihr erstes Kinderhaus eröffnete sie 1907 in Rom.|Maria_Montessori
+d||Wer gründete 1919 in Stuttgart die erste Waldorfschule?|Rudolf Steiner|Maria Montessori|Peter Petersen|Friedrich Fröbel|Sie war für die Kinder der Zigarettenfabrik Waldorf-Astoria.|Rudolf_Steiner
+d||Wer erfand im 19. Jahrhundert den Kindergarten?|Friedrich Fröbel|Johann Heinrich Pestalozzi|Maria Montessori|Rudolf Steiner|Das Wort ist auch im Englischen ein Begriff.|Friedrich_Fröbel
+d||Welche Brüder gründeten die Berliner Universität und erforschten Südamerika?|Wilhelm und Alexander von Humboldt|Jacob und Wilhelm Grimm|August und Friedrich Schlegel|Werner und Carl Siemens|Wilhelm reformierte die Bildung, Alexander bestieg den Chimborazo fast bis oben.|Alexander_von_Humboldt
+d|s|Welche Philosophin und Ordensfrau jüdischer Herkunft wurde 1942 in Auschwitz ermordet?|Edith Stein|Simone Weil|Hannah Arendt|Etty Hillesum|Sie war Assistentin von Edmund Husserl.|Edith_Stein
+d|s|Welcher Theologe im Widerstand schrieb „Von guten Mächten“ kurz vor seinem Tod?|Dietrich Bonhoeffer|Martin Niemöller|Karl Barth|Paul Tillich|Er wurde im April 1945 in Flossenbürg ermordet.|Dietrich_Bonhoeffer
+d||Welcher Arzt und Organist gründete das Spital in Lambarene und lehrte „Ehrfurcht vor dem Leben“?|Albert Schweitzer|Henry Dunant|Robert Koch|Martin Buber|Für 1952 bekam er den Friedensnobelpreis.|Albert_Schweitzer
+d||Wer bekam 1905 als erste Frau den Friedensnobelpreis und schrieb „Die Waffen nieder!“?|Bertha von Suttner|Clara Zetkin|Jane Addams|Marie Curie|Sie war kurz Sekretärin von Alfred Nobel.|Bertha_von_Suttner
+d||Welche Schriftstellerin schrieb 1791 die „Erklärung der Rechte der Frau und Bürgerin“?|Olympe de Gouges|Mary Wollstonecraft|Madame de Staël|George Sand|1793 wurde sie hingerichtet.|Olympe_de_Gouges
+d|s|Welche Philosophin schrieb „Das Unbehagen der Geschlechter“?|Judith Butler|Simone de Beauvoir|Martha Nussbaum|Susan Sontag|Das Buch erschien 1990.|Judith_Butler
+d|s|Wer schrieb „Überwachen und Strafen“ über die Geschichte des Gefängnisses?|Michel Foucault|Jacques Derrida|Roland Barthes|Gilles Deleuze|Sein berühmtes Bild ist das Panoptikum, das rundum überwachte Gefängnis.|Überwachen_und_Strafen
+d|s|Wer entwarf das „Panopticon“ und gilt als Begründer des Utilitarismus?|Jeremy Bentham|John Stuart Mill|Adam Smith|Michel Foucault|Sein angezogenes Skelett sitzt bis heute in einer Londoner Universität.|Jeremy_Bentham
+d|s|Wer schrieb „Über die Freiheit“ und setzte sich im Parlament für das Frauenwahlrecht ein?|John Stuart Mill|Jeremy Bentham|Thomas Hobbes|John Locke|Er lernte schon mit drei Jahren Griechisch.|John_Stuart_Mill
+d|s|Wessen Hauptwerk heißt „Tractatus logico-philosophicus“?|Ludwig Wittgenstein|Bertrand Russell|Rudolf Carnap|Gottlob Frege|Er verschenkte sein großes Erbe und wurde Dorflehrer.|Ludwig_Wittgenstein
+d|s|Welcher Philosoph und Mathematiker bekam 1950 den Literaturnobelpreis und kämpfte gegen Atomwaffen?|Bertrand Russell|Ludwig Wittgenstein|Alfred North Whitehead|Karl Popper|Noch mit 89 Jahren kam er wegen Protesten ins Gefängnis.|Bertrand_Russell
+d|s|Wer schrieb den Aufsatz „Das Kunstwerk im Zeitalter seiner technischen Reproduzierbarkeit“?|Walter Benjamin|Theodor W. Adorno|Siegfried Kracauer|Ernst Bloch|Er starb 1940 auf der Flucht an der spanischen Grenze.|Walter_Benjamin
+d|s|Wer schrieb „Das Prinzip Hoffnung“?|Ernst Bloch|Walter Benjamin|Erich Fromm|Hans Jonas|Hans Jonas antwortete später mit „Das Prinzip Verantwortung“.|Ernst_Bloch
+d||Wer schrieb „Die Kunst des Liebens“ und „Haben oder Sein“?|Erich Fromm|Viktor Frankl|Alfred Adler|Herbert Marcuse|Er war Psychoanalytiker und floh vor den Nazis in die USA.|Erich_Fromm
+d|s|Wie heißt das Ideal des Platon, nach dem Weise den Staat führen sollen?|Philosophenherrschaft|Demokratie|Anarchie|Plutokratie|So steht es in seinem Werk „Politeia“.|Politeia
+d||Welcher Archäologe grub ab 1870 nach Troja?|Heinrich Schliemann|Howard Carter|Arthur Evans|Robert Koldewey|Er war ein reich gewordener Kaufmann mit Liebe zu Homer.|Heinrich_Schliemann
+d||Welcher Gelehrte rief in der Badewanne angeblich „Heureka!“?|Archimedes|Euklid|Pythagoras|Thales von Milet|Ein römischer Soldat tötete ihn 212 v. Chr. in Syrakus.|Archimedes
+d||Wer schrieb um 300 v. Chr. „Die Elemente“, über 2.000 Jahre lang ein Lehrbuch der Geometrie?|Euklid|Archimedes|Pythagoras|Eratosthenes|Nach der Bibel ist es eines der meistgedruckten Bücher.|Euklid
+d|s|Wer berechnete schon vor über 2.200 Jahren mit Schatten den Umfang der Erde?|Eratosthenes|Ptolemäus|Aristarch|Hipparchos|Er leitete die Bibliothek von Alexandria.|Eratosthenes
+d||Auf welchen griechischen Arzt geht der Eid der Ärzte zurück?|Hippokrates|Galenos|Asklepios|Paracelsus|Ob er ihn selbst geschrieben hat, ist sehr zweifelhaft.|Hippokrates_von_Kos
+d|s|Von wem stammt der Gedanke „Die Dosis macht das Gift“?|Paracelsus|Hippokrates|Galenos|Avicenna|Er hieß eigentlich Theophrastus Bombast von Hohenheim.|Paracelsus
+g||Welcher römische Staatsmann wurde an den Iden des März 44 v. Chr. ermordet?|Gaius Iulius Caesar|Augustus|Marcus Antonius|Pompeius|Mehr als 20 Dolchstiche trafen ihn.|Gaius_Iulius_Caesar
+g||Wer war der erste römische Kaiser?|Augustus|Gaius Iulius Caesar|Nero|Tiberius|Caesar war Diktator, aber nie Kaiser.|Augustus
+g||Welcher Feldherr zog mit Kriegselefanten über die Alpen?|Hannibal|Scipio|Alexander der Große|Spartacus|Er kam aus Karthago im heutigen Tunesien.|Hannibal
+g||Wer führte ab 73 v. Chr. den größten Sklavenaufstand gegen Rom an?|Spartacus|Hannibal|Vercingetorix|Arminius|Er war Gladiator und kam aus einer Schule in Capua.|Spartacus
+g||Wer besiegte im Jahr 9 drei römische Legionen in der Varusschlacht?|Arminius|Vercingetorix|Marbod|Alarich|Er hatte selbst im römischen Heer gedient.|Arminius
+g||Welche Stadt gilt als Wiege der Demokratie?|Athen|Sparta|Korinth|Theben|Frauen, Fremde und Versklavte durften nicht mitstimmen.|Attische_Demokratie
+g||Gegen wen kämpften die 300 Spartaner bei den Thermopylen?|Gegen die Perser|Gegen die Römer|Gegen die Trojaner|Gegen die Ägypter|Anführer war König Leonidas, 480 v. Chr.|Schlacht_bei_den_Thermopylen_(Perserkriege)
+g||Welche ägyptische Königin war mit Caesar und Marcus Antonius verbunden?|Kleopatra|Nofretete|Hatschepsut|Nefertari|Sie stammte aus einer griechisch-makedonischen Familie.|Kleopatra_VII.
+g|s|Welche Frau regierte Ägypten als Pharao und ließ sich mit Bart darstellen?|Hatschepsut|Nofretete|Kleopatra|Teje|Nach ihrem Tod ließ ihr Nachfolger viele ihrer Bilder zerstören.|Hatschepsut
+g||Für welchen Pharao wurde die größte Pyramide von Gizeh gebaut?|Cheops|Chephren|Ramses II.|Tutanchamun|Sie war über 3.800 Jahre lang das höchste Bauwerk der Welt.|Cheops-Pyramide
+g|s|Welcher Pharao führte den Kult um nur einen Gott ein, die Sonnenscheibe Aton?|Echnaton|Ramses II.|Thutmosis III.|Sethos I.|Er war der Mann der Nofretete.|Echnaton
+g|s|Welcher König von Babylon ließ berühmte Gesetze in eine Stele meißeln?|Hammurapi|Nebukadnezar II.|Sargon|Gilgamesch|Die Stele steht heute im Louvre.|Codex_Hammurapi
+g||Welcher Kaiser förderte als erster das Christentum und ließ eine neue Hauptstadt am Bosporus bauen?|Konstantin der Große|Nero|Diokletian|Marc Aurel|Aus Byzantion wurde Konstantinopel.|Konstantin_der_Große
+g||Wer wurde am Weihnachtstag 800 in Rom zum Kaiser gekrönt?|Karl der Große|Otto der Große|Friedrich Barbarossa|Ludwig der Fromme|Seine Lieblingspfalz stand in Aachen.|Karl_der_Große
+g||In welcher Stadt steht der Dom mit dem Grab Karls des Großen?|Aachen|Köln|Speyer|Trier|Der Dom war 1978 die erste deutsche Welterbestätte.|Aachener_Dom
+g||Welcher Kaiser schläft der Sage nach im Kyffhäuser?|Friedrich Barbarossa|Karl der Große|Otto der Große|Heinrich IV.|Er ertrank 1190 auf einem Kreuzzug in einem Fluss.|Friedrich_I._(HRR)
+g||Welcher König ging 1077 nach Canossa, um den Papst um Gnade zu bitten?|Heinrich IV.|Otto I.|Friedrich II.|Konrad II.|Der Streit ging darum, wer Bischöfe einsetzen darf.|Gang_nach_Canossa
+g|s|Wer eroberte 1066 England in der Schlacht bei Hastings?|Wilhelm der Eroberer|Richard Löwenherz|Harald Hardråde|Knut der Große|Die Geschichte ist auf dem Teppich von Bayeux zu sehen.|Wilhelm_I._(England)
+g||Wie heißt das Dokument von 1215, das die Macht des englischen Königs begrenzte?|Magna Carta|Bill of Rights|Habeas Corpus|Domesday Book|König Johann „Ohneland“ musste es anerkennen.|Magna_Carta
+g||Wer gründete im 13. Jahrhundert das Mongolische Reich?|Dschingis Khan|Kublai Khan|Attila|Timur|Es wurde das größte zusammenhängende Landreich der Geschichte.|Dschingis_Khan
+g||Welcher Venezianer reiste im 13. Jahrhundert nach China?|Marco Polo|Amerigo Vespucci|Christoph Kolumbus|Giovanni Caboto|Sein Buch entstand im Gefängnis in Genua.|Marco_Polo
+g|s|Welcher reiche König von Mali verteilte auf seiner Pilgerfahrt so viel Gold, dass in Kairo der Preis fiel?|Mansa Musa|Sundiata Keïta|Askia Mohammed|Sonni Ali|Die Reise nach Mekka war um 1324.|Mansa_Musa
+g|s|Welcher Reisende aus Tanger war im 14. Jahrhundert fast 30 Jahre unterwegs, bis nach China?|Ibn Battuta|Ibn Chaldun|Al-Idrisi|Marco Polo|Er legte weit über 100.000 Kilometer zurück.|Ibn_Battūta
+g||Wer wurde 1431 in Rouen verbrannt und später heiliggesprochen?|Jeanne d’Arc|Katharina von Siena|Maria Stuart|Anna Boleyn|Sie war etwa 19 Jahre alt.|Jeanne_d’Arc
+g||Zwischen welchen Ländern war der Hundertjährige Krieg?|England und Frankreich|Spanien und Portugal|Schweden und Polen|Österreich und Preußen|Er dauerte sogar 116 Jahre, mit Pausen.|Hundertjähriger_Krieg
+g||Wie hieß der Bund der Handelsstädte um Lübeck und Hamburg?|Die Hanse|Der Rheinbund|Der Städtetag|Die Fugger|Der letzte Hansetag war 1669.|Hanse
+g||Welche Augsburger Familie lieh Kaisern Geld und baute eine Siedlung für Arme?|Fugger|Medici|Welser|Rothschild|Die Fuggerei gibt es noch. Die Jahreskaltmiete ist unter einem Euro.|Fuggerei
+g||Welcher Mönch löste 1517 die Reformation aus?|Martin Luther|Thomas von Aquin|Johannes Calvin|Jan Hus|Er übersetzte auf der Wartburg das Neue Testament in elf Wochen.|Martin_Luther
+g|s|Welcher Reformator aus Böhmen wurde 1415 in Konstanz verbrannt?|Jan Hus|Jan Žižka|Huldrych Zwingli|John Wyclif|Ihm war freies Geleit versprochen worden.|Jan_Hus
+g||Welcher englische König hatte sechs Ehefrauen?|Heinrich VIII.|Karl I.|Richard III.|Jakob I.|Zwei ließ er hinrichten. Für die erste Scheidung brach er mit dem Papst.|Heinrich_VIII._(England)
+g||Welche Königin regierte England, als 1588 die spanische Armada scheiterte?|Elisabeth I.|Maria Stuart|Victoria|Anne|Sie heiratete nie.|Elisabeth_I.
+g||Welcher Spanier eroberte ab 1519 das Reich der Azteken?|Hernán Cortés|Francisco Pizarro|Vasco da Gama|Ferdinand Magellan|Ihre Hauptstadt Tenochtitlan lag dort, wo heute Mexiko-Stadt ist.|Hernán_Cortés
+g||Welcher Spanier eroberte das Reich der Inka?|Francisco Pizarro|Hernán Cortés|Juan Ponce de León|Diego Velázquez|Den Inka Atahualpa ließ er trotz riesigem Lösegeld töten.|Francisco_Pizarro
+g||Wer fand 1498 den Seeweg um Afrika nach Indien?|Vasco da Gama|Bartolomeu Dias|Christoph Kolumbus|Heinrich der Seefahrer|Dias hatte zehn Jahre vorher das Kap der Guten Hoffnung umrundet.|Vasco_da_Gama
+g||Nach wem ist Amerika benannt?|Amerigo Vespucci|Américo Castro|Einem indigenen Volk|Einer spanischen Königin|Zuerst stand der Name 1507 auf der Karte des Deutschen Martin Waldseemüller.|Amerigo_Vespucci
+g||Was löste 1618 den Dreißigjährigen Krieg aus?|Ein Fenstersturz in Prag|Ein Mord in Sarajevo|Ein Brand in Magdeburg|Ein Streit um Getreide|Die drei Männer überlebten den Sturz.|Zweiter_Prager_Fenstersturz
+g||Welcher König ließ das Schloss Versailles zum Prunkbau machen?|Ludwig XIV.|Ludwig XVI.|Heinrich IV.|Napoleon|Man nannte ihn den „Sonnenkönig“. Er regierte 72 Jahre.|Ludwig_XIV.
+g||Welcher König wurde 1793 in Paris hingerichtet?|Ludwig XVI.|Ludwig XIV.|Karl X.|Ludwig XV.|Seine Frau Marie-Antoinette starb im selben Jahr auf der Guillotine.|Ludwig_XVI.
+g||Welcher Preußenkönig baute Sanssouci und förderte die Kartoffel?|Friedrich II.|Friedrich Wilhelm I.|Wilhelm I.|Friedrich Wilhelm IV.|Auf seinem Grab liegen bis heute oft Kartoffeln.|Friedrich_II._(Preußen)
+g||Welche Kaiserin von Russland war eine Prinzessin aus Anhalt-Zerbst?|Katharina die Große|Anna I.|Elisabeth|Alexandra|Sie kam durch einen Putsch gegen ihren Mann an die Macht.|Katharina_II.
+g||Welcher Zar gründete St. Petersburg?|Peter der Große|Iwan der Schreckliche|Alexander I.|Nikolaus II.|Er reiste unter falschem Namen durch Europa und lernte Schiffbau.|Peter_der_Große
+g||Welche Habsburgerin führte im 18. Jahrhundert die Schulpflicht in Österreich ein?|Maria Theresia|Sisi|Marie-Antoinette|Margarete von Österreich|Sie hatte 16 Kinder.|Maria_Theresia
+g||Wer war der erste Präsident der USA?|George Washington|Thomas Jefferson|Abraham Lincoln|John Adams|Nach zwei Amtszeiten ging er freiwillig.|George_Washington
+g||Wer schrieb den Hauptentwurf der amerikanischen Unabhängigkeitserklärung?|Thomas Jefferson|George Washington|Benjamin Franklin|Alexander Hamilton|Er schrieb von Gleichheit und hielt selbst Hunderte Menschen versklavt.|Thomas_Jefferson
+g||Auf welcher Insel starb Napoleon?|St. Helena|Elba|Korsika|Malta|Von Elba war er vorher geflohen.|St._Helena
+g||Auf welcher Insel wurde Napoleon geboren?|Korsika|Elba|Sardinien|Sizilien|Die Insel gehörte erst kurz vor seiner Geburt zu Frankreich.|Napoleon_Bonaparte
+g||Welche Schlacht stoppte Napoleon 1813 in Sachsen?|Völkerschlacht bei Leipzig|Schlacht bei Jena|Schlacht bei Austerlitz|Schlacht bei Borodino|Über 500.000 Soldaten kämpften dort.|Völkerschlacht_bei_Leipzig
+g|s|Wer leitete den Wiener Kongress 1814/15 als Gastgeber?|Klemens von Metternich|Otto von Bismarck|Talleyrand|Freiherr vom Stein|Der Spruch dazu: „Der Kongress tanzt, aber er kommt nicht vorwärts.“|Klemens_Wenzel_Lothar_von_Metternich
+g||Wo tagte 1848 das erste gesamtdeutsche Parlament?|In der Frankfurter Paulskirche|Im Berliner Reichstag|Im Hambacher Schloss|In der Wartburg|Es bot dem preußischen König die Kaiserkrone an. Er lehnte ab.|Frankfurter_Nationalversammlung
+g||Wer war der erste Reichskanzler des Deutschen Reiches ab 1871?|Otto von Bismarck|Helmuth von Moltke|Paul von Hindenburg|Leo von Caprivi|Er führte auch die Krankenversicherung ein.|Otto_von_Bismarck
+g||Wo wurde 1871 das Deutsche Kaiserreich ausgerufen?|Im Spiegelsaal von Versailles|Im Berliner Schloss|In der Paulskirche|Im Kölner Dom|Für Frankreich war das eine schwere Demütigung.|Deutsche_Reichsgründung
+g||Welches Land verkaufte 1867 Alaska an die USA?|Russland|Kanada|Großbritannien|Japan|Der Preis waren 7,2 Millionen Dollar.|Kauf_Alaskas
+g|s|Wer führte versklavte Menschen über die „Underground Railroad“ in die Freiheit?|Harriet Tubman|Rosa Parks|Sojourner Truth|Ida B. Wells|Sie ging etwa 13-mal heimlich zurück in den Süden.|Harriet_Tubman
+g||Welcher US-Präsident wurde 1865 in einem Theater erschossen?|Abraham Lincoln|John F. Kennedy|James Garfield|William McKinley|Der Täter war ein Schauspieler.|Abraham_Lincoln
+g||Welche Hungersnot trieb ab 1845 über eine Million Menschen aus Irland fort?|Die Große Hungersnot nach der Kartoffelfäule|Die Dürre von Dublin|Die Heringskrise|Der Weizenbrand|Rund eine Million Menschen starben.|Große_Hungersnot_in_Irland
+g||Wer gründete 1863 in Genf mit anderen das Rote Kreuz?|Henry Dunant|Florence Nightingale|Albert Schweitzer|Jean-Henri Pestalozzi|Auslöser war das Leid nach der Schlacht von Solferino.|Henry_Dunant
+g||Welche Krankenschwester nannte man im Krimkrieg „Lady mit der Lampe“?|Florence Nightingale|Clara Barton|Edith Cavell|Mary Seacole|Mit guter Statistik überzeugte sie die Regierung von besserer Hygiene.|Florence_Nightingale
+g||Welcher König beutete den Kongo als Privatbesitz grausam aus?|Leopold II. von Belgien|Wilhelm II. von Deutschland|Eduard VII. von England|Umberto I. von Italien|Millionen Menschen starben.|Leopold_II._(Belgien)
+g|s|Gegen welche Völker verübten deutsche Truppen ab 1904 im heutigen Namibia einen Völkermord?|Herero und Nama|Zulu und Xhosa|Massai und Kikuyu|Hutu und Tutsi|Deutschland erkannte ihn 2021 offiziell als Völkermord an.|Völkermord_an_den_Herero_und_Nama
+g||Wer war der letzte deutsche Kaiser?|Wilhelm II.|Wilhelm I.|Friedrich III.|Franz Joseph I.|Er starb 1941 im Exil in den Niederlanden.|Wilhelm_II._(Deutsches_Reich)
+g||Wer führte 1917 die Oktoberrevolution in Russland an?|Lenin|Stalin|Kerenski|Rasputin|Kurz vorher war er im Zug durch Deutschland gereist.|Wladimir_Iljitsch_Lenin
+g||Wie hieß der letzte russische Zar?|Nikolaus II.|Alexander III.|Peter III.|Iwan VI.|Er wurde 1918 mit seiner Familie in Jekaterinburg erschossen.|Nikolaus_II._(Russland)
+g||Wer rief am 9. November 1918 vom Reichstag die Republik aus?|Philipp Scheidemann|Friedrich Ebert|Karl Liebknecht|Gustav Stresemann|Karl Liebknecht rief am selben Tag eine sozialistische Republik aus.|Philipp_Scheidemann
+g||Wer war der erste Reichspräsident der Weimarer Republik?|Friedrich Ebert|Paul von Hindenburg|Philipp Scheidemann|Matthias Erzberger|Er war gelernter Sattler.|Friedrich_Ebert
+g||Wie teuer war ein Brot auf dem Höhepunkt der deutschen Inflation 1923?|Viele Milliarden Mark|Zehn Mark|Tausend Mark|Hunderttausend Mark|Die Rentenmark beendete den Spuk.|Deutsche_Inflation_1914_bis_1923
+g||Welcher Tag ging 1929 als Beginn des großen Börsenkrachs in die Geschichte ein?|Der Schwarze Donnerstag|Der Blutsonntag|Der Blaue Montag|Der Goldene Dienstag|In Europa war es wegen der Zeit schon fast Freitag, daher „Schwarzer Freitag“.|Schwarzer_Donnerstag
+g||Wer versuchte 1939 allein, Hitler im Bürgerbräukeller mit einer Bombe zu töten?|Georg Elser|Claus von Stauffenberg|Hans Scholl|Dietrich Bonhoeffer|Hitler ging 13 Minuten zu früh.|Georg_Elser
+g||Wer brachte am 20. Juli 1944 die Bombe in Hitlers Hauptquartier?|Claus Schenk Graf von Stauffenberg|Georg Elser|Erwin Rommel|Henning von Tresckow|Ein Tischbein rettete Hitler das Leben.|Claus_Schenk_Graf_von_Stauffenberg
+g||Wie hieß die Widerstandsgruppe um Hans und Sophie Scholl?|Weiße Rose|Rote Kapelle|Edelweißpiraten|Kreisauer Kreis|Sie verteilten Flugblätter in der Münchner Universität.|Weiße_Rose
+g||In welcher Stadt versteckte sich Anne Frank?|Amsterdam|Rotterdam|Brüssel|Frankfurt am Main|Geboren wurde sie in Frankfurt.|Anne_Frank
+g||Wer rettete rund 1.200 jüdische Menschen, indem er sie in seiner Fabrik beschäftigte?|Oskar Schindler|Raoul Wallenberg|Berthold Beitz|John Rabe|Er gab dafür sein ganzes Vermögen aus.|Oskar_Schindler
+g|s|Welcher schwedische Diplomat rettete in Budapest Tausende mit Schutzpässen?|Raoul Wallenberg|Folke Bernadotte|Dag Hammarskjöld|Olof Palme|1945 verhafteten ihn die Sowjets. Er kam nie zurück.|Raoul_Wallenberg
+g||Wie hieß die Landung der Alliierten in der Normandie am 6. Juni 1944 als Deckname?|Operation Overlord|Operation Barbarossa|Operation Walküre|Operation Market Garden|Der Tag heißt auch D-Day.|Operation_Overlord
+g||Welche Schlacht gilt als Wendepunkt an der Ostfront, sie endete Anfang 1943?|Schlacht von Stalingrad|Schlacht um Berlin|Schlacht von Verdun|Schlacht um Moskau|Die Stadt heißt heute Wolgograd.|Schlacht_von_Stalingrad
+g||Auf welche Stadt fiel am 6. August 1945 die erste Atombombe?|Hiroshima|Nagasaki|Tokio|Kyoto|Drei Tage später traf es Nagasaki.|Atombombenabwürfe_auf_Hiroshima_und_Nagasaki
+g||In welcher Stadt standen ab 1945 die Hauptkriegsverbrecher der Nazis vor Gericht?|Nürnberg|Den Haag|Berlin|München|Zwölf Angeklagte wurden zum Tode verurteilt.|Nürnberger_Prozess_gegen_die_Hauptkriegsverbrecher
+g||Wie wurde West-Berlin während der sowjetischen Blockade 1948/49 versorgt?|Mit Flugzeugen|Mit Schiffen|Durch einen Tunnel|Mit U-Booten|Die Berliner nannten sie „Rosinenbomber“.|Berliner_Luftbrücke
+g||Was geschah am 17. Juni 1953 in der DDR?|Ein Volksaufstand|Der Mauerbau|Die Währungsreform|Der erste Fünfjahresplan|Sowjetische Panzer schlugen ihn nieder.|Aufstand_vom_17._Juni_1953
+g||Welche Politikerin, eine der vier „Mütter des Grundgesetzes“, setzte den Satz „Männer und Frauen sind gleichberechtigt“ durch?|Elisabeth Selbert|Marie Juchacz|Clara Zetkin|Louise Schroeder|Waschkörbeweise Briefe halfen ihr.|Elisabeth_Selbert
+g||Welche Staaten gründeten 1957 mit Deutschland, Frankreich und Italien die EWG?|Belgien, Niederlande und Luxemburg|Spanien, Portugal und Irland|Dänemark, Norwegen und Schweden|Großbritannien, Irland und Österreich|Aus der EWG wurde später die Europäische Union.|Römische_Verträge
+g||Welche Krise brachte die Welt 1962 an den Rand eines Atomkriegs?|Kubakrise|Sueskrise|Berlin-Krise|Koreakrise|Sie dauerte 13 Tage.|Kubakrise
+g||In welcher Stadt wurde John F. Kennedy 1963 erschossen?|Dallas|Washington|Houston|Memphis|Lee Harvey Oswald wurde zwei Tage später selbst erschossen.|Attentat_auf_John_F._Kennedy
+g||Wer hielt 1963 in Washington die Rede „I Have a Dream“?|Martin Luther King|Malcolm X|John F. Kennedy|Jesse Jackson|Der berühmte Teil stand nicht im Manuskript.|I_Have_a_Dream
+g||Wer führte Indien gewaltfrei gegen die britische Herrschaft an?|Mahatma Gandhi|Muhammad Ali Jinnah|Subhash Chandra Bose|Indira Gandhi|1930 lief er fast 400 Kilometer zum Meer, um Salz zu gewinnen.|Mohandas_Karamchand_Gandhi
+g|s|Wer war 1960 die erste gewählte Regierungschefin der Welt?|Sirimavo Bandaranaike|Indira Gandhi|Golda Meir|Margaret Thatcher|Sie regierte Ceylon, das heutige Sri Lanka.|Sirimavo_Bandaranaike
+g||Wer rief 1949 die Volksrepublik China aus?|Mao Zedong|Deng Xiaoping|Chiang Kai-shek|Zhou Enlai|Sein „Großer Sprung nach vorn“ führte zu einer riesigen Hungersnot.|Mao_Zedong
+g||Wie hieß der Reformkurs in der Tschechoslowakei, den 1968 Panzer beendeten?|Prager Frühling|Samtene Revolution|Solidarność|Glasnost|An der Spitze stand Alexander Dubček.|Prager_Frühling
+g||Welche Gewerkschaft gründete sich 1980 auf der Werft in Danzig?|Solidarność|Charta 77|Sajudis|Glasnost|Anführer war der Elektriker Lech Wałęsa.|Solidarność
+g||Wer war der letzte Staatschef der Sowjetunion?|Michail Gorbatschow|Boris Jelzin|Leonid Breschnew|Juri Andropow|Seine Schlagworte waren Glasnost und Perestroika.|Michail_Sergejewitsch_Gorbatschow
+g||Wer las am 9. November 1989 den Zettel vor, der die Mauer öffnete?|Günter Schabowski|Egon Krenz|Erich Honecker|Hans Modrow|„Das tritt nach meiner Kenntnis … ist das sofort, unverzüglich.“|Günter_Schabowski
+g||In welcher Stadt wurden die Montagsdemonstrationen 1989 besonders groß?|Leipzig|Rostock|Erfurt|Magdeburg|Am 9. Oktober gingen rund 70.000 Menschen auf die Straße.|Montagsdemonstrationen_1989/1990_in_der_DDR
+g||Wie viele Jahre saß Nelson Mandela im Gefängnis?|27|10|18|35|1994 wurde er Präsident von Südafrika.|Nelson_Mandela
+g||In welchem Land geschah 1994 der Völkermord an den Tutsi?|Ruanda|Kongo|Uganda|Äthiopien|In rund 100 Tagen wurden mindestens 800.000 Menschen ermordet.|Völkermord_in_Ruanda
+g||Welche Stadt in Bosnien steht für das Massaker von 1995 an über 8.000 Menschen?|Srebrenica|Mostar|Sarajevo|Banja Luka|Es war eigentlich eine UN-Schutzzone.|Massaker_von_Srebrenica
+g||Wer war die erste Bundeskanzlerin?|Angela Merkel|Rita Süssmuth|Annemarie Renger|Ursula von der Leyen|Vor der Politik war sie Physikerin.|Angela_Merkel
+g||Wer war der erste Bundespräsident?|Theodor Heuss|Konrad Adenauer|Heinrich Lübke|Gustav Heinemann|Er war vorher Journalist und Professor.|Theodor_Heuss
+g||Welcher Bundeskanzler trat 1974 nach der Enttarnung eines Spions zurück?|Willy Brandt|Helmut Schmidt|Ludwig Erhard|Kurt Georg Kiesinger|Der Spion hieß Günter Guillaume.|Guillaume-Affäre
+g||Wer wurde 1972 als erste Frau Präsidentin des Bundestags?|Annemarie Renger|Rita Süssmuth|Elisabeth Schwarzhaupt|Hildegard Hamm-Brücher|Sie war früher die Sekretärin von Kurt Schumacher.|Annemarie_Renger
+g||Welche gewaltlose Revolution beendete 1974 in Portugal die Diktatur?|Nelkenrevolution|Rosenrevolution|Tulpenrevolution|Orangene Revolution|Das Startsignal war ein verbotenes Lied im Radio.|Nelkenrevolution
+g||Welche Affäre zwang US-Präsident Nixon 1974 zum Rücktritt?|Die Watergate-Affäre|Die Kubakrise|Die Iran-Contra-Affäre|Der Börsencrash|Zwei junge Reporter der Washington Post deckten viel davon auf.|Watergate-Affäre
+g||Welches Volk baute Machu Picchu?|Die Inka|Die Maya|Die Azteken|Die Olmeken|Es liegt in Peru auf rund 2.430 Metern.|Machu_Picchu
+g||In welchem Land liegt die Tempelanlage Angkor Wat?|Kambodscha|Thailand|Vietnam|Indonesien|Sie ist auf der Landesflagge zu sehen.|Angkor_Wat
+g||In welchem Land liegt die Felsenstadt Petra?|Jordanien|Ägypten|Türkei|Iran|Gebaut haben sie die Nabatäer.|Petra_(Jordanien)
+g||Welcher Mogulherrscher ließ für seine Frau das Taj Mahal bauen?|Shah Jahan|Akbar|Aurangzeb|Babur|Sie starb bei der Geburt ihres 14. Kindes.|Taj_Mahal
+g|s|Welche Dynastie baute die heute bekannteste Form der Chinesischen Mauer?|Ming|Qing|Han|Tang|Mauern gab es aber schon viel früher.|Chinesische_Mauer
+g|s|Wie hieß die Zeit, in der Japan sich über 200 Jahre fast ganz von der Welt abschloss?|Edo-Zeit|Meiji-Zeit|Heian-Zeit|Showa-Zeit|Nur wenige Holländer durften auf einer kleinen Insel handeln.|Edo-Zeit
+g|s|Welcher Staatsmann gründete 1923 die Republik Türkei?|Mustafa Kemal Atatürk|Enver Pascha|İsmet İnönü|Abdülhamid II.|Er führte die lateinische Schrift ein.|Mustafa_Kemal_Atatürk
+g|s|Wer befreite große Teile Südamerikas von Spanien, und gab einem Land seinen Namen?|Simón Bolívar|José de San Martín|Che Guevara|Bernardo O’Higgins|Das Land ist Bolivien.|Simón_Bolívar
+g|s|Wo fand 1955 die Konferenz statt, auf der sich viele frühere Kolonien zusammenfanden?|Bandung|Kairo|Neu-Delhi|Accra|Gastgeber war Indonesiens Präsident Sukarno.|Bandung-Konferenz
+w||Welcher Planet ist der größte im Sonnensystem?|Jupiter|Saturn|Neptun|Uranus|Die Erde passt vom Volumen her über 1.300-mal hinein.|Jupiter_(Planet)
+w||Welcher Planet ist der Sonne am nächsten?|Merkur|Venus|Mars|Erde|Ein Jahr dauert dort nur 88 Tage.|Merkur_(Planet)
+w||Welcher Planet liegt fast auf der Seite, während er die Sonne umkreist?|Uranus|Neptun|Saturn|Mars|Seine Achse ist um rund 98 Grad geneigt.|Uranus_(Planet)
+w||Welcher ist der größte Mond im Sonnensystem?|Ganymed|Titan|Der Erdmond|Europa|Er umkreist Jupiter und ist größer als der Merkur.|Ganymed_(Mond)
+w||Was ist die Milchstraße?|Eine Galaxie|Ein Sternbild|Ein Planet|Ein Komet|Unser Sonnensystem liegt in einem ihrer Arme.|Milchstraße
+w||Welcher Stern ist der Sonne am nächsten?|Proxima Centauri|Sirius|Beteigeuze|Polarstern|Er ist gut vier Lichtjahre entfernt.|Proxima_Centauri
+w||Welcher Stern ist der hellste am Nachthimmel?|Sirius|Polarstern|Wega|Arktur|Er gehört zum Sternbild Großer Hund.|Sirius
+w||Was misst man in Lichtjahren?|Eine Entfernung|Eine Zeit|Eine Helligkeit|Eine Geschwindigkeit|Ein Lichtjahr sind rund 9,46 Billionen Kilometer.|Lichtjahr
+w|s|Wer fand heraus, dass sich Galaxien von uns entfernen, je weiter weg desto schneller?|Edwin Hubble|Carl Sagan|Johannes Kepler|Stephen Hawking|Das Weltraumteleskop trägt seinen Namen.|Edwin_Hubble
+w||Wer fand die drei Gesetze der Planetenbahnen?|Johannes Kepler|Nikolaus Kopernikus|Tycho Brahe|Galileo Galilei|Die Bahnen sind Ellipsen, keine Kreise. Seine Mutter verteidigte er in einem Hexenprozess.|Johannes_Kepler
+w||Wer stellte 1543 die Sonne statt der Erde in den Mittelpunkt?|Nikolaus Kopernikus|Johannes Kepler|Ptolemäus|Tycho Brahe|Das Buch erschien in dem Jahr, in dem er starb.|Nikolaus_Kopernikus
+w|s|Welcher Astronom trug nach einem Duell eine künstliche Nase?|Tycho Brahe|Johannes Kepler|Edmond Halley|Giordano Bruno|Seine genauen Messungen nutzte später Kepler.|Tycho_Brahe
+w||Alle wie viele Jahre kommt der Halleysche Komet ungefähr wieder?|76|12|33|150|Das nächste Mal 2061.|Halleyscher_Komet
+w|s|Wer entdeckte mit ihrem Bruder am Teleskop mehrere Kometen und bekam dafür Gehalt vom König?|Caroline Herschel|Maria Mitchell|Maria Sibylla Merian|Emmy Noether|Ihr Bruder Wilhelm entdeckte 1781 den Uranus.|Caroline_Herschel
+w|s|Welche Forscherin entdeckte 1967 als Doktorandin den ersten Pulsar?|Jocelyn Bell Burnell|Vera Rubin|Caroline Herschel|Cecilia Payne|Den Nobelpreis dafür bekam ihr Doktorvater.|Jocelyn_Bell_Burnell
+w||Wofür bekam Albert Einstein den Nobelpreis?|Für die Erklärung des Fotoeffekts|Für die Relativitätstheorie|Für die Atombombe|Für die Formel E = mc²|Die Relativitätstheorie war dem Komitee noch zu umstritten.|Albert_Einstein
+w||Wer stellte die Unschärferelation auf?|Werner Heisenberg|Erwin Schrödinger|Niels Bohr|Max Planck|Ort und Impuls lassen sich nicht zugleich beliebig genau bestimmen.|Werner_Heisenberg
+w||Wer erdachte das Gedankenexperiment mit der Katze in der Kiste?|Erwin Schrödinger|Werner Heisenberg|Albert Einstein|Paul Dirac|Er wollte damit zeigen, wie absurd die Sache wirkt.|Schrödingers_Katze
+w||Wie schnell ist das Licht im Vakuum ungefähr?|300.000 Kilometer pro Sekunde|30.000 Kilometer pro Sekunde|300 Kilometer pro Sekunde|3 Millionen Kilometer pro Sekunde|Der Meter ist heute sogar über das Licht festgelegt.|Lichtgeschwindigkeit
+w||Wie schnell ist Schall in Luft bei 20 Grad ungefähr?|343 Meter pro Sekunde|34 Meter pro Sekunde|1.500 Meter pro Sekunde|3.000 Meter pro Sekunde|Darum zählst du beim Gewitter drei Sekunden für einen Kilometer.|Schallgeschwindigkeit
+w||Bei wie viel Grad Celsius liegt der absolute Nullpunkt?|−273,15|−100|−459,67|−180|Kälter geht es nicht.|Absoluter_Nullpunkt
+w||Was fließt in einem Leiter bei elektrischem Strom meistens?|Elektronen|Protonen|Neutronen|Photonen|Der Entdecker war Joseph John Thomson, 1897.|Elektron
+w||Woraus besteht der Kern eines normalen Wasserstoffatoms?|Aus einem Proton|Aus einem Neutron|Aus zwei Protonen|Aus einem Elektron|Es ist das einfachste aller Atome.|Wasserstoff
+w||Welches Element hat das Symbol Fe?|Eisen|Fluor|Fermium|Phosphor|Fe kommt vom lateinischen „ferrum“.|Eisen
+w||Welches Element hat das Symbol Na?|Natrium|Stickstoff|Nickel|Neon|Im Kochsalz steckt es zusammen mit Chlor.|Natrium
+w||Welches Element hat das Symbol Ag?|Silber|Gold|Aluminium|Argon|Argentinien hat seinen Namen vom lateinischen Wort für Silber.|Silber
+w||Welches Element hat das Symbol Pb?|Blei|Palladium|Platin|Phosphor|Aus „plumbum“ wurde im Englischen „plumber“, der Klempner.|Blei
+w|s|Welches Element hat das Symbol W?|Wolfram|Wismut|Vanadium|Xenon|Im Englischen heißt es „tungsten“.|Wolfram
+w||Welches Metall ist bei Zimmertemperatur flüssig?|Quecksilber|Blei|Zinn|Gallium|Gallium schmilzt erst bei knapp 30 Grad, also in der Hand.|Quecksilber
+w||Woraus bestehen Diamanten?|Kohlenstoff|Silizium|Quarz|Aluminium|Die Mine im Bleistift ist auch Kohlenstoff, nur anders geordnet.|Diamant
+w||Welches Gas lässt Ballons schweben und die Stimme hoch klingen?|Helium|Sauerstoff|Stickstoff|Argon|Entdeckt wurde es zuerst im Licht der Sonne.|Helium
+w||Wie lautet die chemische Formel von Kochsalz?|NaCl|KCl|NaOH|CaCO₃|Natrium und Chlor sind einzeln gefährlich, zusammen würzen sie das Ei.|Natriumchlorid
+w||Welchen pH-Wert hat reines Wasser?|7|0|5|14|Darunter ist es sauer, darüber basisch.|PH-Wert
+w|s|Wer fand die Erhaltung der Masse und starb in der Französischen Revolution unter der Guillotine?|Antoine Laurent de Lavoisier|Joseph Priestley|Claude-Louis Berthollet|Joseph Louis Gay-Lussac|Er war auch Steuerpächter, das kostete ihn das Leben.|Antoine_Laurent_de_Lavoisier
+w|s|Welcher Chemiker soll den Ring des Benzols im Traum gesehen haben?|August Kekulé|Justus von Liebig|Friedrich Wöhler|Robert Bunsen|Im Traum biss sich eine Schlange in den Schwanz.|August_Kekulé
+w|s|Wer stellte 1828 Harnstoff her und zeigte damit, dass Stoffe des Lebens im Labor entstehen können?|Friedrich Wöhler|Justus von Liebig|August Kekulé|Louis Pasteur|Man glaubte vorher an eine besondere „Lebenskraft“.|Friedrich_Wöhler
+w||Wie viele Knochen hat ein erwachsener Mensch ungefähr?|206|106|306|412|Mehr als die Hälfte davon steckt in Händen und Füßen.|Skelett_des_Menschen
+w||Welcher Knochen ist der längste im menschlichen Körper?|Oberschenkelknochen|Schienbein|Oberarmknochen|Wirbelsäule|Auf Latein heißt er Femur.|Oberschenkelknochen
+w||Welches ist das größte Organ des Menschen?|Die Haut|Die Leber|Die Lunge|Der Darm|Bei Erwachsenen sind es 1,5 bis 2 Quadratmeter.|Haut
+w||Wie viele Chromosomen hat eine normale menschliche Körperzelle?|46|23|48|64|Es sind 23 Paare. Schimpansen haben 48.|Chromosom
+w||Wer beschrieb 1953 mit Francis Crick die Doppelhelix der DNA?|James Watson|Linus Pauling|Gregor Mendel|Craig Venter|Wichtige Röntgenbilder stammten von Rosalind Franklin.|James_Watson
+w||Wessen Röntgenaufnahme war entscheidend für die Entdeckung der DNA-Struktur?|Rosalind Franklin|Marie Curie|Barbara McClintock|Lise Meitner|Sie starb 1958, vier Jahre vor dem Nobelpreis der anderen.|Rosalind_Franklin
+w||Mit welcher Pflanze fand Gregor Mendel die Regeln der Vererbung?|Erbsen|Mais|Bohnen|Tulpen|Er war Mönch in Brünn. Berühmt wurde er erst nach seinem Tod.|Gregor_Mendel
+w||Welche Zellen transportieren im Blut den Sauerstoff?|Rote Blutkörperchen|Weiße Blutkörperchen|Blutplättchen|Nervenzellen|Pro Sekunde entstehen in dir über zwei Millionen neue.|Erythrozyt
+w||Wer entdeckte 1901 die Blutgruppen A, B und 0?|Karl Landsteiner|Robert Koch|Rudolf Virchow|William Harvey|Damit wurden Bluttransfusionen viel sicherer.|Karl_Landsteiner
+w|s|Wer beschrieb 1628 den großen Blutkreislauf?|William Harvey|Galenos|Andreas Vesalius|Paracelsus|Er war Leibarzt der englischen Könige.|William_Harvey
+w||Welches Vitamin bildet der Körper mit Hilfe von Sonnenlicht?|Vitamin D|Vitamin C|Vitamin A|Vitamin K|Mangel führt bei Kindern zu Rachitis.|Vitamin_D
+w||Welcher Mangel verursachte Skorbut bei Seeleuten?|Vitamin C|Vitamin D|Eisen|Jod|Zitrusfrüchte halfen, darum hießen britische Matrosen „Limeys“.|Skorbut
+w||Welches ist das schnellste Landtier?|Gepard|Löwe|Gabelbock|Windhund|Er schafft über 90 Kilometer pro Stunde, aber nur kurz.|Gepard
+w||Welcher Vogel ist im Sturzflug das schnellste Tier der Welt?|Wanderfalke|Steinadler|Mauersegler|Kondor|Er kommt auf über 300 Kilometer pro Stunde.|Wanderfalke
+w||Welcher ist der größte lebende Vogel?|Afrikanischer Strauß|Emu|Wanderalbatros|Kondor|Fliegen kann er nicht, aber rund 70 Kilometer pro Stunde laufen.|Afrikanischer_Strauß
+w|s|Welcher Vogel kann rückwärts fliegen?|Kolibri|Mauersegler|Eisvogel|Lerche|Sein Herz kann über 1.000-mal pro Minute schlagen.|Kolibris
+w||Wie viele Beine hat eine Spinne?|8|6|10|12|Spinnen sind darum keine Insekten.|Webspinnen
+w||Zu welcher Tiergruppe gehören Delfine?|Säugetiere|Fische|Amphibien|Reptilien|Sie atmen mit Lungen und säugen ihre Jungen.|Delfine
+w||Welches Tier baut Dämme aus Ästen und Schlamm?|Biber|Otter|Dachs|Bisamratte|Der Eingang seiner Burg liegt unter Wasser.|Biber
+w||Wie nennt man Tiere, die keine Wirbelsäule haben?|Wirbellose|Weichtiere|Kriechtiere|Lurche|Die allermeisten Tierarten gehören dazu.|Wirbellose
+w||Woraus wird eine Kaulquappe?|Ein Frosch|Ein Fisch|Eine Eidechse|Ein Salamander|Sie tauscht Kiemen gegen Lungen.|Kaulquappe
+w|s|Wie nennt man die Fähigkeit von Fledermäusen, sich mit Ultraschall zu orientieren?|Echoortung|Magnetsinn|Resonanz|Triangulation|Auch Delfine können das.|Echoortung_(Tiere)
+w|s|Welches Tier kann Trockenheit, Kälte und sogar das Weltall überstehen?|Bärtierchen|Kakerlake|Regenwurm|Wasserfloh|Es schrumpft dabei zu einem trockenen Tönnchen.|Bärtierchen
+w|s|Wer wies nach, dass Bienen mit einem Tanz den Weg zu Blüten zeigen?|Karl von Frisch|Konrad Lorenz|Alfred Brehm|Bernhard Grzimek|1973 bekam er dafür den Nobelpreis.|Karl_von_Frisch
+w||Welcher Forscher lief mit Graugänsen durchs Gras, die ihn für ihre Mutter hielten?|Konrad Lorenz|Karl von Frisch|Iwan Pawlow|Jane Goodall|Das nennt man Prägung. Seine Nähe zu den Nazis wurde später viel kritisiert.|Konrad_Lorenz
+w||Mit welchen Tieren zeigte Iwan Pawlow, wie Reflexe gelernt werden?|Hunde|Katzen|Tauben|Ratten|Beim Signal lief ihnen der Speichel, auch ohne Futter.|Iwan_Petrowitsch_Pawlow
+w||Welche Forscherin beobachtete in Gombe jahrzehntelang Schimpansen?|Jane Goodall|Dian Fossey|Biruté Galdikas|Rachel Carson|Sie sah 1960, dass sie Werkzeuge herstellen.|Jane_Goodall
+w|s|Welches Buch von Rachel Carson warnte 1962 vor dem Insektengift DDT?|Der stumme Frühling|Die Grenzen des Wachstums|Das egoistische Gen|Gorillas im Nebel|Es gilt als Start der modernen Umweltbewegung.|Der_stumme_Frühling
+w||Welche Naturforscherin reiste 1699 nach Surinam und malte Schmetterlinge mit ihren Raupen?|Maria Sibylla Merian|Caroline Herschel|Hildegard von Bingen|Ida Pfeiffer|Sie war auf dem 500-Mark-Schein.|Maria_Sibylla_Merian
+w||Auf welchen Inseln beobachtete Darwin die nach ihm benannten Finken?|Galápagos-Inseln|Osterinsel|Kanarische Inseln|Seychellen|Die Inseln gehören zu Ecuador.|Galapagosinseln
+w||Wann starben die großen Dinosaurier aus?|Vor rund 66 Millionen Jahren|Vor rund 6 Millionen Jahren|Vor rund 250 Millionen Jahren|Vor rund 600.000 Jahren|Der Einschlagkrater liegt bei Chicxulub in Mexiko.|Kreide-Paläogen-Grenze
+w|s|In welchem Tal fand man 1856 die Knochen, nach denen eine Menschenart heißt?|Neandertal|Rheintal|Ahrtal|Altmühltal|Es liegt bei Düsseldorf.|Neandertaler
+w||Wie alt ist die Erde ungefähr?|4,6 Milliarden Jahre|460 Millionen Jahre|13,8 Milliarden Jahre|1 Milliarde Jahre|13,8 Milliarden Jahre ist das Alter des Universums.|Erde
+w||Wie viel Prozent der Erdoberfläche sind etwa mit Wasser bedeckt?|71|50|60|85|Nur ein kleiner Teil davon ist Süßwasser.|Erde
+w||Welcher Ozean ist der größte?|Pazifik|Atlantik|Indischer Ozean|Arktischer Ozean|Er ist größer als alle Landflächen zusammen.|Pazifischer_Ozean
+w||Wo liegt die tiefste Stelle der Weltmeere?|Im Marianengraben|Im Puerto-Rico-Graben|Im Roten Meer|Vor Island|Rund 11.000 Meter tief. Jacques Piccard war 1960 unten.|Marianengraben
+w||Welche Insel ist die größte der Welt?|Grönland|Madagaskar|Borneo|Neuguinea|Australien zählt als Kontinent.|Grönland
+w||Welcher Fluss fließt durch Wien, Budapest und Belgrad?|Donau|Rhein|Elbe|Save|Sie berührt zehn Länder, mehr als jeder andere Fluss.|Donau
+w||In welches Meer mündet die Wolga?|Kaspisches Meer|Schwarzes Meer|Ostsee|Barentssee|Sie ist der längste Fluss Europas.|Wolga
+w||Welche ist die größte heiße Wüste der Erde?|Sahara|Gobi|Kalahari|Namib|Sie ist fast so groß wie Europa.|Sahara
+w||Welcher Berg ist der höchste Afrikas?|Kilimandscharo|Mount Kenia|Atlas|Tafelberg|Sein höchster Gipfel heißt Kibo.|Kilimandscharo
+w||Welcher Berg ist der höchste Deutschlands?|Zugspitze|Watzmann|Brocken|Feldberg|Sie ist 2.962 Meter hoch.|Zugspitze
+w|s|Welcher Berg ist der höchste Südamerikas?|Aconcagua|Chimborazo|Cotopaxi|Huascarán|Er steht in Argentinien.|Aconcagua
+w||Welches Land hat die größte Fläche?|Russland|Kanada|China|USA|Es reicht über elf Zeitzonen.|Russland
+w||Auf welchem Kontinent liegen die meisten Staaten?|Afrika|Asien|Europa|Südamerika|54 Staaten sind Mitglied der Vereinten Nationen.|Afrika
+w||Wie heißt die Hauptstadt von Brasilien?|Brasília|Rio de Janeiro|São Paulo|Salvador|Sie wurde 1960 neu gebaut, geplant wie ein Flugzeug.|Brasília
+w||Wie heißt die Hauptstadt von Neuseeland?|Wellington|Auckland|Christchurch|Queenstown|Auckland ist viel größer.|Wellington
+w||Wie heißt die Hauptstadt von Marokko?|Rabat|Casablanca|Marrakesch|Fès|Casablanca ist die größte Stadt.|Rabat
+w|s|Wie heißt die Hauptstadt von Kasachstan?|Astana|Almaty|Taschkent|Bischkek|Zwischen 2019 und 2022 hieß sie Nur-Sultan.|Astana
+w||Wie heißt die Hauptstadt von Island?|Reykjavík|Oslo|Nuuk|Tórshavn|Übersetzt heißt sie etwa „Rauchbucht“.|Reykjavík
+w||Wie heißt die Hauptstadt von Vietnam?|Hanoi|Ho-Chi-Minh-Stadt|Da Nang|Vientiane|Ho-Chi-Minh-Stadt hieß früher Saigon.|Hanoi
+w|s|Welche Stadt ist der höchstgelegene Regierungssitz der Welt?|La Paz|Quito|Bogotá|Addis Abeba|Verfassungsmäßige Hauptstadt ist Sucre.|La_Paz
+w||Welche zwei Länder grenzen an Andorra?|Frankreich und Spanien|Spanien und Portugal|Italien und Frankreich|Schweiz und Italien|Es liegt in den Pyrenäen.|Andorra
+w|s|Welches Land liegt komplett in Südafrika?|Lesotho|Eswatini|Botswana|Malawi|Es liegt überall höher als 1.000 Meter.|Lesotho
+w||Welches Land hieß früher Ceylon?|Sri Lanka|Myanmar|Malaysia|Bangladesch|Der Tee heißt bis heute Ceylon-Tee.|Sri_Lanka
+w||Welches Land hieß früher Persien?|Iran|Irak|Syrien|Afghanistan|1935 bat die Regierung das Ausland um den Namen Iran.|Iran
+w||Wie viele Bundesländer hat Deutschland?|16|14|12|18|Fünf davon kamen 1990 neu dazu.|Land_(Deutschland)
+w||Wie heißt die Landeshauptstadt von Brandenburg?|Potsdam|Cottbus|Brandenburg an der Havel|Magdeburg|Dort steht das Schloss Sanssouci.|Potsdam
+w||Welches Bundesland ist das kleinste nach Fläche?|Bremen|Saarland|Hamburg|Berlin|Es besteht aus zwei Städten: Bremen und Bremerhaven.|Freie_Hansestadt_Bremen
+w||Welcher See grenzt an Deutschland, Österreich und die Schweiz?|Bodensee|Chiemsee|Genfersee|Zürichsee|Wo die Grenze im Obersee genau verläuft, ist nie geregelt worden.|Bodensee
+w||Welche Sprache wird in Brasilien gesprochen?|Portugiesisch|Spanisch|Brasilianisch|Französisch|Dort leben viel mehr Sprecher als in Portugal.|Portugiesische_Sprache
+w|s|Welche Sprache ist mit Finnisch und Estnisch verwandt?|Ungarisch|Schwedisch|Lettisch|Polnisch|Sie gehört nicht zu den indogermanischen Sprachen.|Ungarische_Sprache
+w|s|In welcher Schrift schreibt man auf Koreanisch, erfunden im 15. Jahrhundert unter König Sejong?|Hangeul|Hiragana|Kanji|Devanagari|In Südkorea gibt es dafür einen Feiertag.|Koreanisches_Alphabet
+w||Wie heißt das Verhältnis von Umfang und Durchmesser eines Kreises?|Pi|Phi|Epsilon|Die eulersche Zahl|Es beginnt mit 3,14159 und hört nie auf.|Kreiszahl
+w||Wie viel Grad haben die Winkel in einem ebenen Dreieck zusammen?|180|90|270|360|Auf einer Kugel sind es mehr.|Dreieck
+w||Wie lautet der Satz des Pythagoras?|a² + b² = c²|a + b = c|a² − b² = c|2a + 2b = c|Er gilt nur im rechtwinkligen Dreieck. Die Babylonier kannten ihn schon früher.|Satz_des_Pythagoras
+w|s|Wer bewies 1994 Fermats letzten Satz, nach über 350 Jahren?|Andrew Wiles|Grigori Perelman|Terence Tao|John Nash|Fermat hatte behauptet, der Rand sei zu schmal für seinen Beweis.|Andrew_Wiles
+w|s|Wer lehnte nach dem Beweis der Poincaré-Vermutung eine Million Dollar ab?|Grigori Perelman|Andrew Wiles|Alexander Grothendieck|John Nash|Auch die Fields-Medaille nahm er nicht an.|Grigori_Jakowlewitsch_Perelman
+w|s|Welche Mathematikerin durfte in Göttingen erst nur unter Hilberts Namen lehren?|Emmy Noether|Sofja Kowalewskaja|Sophie Germain|Ada Lovelace|Ihr Satz verbindet Symmetrien mit Erhaltungsgrößen.|Emmy_Noether
+w|s|Welche Iranerin bekam 2014 als erste Frau die Fields-Medaille?|Maryam Mirzakhani|Shirin Ebadi|Emmy Noether|Maryna Viazovska|Ihre Tochter nannte ihre Arbeit „Malen“.|Maryam_Mirzakhani
+w|s|Wer bewies 1931, dass es in der Mathematik wahre Sätze gibt, die man nicht beweisen kann?|Kurt Gödel|David Hilbert|Bertrand Russell|Georg Cantor|Mit Einstein ging er in Princeton oft spazieren.|Kurt_Gödel
+w||Welches Instrument misst die Stärke von Erdbeben?|Seismograf|Barometer|Hygrometer|Anemometer|Nach Charles Richter ist die bekannte Skala benannt.|Seismograph
+w||Was misst ein Barometer?|Den Luftdruck|Die Luftfeuchtigkeit|Die Windstärke|Die Temperatur|Evangelista Torricelli baute 1643 das erste, mit Quecksilber.|Barometer
+w||Was misst man nach Beaufort?|Die Windstärke|Die Erdbebenstärke|Die Lautstärke|Die Schärfe von Chili|Stärke 12 ist ein Orkan.|Beaufortskala
+w||Was misst die Scoville-Skala?|Die Schärfe von Chili|Die Härte von Steinen|Den Salzgehalt|Die Süße von Wein|Reines Capsaicin hat rund 16 Millionen Einheiten.|Scoville-Skala
+t||Wer erhielt 1876 das entscheidende Patent für das Telefon?|Alexander Graham Bell|Thomas Edison|Guglielmo Marconi|Nikola Tesla|Philipp Reis hatte schon 1861 in Frankfurt einen Fernsprecher vorgeführt.|Alexander_Graham_Bell
+t||Wer stellte 1861 in Frankfurt einen Apparat vor, den er „Telephon“ nannte?|Philipp Reis|Werner von Siemens|Alexander Graham Bell|Carl Friedrich Gauß|Er war Lehrer und starb mit 40, lange bevor das Telefon ein Geschäft wurde.|Philipp_Reis
+t||Was erfand Rudolf Diesel?|Einen Motor, der mit Selbstzündung läuft|Den ersten Elektromotor|Die Zündkerze|Das Getriebe|1913 verschwand er auf einer Schiffsreise nach England.|Rudolf_Diesel
+t||Wer baute 1866 den ersten Dynamo nach dem dynamoelektrischen Prinzip und gründete einen Weltkonzern?|Werner von Siemens|Robert Bosch|Emil Rathenau|August Borsig|Angefangen hatte er mit Zeigertelegrafen in einem Berliner Hinterhof.|Werner_von_Siemens
+t|s|Wer erfand 1931 mit Max Knoll das Elektronenmikroskop und bekam 1986 dafür den Nobelpreis?|Ernst Ruska|Manfred von Ardenne|Carl Zeiss|Gerd Binnig|Zwischen Erfindung und Nobelpreis lagen 55 Jahre.|Ernst_Ruska
+t||Wer gründete mit Steve Jobs und Ronald Wayne die Firma Apple?|Steve Wozniak|Bill Gates|Paul Allen|Larry Ellison|Wayne verkaufte seinen Anteil schon nach wenigen Tagen für 800 Dollar.|Steve_Wozniak
+t||Mit wem gründete Bill Gates 1975 Microsoft?|Paul Allen|Steve Ballmer|Steve Jobs|Gary Kildall|Die beiden kannten sich aus der Schule in Seattle.|Paul_Allen
+t||Wer gründete 1998 Google?|Larry Page und Sergey Brin|Jerry Yang und David Filo|Mark Zuckerberg und Eduardo Saverin|Jeff Bezos und Elon Musk|Beide studierten damals in Stanford.|Google_LLC
+t||Wer begann 1991 als Student in Helsinki mit der Entwicklung von Linux?|Linus Torvalds|Richard Stallman|Dennis Ritchie|Guido van Rossum|Er kündigte es in einer Newsgroup als „nur ein Hobby“ an.|Linus_Torvalds
+t|s|Wer entwickelte Anfang der 1970er die Programmiersprache C?|Dennis Ritchie|Bjarne Stroustrup|James Gosling|Niklaus Wirth|Er baute bei den Bell Labs mit Ken Thompson auch Unix.|Dennis_Ritchie
+t|s|Nach wem ist die Programmiersprache Python benannt?|Nach der Komikergruppe Monty Python|Nach der Schlange|Nach einem griechischen Orakel|Nach dem Hund des Erfinders|Erfinder Guido van Rossum las beim Entwickeln deren Skripte.|Python_(Programmiersprache)
+t||Wer entwarf 1936 das Gedankenmodell einer universellen Rechenmaschine?|Alan Turing|Konrad Zuse|John von Neumann|Claude Shannon|Im Krieg half er in Bletchley Park, die Enigma zu knacken.|Alan_Turing
+t||Wie hieß die deutsche Verschlüsselungsmaschine, die im Zweiten Weltkrieg von den Alliierten geknackt wurde?|Enigma|Colossus|Ultra|Purple|Den ersten Durchbruch schafften polnische Mathematiker schon vor dem Krieg.|Enigma_(Maschine)
+t|s|Wer begründete 1948 die Informationstheorie?|Claude Shannon|Norbert Wiener|Alan Turing|Vannevar Bush|Sein Aufsatz machte das „Bit“ als Begriff bekannt.|Claude_Shannon
+t|s|Welcher Computer besiegte 1997 den Schachweltmeister Garri Kasparow?|Deep Blue|AlphaZero|Watson|Fritz|Gebaut hat ihn IBM.|Deep_Blue
+t||Welches Spiel meisterte das Programm AlphaGo, als es 2016 Lee Sedol schlug?|Go|Schach|Poker|Dame|AlphaGo gewann vier der fünf Partien.|AlphaGo
+t||Wofür steht die Abkürzung USB?|Universal Serial Bus|United System Board|Ultra Speed Bridge|Universal Storage Base|Der erste Standard erschien 1996.|Universal_Serial_Bus
+t||Wofür steht die Abkürzung GPS?|Global Positioning System|General Path Service|Geo Point Satellite|Global Phone System|Das US-Militär hat es entwickelt.|Global_Positioning_System
+t||Wie viele Bit hat ein Byte heute?|8|4|10|16|Damit lassen sich 256 verschiedene Werte darstellen.|Byte
+t||Welches Zahlensystem benutzen Computer im Inneren?|Das Dualsystem|Das Dezimalsystem|Das römische System|Das Duodezimalsystem|Es kommt mit 0 und 1 aus.|Dualsystem
+t|s|Was war das ARPANET?|Ein Vorläufer des Internets|Ein Spionagesatellit|Das erste Mobilfunknetz|Ein Fernsehsender|1969 verband es vier Forschungseinrichtungen in den USA.|Arpanet
+t|s|An welchem Institut wurde ab den 1980ern das MP3-Format maßgeblich entwickelt?|Fraunhofer-Institut in Erlangen|MIT in Boston|CERN in Genf|Philips in Eindhoven|Als Testlied diente „Tom’s Diner“ von Suzanne Vega.|MP3
+t||Welche Firma brachte 1979 den Walkman auf den Markt?|Sony|Philips|Panasonic|Grundig|Er machte Musik zum ersten Mal wirklich tragbar.|Walkman
+t||Welche Firma entwickelte die Spielkonsole Game Boy?|Nintendo|Sega|Atari|Sony|Mitgeliefert wurde in Europa und den USA das Spiel Tetris.|Game_Boy
+t||Wer programmierte 1984 in Moskau das Spiel Tetris?|Alexei Paschitnow|Michail Kalaschnikow|Shigeru Miyamoto|Nolan Bushnell|Der Name verbindet „tetra“ (vier) mit Tennis.|Tetris
+t||Wer erfand den Zauberwürfel?|Ernő Rubik|Erich von Däniken|Alexei Paschitnow|Klaus Teuber|Der Ungar war Bauingenieur und Architekt und brauchte selbst Wochen für die Lösung.|Ernő_Rubik
+t||Was mischte John Pemberton 1886 in Atlanta?|Coca-Cola|Ketchup|Pepsi|Ginger Ale|Der Apotheker verkaufte das Rezept, bevor es berühmt wurde.|Coca-Cola
+t||Welcher Apotheker verkaufte ab 1891 Backpulver in kleinen Tütchen für genau ein Pfund Mehl?|August Oetker|Justus von Liebig|Julius Maggi|Heinrich Nestle|Aus der Bielefelder Apotheke wurde ein Konzern.|August_Oetker
+t||Wer erfand 1908 den Kaffeefilter aus Papier?|Melitta Bentz|Margarete Steiff|Käthe Kruse|Bertha Benz|Sie nahm Löschpapier aus dem Schulheft ihres Sohnes.|Melitta_Bentz
+t||Welcher Ungar machte den Kugelschreiber in den 1930ern alltagstauglich?|László József Bíró|Lewis Waterman|Marcel Bich|Georg Parker|Im Englischen heißt der Kugelschreiber bis heute oft „biro“.|László_József_Bíró
+t|s|Was brachte Georges de Mestral auf die Idee zum Klettverschluss?|Kletten im Fell seines Hundes|Eine Spinne im Netz|Ein Gecko an der Wand|Ein Riss in der Hose|Er sah sich die kleinen Haken unter dem Mikroskop an.|Klettverschluss
+t||Was entdeckte Percy Spencer, als neben einem Radargerät ein Schokoriegel schmolz?|Dass Mikrowellen Essen erwärmen|Dass Röntgenstrahlen wärmen|Die Fernbedienung|Den Induktionsherd|Daraus wurde der Mikrowellenherd.|Mikrowellenherd
+t|s|Welcher Kunststoff wurde 1938 zufällig von Roy Plunkett entdeckt und beschichtet heute Pfannen?|Teflon|Nylon|Plexiglas|Bakelit|Der Chemiker forschte eigentlich an Kältemitteln.|Polytetrafluorethylen
+t|s|Wer erfand Anfang des 20. Jahrhunderts den ersten vollsynthetischen Kunststoff, Bakelit?|Leo Baekeland|Hermann Staudinger|Wallace Carothers|Otto Röhm|Der Belgier wurde damit in den USA reich.|Leo_Hendrik_Baekeland
+t|s|Welches Material entwickelte Wallace Carothers in den 1930ern bei DuPont?|Nylon|Teflon|Kevlar|Styropor|1940 standen Frauen in den USA Schlange für Strümpfe daraus.|Nylon
+t|s|Welche Chemikerin erfand die Faser Kevlar, aus der schusssichere Westen gemacht werden?|Stephanie Kwolek|Dorothy Hodgkin|Irène Joliot-Curie|Gertrude Elion|Die trübe Lösung sah erst aus wie ein Fehlversuch.|Stephanie_Kwolek
+t||Wer ließ 1913 das erste Auto am Fließband bauen?|Henry Ford|Ransom Eli Olds|Carl Benz|André Citroën|Das Modell T wurde dadurch für viele bezahlbar.|Henry_Ford
+t||Unter wessen Leitung entstand der VW Käfer?|Ferdinand Porsche|Ferdinand Piëch|Gottlieb Daimler|Ettore Bugatti|Der Auftrag dafür kam in den 1930ern von den Nazis.|Ferdinand_Porsche
+t||Wer erfand mit seinem Viertaktmotor von 1876 die Grundlage vieler späterer Automotoren?|Nicolaus Otto|Rudolf Diesel|Felix Wankel|Robert Bosch|Nach ihm heißt der Ottomotor.|Nicolaus_Otto
+t||Welcher Erfinder gab dem Motor mit dreieckigem Kolben seinen Namen?|Felix Wankel|Rudolf Diesel|Nicolaus Otto|Robert Stirling|Der NSU Ro 80 fuhr damit.|Wankelmotor
+t||Wer baute 1817 die Laufmaschine, den Vorläufer des Fahrrads?|Karl Drais|Gottlieb Daimler|Ernst Sachs|Heinrich Büssing|Nach ihm heißt die Draisine.|Karl_von_Drais
+t||Welcher Schotte erfand 1888 den Luftreifen für Fahrräder neu und gründete eine Reifenfirma?|John Boyd Dunlop|Charles Goodyear|Édouard Michelin|Harvey Firestone|Er war Tierarzt und wollte das Dreirad seines Sohnes verbessern.|John_Boyd_Dunlop
+t|s|Was entdeckte Charles Goodyear 1839?|Die Vulkanisation von Kautschuk|Den Luftreifen|Den Asphalt|Das Erdöl|Die Reifenfirma wurde erst nach seinem Tod gegründet.|Charles_Goodyear
+t||Welcher Ingenieur gab dem Eiffelturm seinen Namen?|Gustave Eiffel|Jean Eiffel|Alexandre Dumas|Georges Haussmann|Seine Firma baute auch das Innengerüst der Freiheitsstatue.|Gustave_Eiffel
+t||Welches Gebäude ist seit 2010 das höchste der Welt?|Burj Khalifa|Taipei 101|Shanghai Tower|One World Trade Center|Es steht in Dubai und ist 828 Meter hoch.|Burj_Khalifa
+t||Welcher Kanal verbindet das Mittelmeer mit dem Roten Meer?|Sueskanal|Panamakanal|Kanal von Korinth|Nord-Ostsee-Kanal|Er wurde 1869 eröffnet.|Suezkanal
+t|s|Wer leitete den Bau des Sueskanals?|Ferdinand de Lesseps|Gustave Eiffel|Isambard Kingdom Brunel|George Goethals|Später scheiterte er am Panamakanal.|Ferdinand_de_Lesseps
+t||Welche zwei Länder verbindet der Eurotunnel unter dem Ärmelkanal?|Großbritannien und Frankreich|Großbritannien und Belgien|Irland und Wales|Dänemark und Schweden|Er wurde 1994 eröffnet und ist rund 50 Kilometer lang.|Eurotunnel
+t|s|Welcher Tunnel ist mit rund 57 Kilometern der längste Eisenbahntunnel der Welt?|Gotthard-Basistunnel|Eurotunnel|Seikan-Tunnel|Brennertunnel|Er wurde 2016 in der Schweiz eröffnet.|Gotthard-Basistunnel
+t||Aus welcher Stadt kommt die älteste U-Bahn der Welt?|London|Paris|New York|Budapest|Sie fuhr ab 1863, anfangs mit Dampfloks.|London_Underground
+t||Wie heißt der japanische Hochgeschwindigkeitszug?|Shinkansen|Maglev Express|Nozomi Air|Hikari Maru|Der erste fuhr 1964 zwischen Tokio und Osaka.|Shinkansen
+t||In welcher Stadt fährt seit 1901 eine berühmte Schwebebahn?|Wuppertal|Dresden|Essen|Stuttgart|1950 sprang dort der kleine Elefant Tuffi aus der Bahn in die Wupper.|Wuppertaler_Schwebebahn
+t||Welches Überschallflugzeug flog ab 1976 Passagiere über den Atlantik?|Concorde|Boeing 747|Airbus A380|Comet|2003 war Schluss.|Concorde
+t||Wer flog 1927 als Erster allein nonstop von New York nach Paris?|Charles Lindbergh|Amelia Earhart|Howard Hughes|Antoine de Saint-Exupéry|Sein Flugzeug hieß „Spirit of St. Louis“.|Charles_Lindbergh
+t||Welche Pilotin überquerte 1932 als erste Frau allein den Atlantik und verschwand 1937 im Pazifik?|Amelia Earhart|Elly Beinhorn|Bessie Coleman|Beryl Markham|Sie wollte gerade die Welt umrunden.|Amelia_Earhart
+t||Wer durchbrach 1947 als Erster nachweislich die Schallmauer im Horizontalflug?|Chuck Yeager|Neil Armstrong|John Glenn|Charles Lindbergh|Er hatte sich kurz vorher zwei Rippen gebrochen und es kaum jemandem gesagt.|Chuck_Yeager
+t||Welche Hündin flog 1957 als erstes Lebewesen in eine Erdumlaufbahn?|Laika|Belka|Strelka|Lassie|Sie überlebte den Flug in Sputnik 2 nicht.|Laika
+t||Wer war 1978 der erste Deutsche im All?|Sigmund Jähn|Ulf Merbold|Thomas Reiter|Ernst Messerschmid|Er flog für die DDR zur Raumstation Saljut 6.|Sigmund_Jähn
+t||Wer war 1983 der erste Westdeutsche im All?|Ulf Merbold|Sigmund Jähn|Reinhard Furrer|Alexander Gerst|Er flog mit dem Space Shuttle Columbia.|Ulf_Merbold
+t||Wer verließ 1965 als erster Mensch ein Raumschiff und schwebte frei im All?|Alexei Leonow|Juri Gagarin|Ed White|Buzz Aldrin|Sein Anzug blähte sich auf, er kam kaum zurück in die Schleuse.|Alexei_Archipowitsch_Leonow
+t||Wer blieb 1969 in der Kommandokapsel, während Armstrong und Aldrin auf dem Mond waren?|Michael Collins|Jim Lovell|Alan Bean|Frank Borman|Er umkreiste den Mond allein.|Michael_Collins_(Astronaut)
+t|s|Wer verließ 1972 als bisher letzter Mensch den Mond?|Eugene Cernan|Harrison Schmitt|Alan Shepard|John Young|Beim Verlassen ging er als Letzter die Leiter hoch. Betreten hatte ihn Schmitt nach ihm.|Eugene_Cernan
+t||Welche Apollo-Mission musste 1970 nach einer Explosion umkehren?|Apollo 13|Apollo 11|Apollo 8|Apollo 17|Die Mondlandefähre diente als Rettungsboot.|Apollo_13
+t||Welches Space Shuttle zerbrach 1986 kurz nach dem Start?|Challenger|Columbia|Discovery|Atlantis|Schuld war ein spröder Dichtungsring bei Kälte.|STS-51-L
+t||Wie heißt das Weltraumteleskop, das seit 1990 um die Erde kreist?|Hubble|Kepler|James Webb|Spitzer|Zuerst war sein Spiegel falsch geschliffen. 1993 bekam es eine Art Brille.|Hubble-Weltraumteleskop
+t||Welche Raumsonde ist das am weitesten entfernte Objekt, das Menschen je gebaut haben?|Voyager 1|Pioneer 10|New Horizons|Cassini|An Bord ist eine goldene Schallplatte mit Grüßen von der Erde.|Voyager_1
+t||Welche Sonde flog 2015 als erste an Pluto vorbei?|New Horizons|Voyager 2|Juno|Rosetta|An Bord ist etwas Asche des Pluto-Entdeckers Clyde Tombaugh.|New_Horizons
+t|s|Auf welchem Himmelskörper landete 2005 die Sonde Huygens?|Auf dem Saturnmond Titan|Auf dem Jupitermond Europa|Auf dem Mars|Auf einem Kometen|Es ist die bisher fernste Landung überhaupt.|Cassini-Huygens
+t||Wie hieß das Landegerät der Mission Rosetta, das 2014 auf einem Kometen aufsetzte?|Philae|Huygens|Beagle|Spirit|Es prallte ab und landete schließlich im Schatten.|Philae_(Sonde)
+t|s|Welcher Raketeningenieur baute für die Nazis die V2 und später für die NASA die Saturn V?|Wernher von Braun|Hermann Oberth|Eugen Sänger|Walter Dornberger|Beim Bau der V2 starben Tausende KZ-Häftlinge.|Wernher_von_Braun
+t||Wer nahm 1826 das älteste erhaltene Foto der Welt auf?|Joseph Nicéphore Niépce|Louis Daguerre|Nadar|William Henry Fox Talbot|Es zeigt den Blick aus seinem Arbeitszimmer.|Joseph_Nicéphore_Niépce
+t||Welche Firma machte das Fotografieren mit „You press the button, we do the rest“ für alle möglich?|Kodak|Leica|Polaroid|Agfa|Gründer war George Eastman.|Kodak
+t||Wer erfand 1796 den Steindruck, die Lithografie?|Alois Senefelder|Johannes Gutenberg|Friedrich Koenig|Ottmar Mergenthaler|Er suchte einen billigen Weg, seine Theaterstücke zu drucken.|Alois_Senefelder
+t|s|Was erfand Ottmar Mergenthaler 1886 in den USA?|Die Setzmaschine Linotype|Die Schreibmaschine|Den Fotokopierer|Die Rotationspresse|Zeitungen konnten damit viel schneller gesetzt werden.|Ottmar_Mergenthaler
+t||Wer gilt als Erfinder des Blitzableiters?|Benjamin Franklin|Thomas Jefferson|Alessandro Volta|James Watt|Er wurde später einer der Gründerväter der USA.|Benjamin_Franklin
+t||Wonach ist die Einheit Hertz benannt?|Nach dem Physiker Heinrich Hertz|Nach einer Autovermietung|Nach dem Herzschlag|Nach der Stadt Herzberg|Ein Hertz heißt: einmal pro Sekunde.|Hertz_(Einheit)
+t||In welcher Einheit misst man den elektrischen Widerstand?|Ohm|Ampere|Volt|Watt|Benannt nach Georg Simon Ohm, einem Lehrer aus Erlangen.|Ohm
+t||In welcher Einheit misst man die elektrische Stromstärke?|Ampere|Ohm|Joule|Tesla|Benannt nach André-Marie Ampère.|Ampere
+t||Welcher Erfinder setzte im „Stromkrieg“ auf Wechselstrom, gegen Edisons Gleichstrom?|Nikola Tesla|Guglielmo Marconi|Alexander Graham Bell|Samuel Morse|Sein Partner war George Westinghouse.|Stromkrieg
+t||Wer schickte 1844 die erste Nachricht von Washington nach Baltimore mit einem elektrischen Telegrafen?|Samuel Morse|Alfred Nobel|Cyrus Field|Charles Wheatstone|Sie lautete: „What hath God wrought“. Morse war eigentlich Maler.|Samuel_F._B._Morse
+t||Wie lautet das Notsignal SOS im Morsecode?|Dreimal kurz, dreimal lang, dreimal kurz|Dreimal lang, dreimal kurz, dreimal lang|Neunmal kurz|Sechsmal lang|Die Buchstaben stehen für nichts, das Zeichen ist einfach gut zu erkennen.|SOS
+t||Wem gelang 1901 die erste Funkübertragung über den Atlantik?|Guglielmo Marconi|Nikola Tesla|Ferdinand Braun|Heinrich Hertz|Den Nobelpreis 1909 teilte er sich mit Ferdinand Braun.|Guglielmo_Marconi
+t|s|Nach welchem Deutschen ist die Röhre in alten Fernsehern benannt?|Ferdinand Braun|Manfred von Ardenne|Paul Nipkow|Walter Bruch|Die „Braunsche Röhre“ gibt es seit 1897.|Ferdinand_Braun
+t|s|Wer entwickelte in den 1960ern das Farbfernsehsystem PAL?|Walter Bruch|Ferdinand Braun|Konrad Zuse|Max Grundig|Er arbeitete bei Telefunken in Hannover.|Walter_Bruch
+t||Wer patentierte 1874 in den USA Stacheldraht und veränderte damit den Wilden Westen?|Joseph Glidden|Samuel Colt|Levi Strauss|Eli Whitney|Er war Farmer in Illinois.|Joseph_Glidden
+t||Wer ließ sich 1873 mit Jacob Davis Hosen mit Kupfernieten patentieren?|Levi Strauss|Henry Lee|Calvin Klein|Hugo Boss|Geboren wurde er als Löb Strauß in Oberfranken.|Levi_Strauss
+t||Welche Erfindung machte Elisha Otis 1853 berühmt?|Ein Aufzug, der nicht abstürzt|Die Rolltreppe|Der Revolver|Die Klimaanlage|Er ließ vor Publikum das Tragseil durchschneiden.|Elisha_Graves_Otis
+t||Was ließ sich der Norweger Johan Vaaler um 1900 patentieren?|Eine Büroklammer|Den Reißverschluss|Den Tesafilm|Den Radiergummi|Seine Form war unpraktisch. Die heute übliche kam aus England.|Johan_Vaaler
+t||Wofür ist die Firma Zeiss aus Jena berühmt?|Optik, zum Beispiel Mikroskope|Porzellan|Autos|Uhren|Der Physiker Ernst Abbe machte das Mikroskop berechenbar.|Carl_Zeiss
+t||Wer entwickelte den Impfstoff gegen Kinderlähmung, der geschluckt wird?|Albert Sabin|Louis Pasteur|Emil von Behring|Maurice Hilleman|Seine Schluckimpfung war süß: ein Tropfen auf einem Stück Zucker.|Albert_Sabin
+t||Wer bekam 1901 den ersten Nobelpreis für Medizin, für ein Mittel gegen Diphtherie?|Emil von Behring|Robert Koch|Paul Ehrlich|Rudolf Virchow|Man nannte ihn „Retter der Kinder“.|Emil_von_Behring
+t||Wer impfte 1885 den Jungen Joseph Meister gegen Tollwut?|Louis Pasteur|Robert Koch|Edward Jenner|Alexandre Yersin|Nach ihm heißt auch das Pasteurisieren.|Louis_Pasteur
+t|s|Wer gewann 1921 mit Charles Best das Insulin so, dass es Zuckerkranken half?|Frederick Banting|Alexander Fleming|Paul Langerhans|Hans Krebs|Das Patent ging für einen symbolischen Dollar an die Universität.|Frederick_Banting
+t|s|Wer brachte 1897 bei Bayer die Acetylsalicylsäure in reiner Form heraus?|Felix Hoffmann|Justus von Liebig|Friedrich Sertürner|Gerhard Domagk|Daraus wurde Aspirin.|Felix_Hoffmann
+t|s|Welchen Stoff gewann der Apotheker Friedrich Sertürner um 1804 aus Opium?|Morphin|Heroin|Kokain|Koffein|Er testete ihn an sich und an Freunden.|Friedrich_Sertürner
+t||Mit welchem Gerät hören Ärzte den Brustkorb ab, seit René Laennec 1816 ein Papierrohr rollte?|Stethoskop|Endoskop|Otoskop|Mikroskop|Das direkte Ohr auf der Brust einer Patientin war ihm unangenehm.|Stethoskop
+t|s|Wer führte 1929 an sich selbst einen Katheter bis ins Herz?|Werner Forßmann|Christiaan Barnard|Ferdinand Sauerbruch|Ernst von Bergmann|Dafür flog er erst aus der Klinik und bekam 1956 den Nobelpreis.|Werner_Forßmann
+t||In welchem japanischen Kernkraftwerk kam es 2011 zum Super-GAU?|Fukushima|Hiroshima|Kobe|Sendai|Auslöser waren ein Erdbeben und ein Tsunami.|Nuklearkatastrophe_von_Fukushima
+t||Wer leitete das Labor in Los Alamos, in dem die erste Atombombe gebaut wurde?|J. Robert Oppenheimer|Enrico Fermi|Edward Teller|Niels Bohr|Später verlor er seine Sicherheitsfreigabe.|Robert_Oppenheimer
+t|s|Wem gelang 1942 in Chicago die erste kontrollierte Kettenreaktion?|Enrico Fermi|Otto Hahn|J. Robert Oppenheimer|Leo Szilárd|Der Reaktor stand unter der Tribüne eines Sportstadions.|Enrico_Fermi
+l||Wer schrieb „Faust“?|Johann Wolfgang von Goethe|Friedrich Schiller|Gotthold Ephraim Lessing|Heinrich von Kleist|Er arbeitete rund 60 Jahre daran.|Johann_Wolfgang_von_Goethe
+l||Wer schrieb „Die Räuber“?|Friedrich Schiller|Johann Wolfgang von Goethe|Georg Büchner|Heinrich Heine|Weil er ohne Erlaubnis zur Uraufführung reiste, bekam er Arrest und Schreibverbot.|Friedrich_Schiller
+l||Wer schrieb „Die Blechtrommel“?|Günter Grass|Heinrich Böll|Siegfried Lenz|Martin Walser|Die Hauptfigur Oskar Matzerath hört mit drei Jahren auf zu wachsen.|Die_Blechtrommel
+l||Wer schrieb „Die verlorene Ehre der Katharina Blum“?|Heinrich Böll|Günter Grass|Uwe Johnson|Max Frisch|Es geht um die Macht einer Boulevardzeitung.|Heinrich_Böll
+l||Wer schrieb „Homo faber“ und „Andorra“?|Max Frisch|Friedrich Dürrenmatt|Peter Handke|Robert Walser|Frisch arbeitete auch als Architekt und baute ein Freibad in Zürich.|Max_Frisch
+l||Wer schrieb „Die Physiker“ und „Der Besuch der alten Dame“?|Friedrich Dürrenmatt|Max Frisch|Bertolt Brecht|Thomas Bernhard|Er malte und zeichnete auch sein Leben lang.|Friedrich_Dürrenmatt
+l||Wer schrieb „Im Westen nichts Neues“?|Erich Maria Remarque|Ernst Jünger|Kurt Tucholsky|Arnold Zweig|Die Nazis verbrannten das Buch 1933.|Im_Westen_nichts_Neues
+l||Wer schrieb „Berlin Alexanderplatz“?|Alfred Döblin|Hans Fallada|Erich Kästner|Joseph Roth|Döblin war Arzt in einem Berliner Arbeiterviertel.|Alfred_Döblin
+l|s|Wer schrieb „Radetzkymarsch“ über den Untergang der Donaumonarchie?|Joseph Roth|Stefan Zweig|Robert Musil|Arthur Schnitzler|Er starb 1939 im Pariser Exil.|Joseph_Roth
+l||Wer schrieb die „Schachnovelle“?|Stefan Zweig|Arthur Schnitzler|Joseph Roth|Franz Werfel|Sie erschien erst nach seinem Tod im brasilianischen Exil.|Stefan_Zweig
+l|s|Wer schrieb „Der Mann ohne Eigenschaften“?|Robert Musil|Hermann Broch|Thomas Mann|Elias Canetti|Der Roman blieb trotz über tausend Seiten unvollendet.|Robert_Musil
+l||Wer schrieb „Effi Briest“?|Theodor Fontane|Theodor Storm|Gottfried Keller|Wilhelm Raabe|Der Vater im Roman sagt gern: „Das ist ein weites Feld.“|Effi_Briest
+l||Wer schrieb „Der Schimmelreiter“?|Theodor Storm|Theodor Fontane|Adalbert Stifter|Eduard Mörike|Held ist der Deichgraf Hauke Haien.|Der_Schimmelreiter
+l||Wer schrieb „Emil und die Detektive“?|Erich Kästner|Otfried Preußler|Michael Ende|James Krüss|Kästner sah 1933 zu, wie seine Bücher verbrannt wurden.|Erich_Kästner
+l||Wer schrieb „Die unendliche Geschichte“ und „Momo“?|Michael Ende|Otfried Preußler|Cornelia Funke|Erich Kästner|In „Momo“ stehlen graue Herren den Menschen die Zeit.|Michael_Ende
+l||Wer schrieb „Krabat“ und „Räuber Hotzenplotz“?|Otfried Preußler|Michael Ende|Paul Maar|Janosch|Er war lange Lehrer.|Otfried_Preußler
+l||Wer erfand Pippi Langstrumpf?|Astrid Lindgren|Selma Lagerlöf|Tove Jansson|Enid Blyton|Den Namen dachte sich ihre kranke Tochter Karin aus.|Astrid_Lindgren
+l|s|Wer erfand die Mumins?|Tove Jansson|Astrid Lindgren|Elsa Beskow|Karen Blixen|Die Finnin war auch Malerin und Karikaturistin.|Tove_Jansson
+l||Wer schrieb „Alice im Wunderland“?|Lewis Carroll|J. M. Barrie|Rudyard Kipling|Oscar Wilde|Unter seinem echten Namen Charles Dodgson lehrte er in Oxford Mathematik.|Lewis_Carroll
+l||Wer schrieb „Das Dschungelbuch“?|Rudyard Kipling|Jack London|Mark Twain|Daniel Defoe|Er wurde in Bombay geboren.|Rudyard_Kipling
+l||Wer schrieb „Die Abenteuer des Tom Sawyer“?|Mark Twain|Jack London|Ernest Hemingway|Charles Dickens|Er hieß eigentlich Samuel Langhorne Clemens.|Mark_Twain
+l||Wer schrieb „Der alte Mann und das Meer“?|Ernest Hemingway|John Steinbeck|William Faulkner|Herman Melville|1954 bekam er den Literaturnobelpreis.|Ernest_Hemingway
+l||Wer schrieb „Der große Gatsby“?|F. Scott Fitzgerald|Ernest Hemingway|John Dos Passos|Truman Capote|Zu Lebzeiten war das Buch kein großer Erfolg.|Der_große_Gatsby
+l||Wer schrieb „Früchte des Zorns“ und „Von Mäusen und Menschen“?|John Steinbeck|William Faulkner|Sinclair Lewis|Arthur Miller|Den ersten Entwurf von „Mäuse und Menschen“ fraß sein Hund an.|John_Steinbeck
+l||Wer schrieb „Wer die Nachtigall stört“?|Harper Lee|Toni Morrison|Carson McCullers|Margaret Mitchell|Sie war eine Jugendfreundin von Truman Capote.|Harper_Lee
+l||Wer schrieb „Vom Winde verweht“?|Margaret Mitchell|Harper Lee|Louisa May Alcott|Edith Wharton|Es blieb ihr einziger zu Lebzeiten veröffentlichter Roman.|Margaret_Mitchell
+l|s|Welche Autorin von „Menschenkind“ bekam 1993 als erste Schwarze Frau den Literaturnobelpreis?|Toni Morrison|Maya Angelou|Alice Walker|Zora Neale Hurston|Vorher arbeitete sie als Lektorin.|Toni_Morrison
+l||Wer schrieb „Der Fänger im Roggen“?|J. D. Salinger|Jack Kerouac|Philip Roth|John Updike|Danach zog er sich fast völlig aus der Öffentlichkeit zurück.|J._D._Salinger
+l||Wer schrieb „Fahrenheit 451“, in dem die Feuerwehr Bücher verbrennt?|Ray Bradbury|Philip K. Dick|Isaac Asimov|George Orwell|Der Titel soll die Temperatur nennen, bei der Papier brennt.|Fahrenheit_451
+l|s|Wer schrieb den Roman, aus dem der Film „Blade Runner“ wurde?|Philip K. Dick|William Gibson|Isaac Asimov|Stanisław Lem|Der Titel lautet: „Träumen Androiden von elektrischen Schafen?“|Philip_K._Dick
+l||Wer schrieb „Solaris“?|Stanisław Lem|Arthur C. Clarke|Isaac Asimov|Arkadi Strugazki|Der Pole wurde über 45 Millionen Mal verkauft.|Stanisław_Lem
+l||Wer schrieb „Per Anhalter durch die Galaxis“, wo die Antwort 42 lautet?|Douglas Adams|Terry Pratchett|Neil Gaiman|Roald Dahl|Angefangen hat es als Hörspiel der BBC.|Per_Anhalter_durch_die_Galaxis
+l||Wer schrieb „In 80 Tagen um die Welt“?|Jules Verne|H. G. Wells|Alexandre Dumas|Robert Louis Stevenson|Die Hauptfigur heißt Phileas Fogg.|Jules_Verne
+l||Wer schrieb „Die Zeitmaschine“ und „Der Krieg der Welten“?|H. G. Wells|Jules Verne|Aldous Huxley|Arthur Conan Doyle|Orson Welles machte 1938 daraus ein Hörspiel.|H._G._Wells
+l||Wer schrieb „Die Schatzinsel“?|Robert Louis Stevenson|Daniel Defoe|Jonathan Swift|Joseph Conrad|Von ihm ist auch „Dr. Jekyll und Mr. Hyde“.|Robert_Louis_Stevenson
+l||Wer schrieb „Robinson Crusoe“?|Daniel Defoe|Jonathan Swift|Robert Louis Stevenson|Henry Fielding|Vorbild war wohl der Seemann Alexander Selkirk.|Robinson_Crusoe
+l||Wer schrieb „Gullivers Reisen“?|Jonathan Swift|Daniel Defoe|Laurence Sterne|Lewis Carroll|Gemeint war es als bissige Satire, nicht als Kinderbuch.|Gullivers_Reisen
+l||Wer erfand Sherlock Holmes?|Arthur Conan Doyle|Agatha Christie|Edgar Allan Poe|Gilbert Keith Chesterton|Er ließ ihn sterben und holte ihn nach Protesten zurück.|Arthur_Conan_Doyle
+l||Wer erfand die Ermittler Miss Marple und Hercule Poirot?|Agatha Christie|Dorothy L. Sayers|Arthur Conan Doyle|Patricia Highsmith|1926 verschwand sie selbst für elf Tage.|Agatha_Christie
+l||Wer schrieb „Dracula“?|Bram Stoker|Mary Shelley|Edgar Allan Poe|Oscar Wilde|Der Ire war nie in Transsilvanien.|Bram_Stoker
+l||Wer schrieb „Das Bildnis des Dorian Gray“?|Oscar Wilde|Bram Stoker|George Bernard Shaw|Henry James|Im Roman altert das Bild, nicht der Mann.|Das_Bildnis_des_Dorian_Gray
+l||Wer schrieb „Stolz und Vorurteil“?|Jane Austen|Charlotte Brontë|George Eliot|Virginia Woolf|Zu Lebzeiten erschien kein Buch unter ihrem Namen.|Jane_Austen
+l||Wer schrieb „Jane Eyre“?|Charlotte Brontë|Emily Brontë|Jane Austen|Anne Brontë|Sie veröffentlichte es als „Currer Bell“.|Jane_Eyre
+l||Welche Brontë-Schwester schrieb „Sturmhöhe“?|Emily|Charlotte|Anne|Maria|Es blieb ihr einziger Roman.|Emily_Brontë
+l||Wer schrieb „Mrs Dalloway“ und „Ein Zimmer für sich allein“?|Virginia Woolf|Katherine Mansfield|Jane Austen|Doris Lessing|Mit ihrem Mann führte sie einen eigenen Verlag.|Virginia_Woolf
+l||Wer schrieb „Oliver Twist“?|Charles Dickens|Thomas Hardy|William Thackeray|Mark Twain|Als Kind musste er selbst in einer Fabrik arbeiten.|Charles_Dickens
+l||Wer schrieb „Der Herr der Ringe“?|J. R. R. Tolkien|C. S. Lewis|George R. R. Martin|T. H. White|Er war Professor für Englisch in Oxford und erfand eigene Sprachen.|J._R._R._Tolkien
+l||Wer schrieb „Die Chroniken von Narnia“?|C. S. Lewis|J. R. R. Tolkien|Philip Pullman|Roald Dahl|Er war ein enger Freund von Tolkien.|C._S._Lewis
+l||Wer schrieb „Das Parfum“?|Patrick Süskind|Bernhard Schlink|Daniel Kehlmann|Christoph Ransmayr|Süskind gibt so gut wie nie Interviews.|Das_Parfum
+l||Wer schrieb „Der Vorleser“?|Bernhard Schlink|Patrick Süskind|Siegfried Lenz|Uwe Timm|Schlink war Juraprofessor und Verfassungsrichter in NRW.|Der_Vorleser
+l||Wer schrieb „Die Vermessung der Welt“ über Gauß und Humboldt?|Daniel Kehlmann|Christoph Ransmayr|Patrick Süskind|Juli Zeh|Als das Buch erschien, war er 30.|Die_Vermessung_der_Welt
+l|s|Welche Autorin bekam 2009 den Literaturnobelpreis und schrieb „Atemschaukel“?|Herta Müller|Christa Wolf|Elfriede Jelinek|Ingeborg Bachmann|Sie kommt aus einem deutschen Dorf in Rumänien.|Herta_Müller
+l||Welche Österreicherin schrieb „Die Klavierspielerin“ und bekam 2004 den Literaturnobelpreis?|Elfriede Jelinek|Ingeborg Bachmann|Marlene Haushofer|Herta Müller|Zur Verleihung nach Stockholm reiste sie nicht.|Elfriede_Jelinek
+l|s|Wer schrieb „Kassandra“ und „Der geteilte Himmel“?|Christa Wolf|Anna Seghers|Brigitte Reimann|Monika Maron|Sie lebte und schrieb in der DDR.|Christa_Wolf
+l|s|Wer schrieb „Das siebte Kreuz“?|Anna Seghers|Christa Wolf|Irmgard Keun|Vicki Baum|Der Roman handelt von einer Flucht aus dem KZ.|Das_siebte_Kreuz
+l||Wer schrieb „Der Hauptmann von Köpenick“ als Theaterstück?|Carl Zuckmayer|Gerhart Hauptmann|Bertolt Brecht|Ödön von Horváth|Den falschen Hauptmann Wilhelm Voigt gab es 1906 wirklich.|Carl_Zuckmayer
+l|s|Wer schrieb „Die Weber“ über einen Aufstand in Schlesien?|Gerhart Hauptmann|Carl Zuckmayer|Frank Wedekind|Georg Büchner|Er bekam 1912 den Literaturnobelpreis.|Gerhart_Hauptmann
+l||Wer schrieb „Der zerbrochne Krug“ und „Michael Kohlhaas“?|Heinrich von Kleist|Friedrich Schiller|E. T. A. Hoffmann|Ludwig Tieck|Im Stück ist der Richter selbst der Täter.|Heinrich_von_Kleist
+l||Wer schrieb „Der Sandmann“ und war auch Jurist und Komponist?|E. T. A. Hoffmann|Novalis|Joseph von Eichendorff|Ludwig Tieck|Das A steht für Amadeus, aus Liebe zu Mozart.|E._T._A._Hoffmann
+l|s|Welches Symbol der Romantik geht auf Novalis zurück?|Die blaue Blume|Die rote Rose|Das goldene Vlies|Der schwarze Schwan|Novalis hieß eigentlich Friedrich von Hardenberg.|Blaue_Blume
+l||Wer schrieb „Schuld und Sühne“ und „Der Idiot“?|Fjodor Dostojewski|Leo Tolstoi|Anton Tschechow|Nikolai Gogol|Er war spielsüchtig und schrieb oft unter Zeitdruck.|Fjodor_Michailowitsch_Dostojewski
+l||Wer schrieb „Der Kirschgarten“ und „Die Möwe“?|Anton Tschechow|Maxim Gorki|Iwan Turgenew|Alexander Puschkin|Er war Arzt von Beruf.|Anton_Pawlowitsch_Tschechow
+l|s|Wer schrieb „Die toten Seelen“ und „Der Revisor“?|Nikolai Gogol|Anton Tschechow|Iwan Gontscharow|Michail Bulgakow|Den zweiten Teil verbrannte er kurz vor seinem Tod.|Nikolai_Wassiljewitsch_Gogol
+l||Wer schrieb „Der Meister und Margarita“?|Michail Bulgakow|Boris Pasternak|Maxim Gorki|Alexander Solschenizyn|Der Teufel kommt darin nach Moskau.|Der_Meister_und_Margarita
+l||Wer schrieb „Doktor Schiwago“ und musste den Nobelpreis ablehnen?|Boris Pasternak|Michail Scholochow|Alexander Solschenizyn|Michail Bulgakow|Die Sowjetführung setzte ihn 1958 unter Druck.|Boris_Leonidowitsch_Pasternak
+l||Wer schrieb „Der Archipel Gulag“?|Alexander Solschenizyn|Boris Pasternak|Warlam Schalamow|Wassili Grossman|1974 wurde er aus der Sowjetunion ausgewiesen und kam erst bei Heinrich Böll unter.|Der_Archipel_Gulag
+l||Wer schrieb „Die Elenden“ und „Der Glöckner von Notre-Dame“?|Victor Hugo|Honoré de Balzac|Alexandre Dumas|Émile Zola|Fast 20 Jahre lebte er im Exil.|Victor_Hugo
+l||Wer schrieb „Die drei Musketiere“?|Alexandre Dumas der Ältere|Victor Hugo|Jules Verne|Gustave Flaubert|Seine Großmutter war eine versklavte Frau auf Haiti.|Alexandre_Dumas_der_Ältere
+l||Wer schrieb „Madame Bovary“ und stand dafür vor Gericht?|Gustave Flaubert|Stendhal|Honoré de Balzac|Guy de Maupassant|Er wurde freigesprochen, und das Buch wurde ein Erfolg.|Gustave_Flaubert
+l||Wer schrieb „Auf der Suche nach der verlorenen Zeit“?|Marcel Proust|André Gide|Albert Camus|Paul Valéry|Der Geschmack einer Madeleine weckt darin die Kindheit.|Marcel_Proust
+l||Wer schrieb „Die Pest“ und „Der Fremde“?|Albert Camus|Jean-Paul Sartre|André Malraux|Jean Genet|Er starb 1960 bei einem Autounfall.|Albert_Camus
+l||Wer schrieb die Gedichte „Die Blumen des Bösen“?|Charles Baudelaire|Arthur Rimbaud|Paul Verlaine|Stéphane Mallarmé|Sechs Gedichte wurden 1857 verboten.|Charles_Baudelaire
+l|s|Welcher Dichter hörte mit ungefähr 20 Jahren auf zu schreiben und wurde Händler in Afrika?|Arthur Rimbaud|Paul Verlaine|Charles Baudelaire|Guillaume Apollinaire|Seine Gedichte veränderten trotzdem die moderne Lyrik.|Arthur_Rimbaud
+l||Wer schrieb „Warten auf Godot“?|Samuel Beckett|Eugène Ionesco|Harold Pinter|Jean Genet|Der Ire schrieb das Stück zuerst auf Französisch.|Warten_auf_Godot
+l||Wer schrieb „Nora oder Ein Puppenheim“?|Henrik Ibsen|August Strindberg|Knut Hamsun|Bjørnstjerne Bjørnson|Am Ende verlässt Nora Mann und Kinder, ein Skandal im Jahr 1879.|Henrik_Ibsen
+l||Wer schrieb „Die kleine Meerjungfrau“ und „Das hässliche Entlein“?|Hans Christian Andersen|Die Brüder Grimm|Wilhelm Hauff|Charles Perrault|In Kopenhagen sitzt seine Meerjungfrau am Hafen.|Hans_Christian_Andersen
+l|s|Wer schrieb „Das Dekameron“?|Giovanni Boccaccio|Francesco Petrarca|Dante Alighieri|Torquato Tasso|Zehn junge Leute erzählen sich Geschichten, während in Florenz die Pest wütet.|Decamerone
+l|s|Wer schrieb „Das Geisterhaus“?|Isabel Allende|Gabriela Mistral|Laura Esquivel|Clarice Lispector|Chiles Präsident Salvador Allende war ein Cousin ihres Vaters.|Isabel_Allende
+l|s|Welcher blinde Autor leitete die argentinische Nationalbibliothek?|Jorge Luis Borges|Julio Cortázar|Pablo Neruda|Ernesto Sabato|Er träumte vom Paradies als einer Art Bibliothek.|Jorge_Luis_Borges
+l||Welcher chilenische Dichter bekam 1971 den Literaturnobelpreis?|Pablo Neruda|Octavio Paz|Jorge Luis Borges|Mario Vargas Llosa|Er starb 1973, wenige Tage nach dem Putsch in Chile.|Pablo_Neruda
+l|s|Welcher Autor überlebte einen Mordaufruf von 1989 wegen seines Romans „Die satanischen Verse“?|Salman Rushdie|V. S. Naipaul|Orhan Pamuk|Nagib Mahfuz|2022 wurde er bei einem Messerangriff schwer verletzt.|Salman_Rushdie
+l|s|Welcher Autor aus Istanbul bekam 2006 den Literaturnobelpreis?|Orhan Pamuk|Yaşar Kemal|Nâzım Hikmet|Elif Şafak|Er hat ein echtes „Museum der Unschuld“ zu seinem Roman eingerichtet.|Orhan_Pamuk
+l|s|Welcher indische Dichter bekam 1913 als erster Nichteuropäer den Literaturnobelpreis?|Rabindranath Tagore|Muhammad Iqbal|Salman Rushdie|Premchand|Von ihm stammen die Hymnen von Indien und Bangladesch.|Rabindranath_Tagore
+l|s|Wer schrieb „Kafka am Strand“ und „Naokos Lächeln“?|Haruki Murakami|Yukio Mishima|Kenzaburō Ōe|Kazuo Ishiguro|Früher führte er eine Jazzbar in Tokio.|Haruki_Murakami
+l||Wer schrieb das Epos „Ilias“ der Überlieferung nach?|Homer|Hesiod|Vergil|Sophokles|Es erzählt nur wenige Wochen aus dem zehnjährigen Krieg um Troja.|Ilias
+l||Wer ist im Epos die treue Frau des Odysseus?|Penelope|Helena|Kirke|Klytaimnestra|Nachts trennte sie heimlich auf, was sie tagsüber gewebt hatte.|Penelope
+l||Wer tötete im Mythos die Medusa?|Perseus|Herakles|Theseus|Achill|Er sah sie nur im spiegelnden Schild an.|Perseus
+l||Wer besiegte im Mythos den Minotauros im Labyrinth?|Theseus|Perseus|Herakles|Daidalos|Der Faden der Ariadne führte ihn wieder hinaus.|Theseus
+l|s|Wer schrieb die „Aeneis“?|Vergil|Ovid|Horaz|Homer|Er wollte sie vor seinem Tod verbrennen lassen.|Aeneis
+l|s|Wer schrieb die „Metamorphosen“ und wurde ans Schwarze Meer verbannt?|Ovid|Vergil|Horaz|Catull|Den genauen Grund nennt er selbst nicht.|Ovid
+l|s|Wie heißt das älteste große Epos der Menschheit, aus Mesopotamien?|Gilgamesch-Epos|Ilias|Mahabharata|Edda|Es enthält eine Sintflut-Geschichte.|Gilgamesch-Epos
+l||Wer malte die „Mona Lisa“?|Leonardo da Vinci|Raffael|Michelangelo|Botticelli|Sie hängt im Louvre und ist nur etwa 77 mal 53 Zentimeter groß.|Mona_Lisa
+l||Wer malte „Die Geburt der Venus“?|Sandro Botticelli|Tizian|Raffael|Leonardo da Vinci|Das Bild hängt in den Uffizien in Florenz.|Sandro_Botticelli
+l||Wer malte „Die Nachtwache“?|Rembrandt van Rijn|Jan Vermeer|Frans Hals|Peter Paul Rubens|Eigentlich spielt die Szene am Tag. Der Firnis war nachgedunkelt.|Die_Nachtwache
+l||Wer malte „Das Mädchen mit dem Perlenohrring“?|Jan Vermeer|Rembrandt van Rijn|Frans Hals|Jan Steen|Von ihm sind nur rund 37 Gemälde bekannt.|Das_Mädchen_mit_dem_Perlenohrgehänge
+l||Wer malte den „Wanderer über dem Nebelmeer“?|Caspar David Friedrich|Carl Spitzweg|Philipp Otto Runge|Adolph Menzel|Das Bild hängt in der Hamburger Kunsthalle.|Der_Wanderer_über_dem_Nebelmeer
+l||Wer malte den berühmten „Feldhasen“?|Albrecht Dürer|Lucas Cranach der Ältere|Hans Holbein der Jüngere|Matthias Grünewald|Er malte ihn 1502 mit Aquarell- und Deckfarben.|Feldhase_(Dürer)
+l|s|Wer schuf den Isenheimer Altar?|Matthias Grünewald|Albrecht Dürer|Tilman Riemenschneider|Stefan Lochner|Er steht heute in Colmar im Elsass.|Isenheimer_Altar
+l||Wer malte „Der arme Poet“?|Carl Spitzweg|Caspar David Friedrich|Max Liebermann|Wilhelm Leibl|Er war gelernter Apotheker und brachte sich das Malen selbst bei.|Carl_Spitzweg
+l||Welcher Maler malte rund 250 Bilder von Seerosen?|Claude Monet|Édouard Manet|Paul Cézanne|Pierre-Auguste Renoir|Der Teich lag in seinem eigenen Garten in Giverny.|Claude_Monet
+l||Welches Bild von Claude Monet gab dem Impressionismus seinen Namen?|Impression, Sonnenaufgang|Seerosen|Mohnfeld|Frühstück im Grünen|Ein Kritiker meinte den Namen als Spott.|Impression,_Sonnenaufgang
+l||Wer malte die schmelzenden Uhren?|Salvador Dalí|René Magritte|Joan Miró|Max Ernst|Das Bild heißt „Die Beständigkeit der Erinnerung“.|Salvador_Dalí
+l||Wer malte eine Pfeife und schrieb darunter „Das ist keine Pfeife“, auf Französisch?|René Magritte|Salvador Dalí|Marcel Duchamp|Max Ernst|Gemeint ist: Es ist nur das Bild einer Pfeife.|René_Magritte
+l||Wer malte „Nighthawks“, die nächtliche Bar hinter Glas?|Edward Hopper|Jackson Pollock|Andrew Wyeth|Norman Rockwell|Das Bild hängt in Chicago.|Edward_Hopper
+l||Welcher Künstler machte Suppendosen zu Kunst?|Andy Warhol|Roy Lichtenstein|Jasper Johns|Keith Haring|Sein Studio in New York hieß „The Factory“.|Andy_Warhol
+l||Welcher Maler tropfte und goss Farbe auf liegende Leinwände?|Jackson Pollock|Mark Rothko|Barnett Newman|Willem de Kooning|Man nennt die Technik „Dripping“.|Jackson_Pollock
+l||Welcher Künstler arbeitete mit Fett und Filz und pflanzte in Kassel 7000 Eichen?|Joseph Beuys|Anselm Kiefer|Gerhard Richter|Sigmar Polke|Sein Satz: „Jeder Mensch ist ein Künstler.“|Joseph_Beuys
+l||Welches Künstlerpaar verhüllte 1995 den Reichstag?|Christo und Jeanne-Claude|Gilbert und George|Bernd und Hilla Becher|Marina Abramović und Ulay|Rund fünf Millionen Menschen kamen zum Schauen.|Verhüllter_Reichstag
+l|s|Zu welcher Künstlergruppe gehörten Franz Marc und Wassily Kandinsky?|Der Blaue Reiter|Die Brücke|De Stijl|Die Nabis|Beide liebten Blau. Marc liebte Pferde, Kandinsky Reiter.|Der_Blaue_Reiter
+l||Wer gründete 1919 in Weimar das Bauhaus?|Walter Gropius|Ludwig Mies van der Rohe|Le Corbusier|Peter Behrens|1933 schloss es unter dem Druck der Nazis.|Bauhaus
+l||Welcher Architekt entwarf die Sagrada Família in Barcelona?|Antoni Gaudí|Santiago Calatrava|Le Corbusier|Oscar Niemeyer|Gebaut wird seit 1882.|Antoni_Gaudí
+l|s|Wer schuf die Skulptur „Der Denker“?|Auguste Rodin|Camille Claudel|Aristide Maillol|Constantin Brâncuși|Gedacht war er zuerst als Dante über einem Höllentor.|Auguste_Rodin
+l|s|Welcher Bildhauer machte sehr dünne, lange Figuren?|Alberto Giacometti|Henry Moore|Auguste Rodin|Hans Arp|Er ist auf dem alten Schweizer 100-Franken-Schein zu sehen.|Alberto_Giacometti
+l||Wie heißt der Künstler, der 2018 ein Bild direkt nach der Auktion schreddern ließ?|Banksy|Damien Hirst|Jeff Koons|Ai Weiwei|Das Bild zeigt ein Mädchen mit Ballon. Wer er ist, hat er nie bestätigt.|Banksy
+l||Wer komponierte „Die vier Jahreszeiten“?|Antonio Vivaldi|Johann Sebastian Bach|Georg Friedrich Händel|Arcangelo Corelli|Er war Priester und hieß wegen seiner Haare „der rote Priester“.|Antonio_Vivaldi
+l||Wer komponierte den „Messias“ mit dem Halleluja?|Georg Friedrich Händel|Johann Sebastian Bach|Joseph Haydn|Georg Philipp Telemann|Er wurde in Halle geboren und in London berühmt.|Georg_Friedrich_Händel
+l||Wer komponierte die „Brandenburgischen Konzerte“?|Johann Sebastian Bach|Georg Philipp Telemann|Georg Friedrich Händel|Carl Philipp Emanuel Bach|Er hatte 20 Kinder, viele starben früh.|Johann_Sebastian_Bach
+l||Welcher Komponist schrieb seine 9. Sinfonie fast völlig taub?|Ludwig van Beethoven|Wolfgang Amadeus Mozart|Franz Schubert|Johannes Brahms|Bei der Uraufführung musste man ihn zum Applaus umdrehen.|Ludwig_van_Beethoven
+l||Wer komponierte den „Ring des Nibelungen“?|Richard Wagner|Richard Strauss|Giuseppe Verdi|Carl Maria von Weber|Die vier Opern dauern zusammen rund 16 Stunden.|Der_Ring_des_Nibelungen
+l||Wer komponierte „Aida“ und „La traviata“?|Giuseppe Verdi|Giacomo Puccini|Gioachino Rossini|Vincenzo Bellini|Nach seinem Tod säumten Hunderttausende die Straßen in Mailand.|Giuseppe_Verdi
+l||Wer komponierte „La Bohème“ und „Tosca“?|Giacomo Puccini|Giuseppe Verdi|Ruggero Leoncavallo|Gaetano Donizetti|Seine „Turandot“ blieb unvollendet.|Giacomo_Puccini
+l||Aus welcher Oper stammt die „Habanera“?|Carmen|Aida|Tosca|Fidelio|Georges Bizet starb drei Monate nach der Uraufführung und erlebte den Erfolg nicht.|Carmen
+l||Wer komponierte „Schwanensee“ und den „Nussknacker“?|Pjotr Tschaikowski|Sergei Prokofjew|Igor Strawinsky|Nikolai Rimski-Korsakow|„Schwanensee“ fiel bei der Uraufführung 1877 eher durch.|Pjotr_Iljitsch_Tschaikowski
+l||Wer komponierte den „Boléro“?|Maurice Ravel|Claude Debussy|Camille Saint-Saëns|Erik Satie|Die kleine Trommel schlägt fast durchgehend denselben Rhythmus.|Boléro
+l||Welcher Komponist schrieb über 600 Lieder und starb mit 31 Jahren?|Franz Schubert|Robert Schumann|Felix Mendelssohn Bartholdy|Hugo Wolf|Darunter „Erlkönig“ und die „Winterreise“.|Franz_Schubert
+l||Welche Pianistin und Komponistin war auf dem 100-Mark-Schein?|Clara Schumann|Fanny Hensel|Alma Mahler|Hildegard von Bingen|Sie gab ihr erstes eigenes Konzert mit elf Jahren.|Clara_Schumann
+l||Aus welchem Land kam Frédéric Chopin?|Polen|Ungarn|Russland|Tschechien|Begraben ist er in Paris, sein Herz liegt in Warschau.|Frédéric_Chopin
+l||Wer komponierte „An der schönen blauen Donau“?|Johann Strauss (Sohn)|Franz Lehár|Joseph Haydn|Johann Strauss (Vater)|Es ist fester Teil des Wiener Neujahrskonzerts.|An_der_schönen_blauen_Donau
+l||Wer komponierte „Peter und der Wolf“?|Sergei Prokofjew|Pjotr Tschaikowski|Dmitri Schostakowitsch|Modest Mussorgski|Jede Figur hat ein eigenes Instrument, der Wolf drei Hörner.|Peter_und_der_Wolf
+l||Wer komponierte „Bilder einer Ausstellung“?|Modest Mussorgski|Sergei Rachmaninow|Alexander Borodin|Michail Glinka|Er schrieb es nach dem Tod eines befreundeten Malers.|Bilder_einer_Ausstellung
+l|s|Wer schrieb die Musik zum Musical „West Side Story“?|Leonard Bernstein|George Gershwin|Andrew Lloyd Webber|Stephen Sondheim|Vorlage ist „Romeo und Julia“.|West_Side_Story
+l||Wer schrieb die „Rhapsody in Blue“?|George Gershwin|Leonard Bernstein|Duke Ellington|Aaron Copland|Sie beginnt mit einem Klarinetten-Glissando.|Rhapsody_in_Blue
+l|s|Wer entwickelte die Zwölftontechnik?|Arnold Schönberg|Alban Berg|Gustav Mahler|Paul Hindemith|Er hatte selbst große Angst vor der Zahl 13.|Arnold_Schönberg
+l||Welcher Filmregisseur drehte „Psycho“ und „Die Vögel“?|Alfred Hitchcock|Orson Welles|Stanley Kubrick|Billy Wilder|In fast allen seinen Filmen läuft er kurz selbst durchs Bild.|Alfred_Hitchcock
+l||Wer drehte 1927 den Stummfilm „Metropolis“?|Fritz Lang|Friedrich Wilhelm Murnau|Ernst Lubitsch|Robert Wiene|Er war damals der teuerste deutsche Film.|Metropolis_(Film)
+l|s|Wer drehte „2001: Odyssee im Weltraum“?|Stanley Kubrick|Ridley Scott|Steven Spielberg|George Lucas|Der Bordcomputer heißt HAL 9000.|2001:_Odyssee_im_Weltraum
+m||Haie gab es schon, bevor es Bäume gab.|1|Die ältesten Hai-Funde sind über 400 Millionen Jahre alt, die ersten Bäume kamen etwas später.|Haie
+m||Erdbeeren sind botanisch gesehen Beeren.|0|Es sind Sammelnussfrüchte. Die Nüsschen sind die kleinen gelben Punkte.|Erdbeeren
+m||Lakritz wird aus einer Wurzel gemacht.|1|Aus der Wurzel des Echten Süßholzes.|Lakritz
+m||Die Freiheitsstatue war ein Geschenk aus Frankreich.|1|Der Bildhauer hieß Frédéric-Auguste Bartholdi.|Freiheitsstatue
+m||Seepferdchen-Männchen tragen den Nachwuchs aus.|1|Das Weibchen legt die Eier in seine Bauchtasche.|Seepferdchen
+m||Pinguine leben in freier Natur am Nordpol.|0|Sie leben auf der Südhalbkugel. Am Nordpol leben Eisbären.|Pinguine
+m||Der Polarstern ist der hellste Stern am Nachthimmel.|0|Das ist Sirius. Der Polarstern steht nur fast genau im Norden.|Polarstern
+m||Die Erde ist der Sonne im Januar am nächsten.|1|Die Jahreszeiten kommen von der schrägen Erdachse, nicht vom Abstand.|Apsis_(Astronomie)
+m||Auf dem Mond hat man nur etwa ein Sechstel seines Gewichts.|1|Darum hüpften die Astronauten so leicht.|Mond
+m||Saturn ist der einzige Planet mit Ringen.|0|Auch Jupiter, Uranus und Neptun haben welche, nur viel schwächere.|Planetenring
+m||Rom wurde der Sage nach von Romulus gegründet.|1|Im Jahr 753 v. Chr., nach dem Streit mit seinem Bruder Remus.|Romulus_und_Remus
+m||Vincent van Gogh schnitt sich beide Ohren ab.|0|Nur links, im Dezember 1888 in Arles.|Vincent_van_Gogh
+m||Beethoven wurde in Wien geboren.|0|Er kam 1770 in Bonn zur Welt.|Ludwig_van_Beethoven
+m||Gold rostet nicht.|1|Es ist ein Edelmetall und reagiert kaum mit Luft und Wasser.|Gold
+m||Kaffeebohnen sind die Samen einer Kirsche.|1|Meist stecken zwei Samen in jeder Kaffeekirsche.|Kaffee
+m||Die Ananas wächst auf Bäumen.|0|Sie wächst an einer bodennahen Staude.|Ananas
+m||Erdnüsse sind botanisch gesehen Nüsse.|0|Sie sind Hülsenfrüchte, verwandt mit Bohnen und Erbsen.|Erdnuss
+m||Die Titanic hatte genug Rettungsboote für alle an Bord.|0|Platz war nur für etwa die Hälfte. Nach den alten Regeln war das erlaubt.|Titanic_(Schiff)
+m||Der Hundertjährige Krieg dauerte genau 100 Jahre.|0|Man rechnet von 1337 bis 1453, also 116 Jahre.|Hundertjähriger_Krieg
+m||Die Oktoberrevolution war nach unserem Kalender im November.|1|Russland nutzte damals noch den julianischen Kalender.|Oktoberrevolution
+m||Marie Curie wurde in Frankreich geboren.|0|Sie kam als Maria Skłodowska in Warschau zur Welt. Nach Polen benannte sie das Polonium.|Marie_Curie
+m||Kleopatra war eine Ägypterin aus alter ägyptischer Familie.|0|Die Ptolemäer stammten aus Makedonien.|Kleopatra_VII.
+m||Istanbul ist die Hauptstadt der Türkei.|0|Das ist Ankara, seit 1923.|Ankara
+m||Sydney ist die Hauptstadt von Australien.|0|Canberra wurde extra gebaut, als Kompromiss zwischen Sydney und Melbourne.|Canberra
+m||Russland und die USA sind an der engsten Stelle nur wenige Kilometer voneinander entfernt.|1|Zwischen den Diomedes-Inseln in der Beringstraße sind es rund vier.|Diomedes-Inseln
+m||Der längste Fluss Deutschlands ist die Elbe.|0|Auf deutschem Gebiet hat der Rhein mit rund 865 Kilometern die längste Strecke.|Rhein
+m||Spinnen sind Insekten.|0|Sie haben acht Beine, Insekten sechs.|Spinnentiere
+m||Ein Regenwurm wird zu zwei Würmern, wenn man ihn teilt.|0|Höchstens das vordere Stück überlebt.|Regenwürmer
+m||Koalas sind Bären.|0|Sie sind Beuteltiere, nahe verwandt mit Wombats.|Koala
+m||Fledermäuse sind blind.|0|Alle Arten können sehen, viele nutzen dazu Ultraschall.|Fledermäuse
+m||Der Regenwald am Amazonas liegt zum größten Teil in Brasilien.|1|Es sind rund 60 Prozent.|Amazonas-Regenwald
+m||Der Mond leuchtet nicht selbst.|1|Er wirft nur Sonnenlicht zurück.|Mondlicht
+m||Die Sonne ist ein Stern.|1|Ein mittelgroßer, rund 4,6 Milliarden Jahre alt.|Sonne
+m||Zürich ist die Bundesstadt der Schweiz.|0|Das ist Bern. In der Verfassung steht gar keine Hauptstadt.|Bern
+m||Der Berliner Fernsehturm ist das höchste Bauwerk Deutschlands.|1|Er misst 368 Meter.|Berliner_Fernsehturm
+m||Der Brocken ist der höchste Berg im Harz.|1|Er ist 1.141 Meter hoch.|Brocken
+m||Hummeln können stechen.|1|Die Weibchen haben einen Stachel, sind aber sehr friedlich.|Hummeln
+m||Eisbären haben unter dem weißen Fell eine schwarze Haut.|1|Auch die Nase zeigt es.|Eisbär
+m||Delfine sind Fische.|0|Sie sind Säugetiere und gehören zu den Zahnwalen.|Delfine
+m||Die Pest wurde im Mittelalter durch ein Bakterium ausgelöst.|1|Es heißt Yersinia pestis.|Pest
+m||Antibiotika helfen gegen Viren.|0|Sie wirken nur gegen Bakterien.|Antibiotikum
+m||Die Gebrüder Grimm haben ihre Märchen selbst erfunden.|0|Sie sammelten und überarbeiteten sie.|Grimms_Märchen
+m||Frankenstein heißt im Roman das Monster.|0|So heißt der Forscher. Das Wesen hat keinen Namen.|Frankenstein_(Roman)
+m||Der Satz „Beam me up, Scotty“ fällt genau so in der alten Serie Raumschiff Enterprise.|0|Es gibt nur ähnliche Sätze.|Raumschiff_Enterprise
+m||Johannes Gutenberg hat das Papier erfunden.|0|Papier kommt aus China. Er druckte mit beweglichen Metalllettern.|Papier
+m||Der Dreißigjährige Krieg begann in Prag.|1|Mit dem Fenstersturz von 1618.|Dreißigjähriger_Krieg
+m||Die Null kam über Indien und die arabische Welt nach Europa.|1|Auch unsere Ziffern haben diesen Weg genommen.|Null
+m||Ein Quadrat ist auch ein Rechteck.|1|Alle vier Winkel sind rechte Winkel, mehr braucht ein Rechteck nicht.|Quadrat
+m||Die Zahl 1 ist eine Primzahl.|0|Eine Primzahl hat genau zwei Teiler. Die 1 hat nur einen.|Primzahl
+m||Auf der Nordhalbkugel ist es im Dezember Winter, weil die Erde weiter weg von der Sonne ist.|0|Sie ist dann sogar fast am nächsten. Schuld ist die schräge Achse.|Jahreszeit
+m||Die UNO hat ihren Hauptsitz in New York.|1|Weitere Büros sind in Genf, Wien und Nairobi.|Vereinte_Nationen
+m||Albert Einstein war einmal Angestellter im Patentamt.|1|In Bern, dort schrieb er 1905 seine wichtigsten Arbeiten.|Albert_Einstein
+m||Leonardo da Vinci baute ein Fluggerät, das nachweislich flog.|0|Er zeichnete viele Entwürfe. Ein Flug ist nicht belegt.|Leonardo_da_Vinci
+m||Die Hindenburg war ein Flugzeug.|0|Sie war ein Zeppelin, gefüllt mit Wasserstoff.|LZ_129
+j||Die Osmanen erobern Konstantinopel.|1453|Sultan Mehmed II. war erst 21 Jahre alt.|Eroberung_von_Konstantinopel_(1453)
+j||Michelangelo beginnt mit der Decke der Sixtinischen Kapelle.|1508|Er brauchte vier Jahre und malte im Stehen, nicht im Liegen.|Sixtinische_Kapelle
+j|s|Der große Bauernkrieg erreicht in Deutschland seinen Höhepunkt.|1525|Die Zwölf Artikel von Memmingen gelten als frühe Forderung nach Menschenrechten.|Deutscher_Bauernkrieg
+j||Papst Gregor XIII. führt den neuen Kalender ein.|1582|Auf den 4. Oktober folgte direkt der 15.|Gregorianischer_Kalender
+j||Die spanische Armada scheitert vor England.|1588|Viele Schiffe gingen im Sturm verloren.|Spanische_Armada
+j|s|Giordano Bruno wird in Rom verbrannt.|1600|Erst 2000 nannte die Kirche das ein Unrecht.|Giordano_Bruno
+j|s|Die „Mayflower“ bringt Pilger nach Amerika.|1620|102 Passagiere waren an Bord.|Mayflower
+j||Ein Fenstersturz in Prag löst den Dreißigjährigen Krieg aus.|1618|Die drei Männer überlebten.|Zweiter_Prager_Fenstersturz
+j||Der Große Brand zerstört weite Teile Londons.|1666|Er begann in einer Bäckerei.|Großer_Brand_von_London
+j||Die Osmanen belagern Wien zum zweiten Mal.|1683|Ein Entsatzheer unter dem polnischen König Johann Sobieski rettete die Stadt.|Zweite_Wiener_Türkenbelagerung
+j|s|Johann Sebastian Bach kommt in Eisenach zur Welt.|1685|Händel wurde im selben Jahr geboren.|Johann_Sebastian_Bach
+j|s|Peter der Große gründet St. Petersburg.|1703|Tausende Arbeiter starben in den Sümpfen an der Newa.|Sankt_Petersburg
+j|s|Daniel Defoes „Robinson Crusoe“ erscheint.|1719|Es gilt als einer der ersten englischen Romane.|Robinson_Crusoe
+j||Ein Erdbeben zerstört Lissabon.|1755|Es erschütterte auch den Glauben der Philosophen an die beste aller Welten.|Erdbeben_von_Lissabon_1755
+j||Wolfgang Amadeus Mozart kommt in Salzburg zur Welt.|1756|Mit fünf Jahren komponierte er schon.|Wolfgang_Amadeus_Mozart
+j|s|James Cook erreicht die Ostküste Australiens.|1770|Das Land war seit Zehntausenden Jahren bewohnt.|James_Cook
+j|s|Wilhelm Herschel entdeckt den Planeten Uranus.|1781|Zuerst hielt er ihn für einen Kometen.|Uranus_(Planet)
+j||Mozart stirbt in Wien.|1791|Er war 35 Jahre alt und schrieb gerade am Requiem.|Wolfgang_Amadeus_Mozart
+j|s|Der Louvre öffnet als Museum für alle.|1793|Vorher war er ein Königsschloss.|Louvre
+j||Edward Jenner impft zum ersten Mal gegen Pocken.|1796|Der Junge hieß James Phipps und war acht.|Edward_Jenner
+j||Napoleon krönt sich selbst zum Kaiser.|1804|Der Papst war extra angereist und schaute zu.|Napoleon_Bonaparte
+j|s|Das Heilige Römische Reich Deutscher Nation endet.|1806|Kaiser Franz II. legte die Krone nieder.|Heiliges_Römisches_Reich
+j||Napoleon marschiert nach Russland.|1812|Von über 400.000 Soldaten kam nur ein kleiner Teil zurück.|Russlandfeldzug_1812
+j|s|Der Vulkan Tambora bricht aus und bringt Europa ein „Jahr ohne Sommer“.|1815|Im Regen von 1816 entstand am Genfersee „Frankenstein“.|Tambora
+j||Mary Shelleys „Frankenstein“ erscheint.|1818|Zuerst ohne ihren Namen.|Frankenstein_(Roman)
+j|s|Die Brüder Grimm und fünf Kollegen verlieren als „Göttinger Sieben“ ihre Stellen.|1837|Sie hatten gegen den Bruch der Verfassung protestiert.|Göttinger_Sieben
+j||Heinrich Hoffmann lässt den „Struwwelpeter“ drucken.|1845|Der Arzt fand im Laden kein gutes Buch für seinen Sohn und zeichnete selbst eins.|Struwwelpeter
+j||Marx und Engels veröffentlichen das „Kommunistische Manifest“.|1848|Erster Satz: „Ein Gespenst geht um in Europa.“|Manifest_der_Kommunistischen_Partei
+j|s|In London findet die erste Weltausstellung statt.|1851|Im Kristallpalast aus Glas und Eisen.|Great_Exhibition
+j|s|Flauberts „Madame Bovary“ erscheint nach einem Prozess als Buch.|1857|Der Prozess machte es erst richtig bekannt.|Madame_Bovary
+j|s|Der Amerikanische Bürgerkrieg beginnt.|1861|Über 600.000 Soldaten starben.|Sezessionskrieg
+j||Henry Dunant und andere gründen das Rote Kreuz.|1863|Das Zeichen ist die umgedrehte Schweizer Fahne.|Internationale_Rotkreuz-_und_Rothalbmond-Bewegung
+j||In London fährt die erste U-Bahn der Welt.|1863|Gezogen von Dampfloks.|London_Underground
+j|s|Wilhelm Buschs „Max und Moritz“ erscheint.|1865|Ein Verleger hatte die Geschichte vorher abgelehnt.|Max_und_Moritz
+j||Der Sueskanal wird eröffnet.|1869|Der Bau dauerte zehn Jahre.|Suezkanal
+j||In Versailles wird das Deutsche Kaiserreich ausgerufen.|1871|Der Deutsch-Französische Krieg lief noch.|Deutsche_Reichsgründung
+j|s|In Bayreuth finden die ersten Festspiele statt.|1876|Gespielt wurde Wagners „Ring“.|Bayreuther_Festspiele
+j||Der Kölner Dom wird fertig.|1880|Baubeginn war 1248.|Kölner_Dom
+j|s|Der Vulkan Krakatau explodiert.|1883|Der Knall war noch in fast 5.000 Kilometern Entfernung zu hören.|Krakatau
+j||Carl Benz meldet sein Motorfahrzeug zum Patent an.|1886|Die Nummer war 37435.|Benz_Patent-Motorwagen_Nummer_1
+j||Die Freiheitsstatue in New York wird eingeweiht.|1886|Sie war ein Geschenk aus Frankreich.|Freiheitsstatue
+j|s|Vincent van Gogh stirbt in Auvers.|1890|Er wurde nur 37 Jahre alt.|Vincent_van_Gogh
+j||Neuseeland führt als erstes Land das Frauenwahlrecht ein.|1893|Kate Sheppard hatte fast 32.000 Unterschriften gesammelt.|Frauenwahlrecht
+j||Wilhelm Conrad Röntgen entdeckt die X-Strahlen.|1895|Eines der ersten Bilder zeigt die Hand seiner Frau.|Wilhelm_Conrad_Röntgen
+j||In Athen finden die ersten Olympischen Spiele der Neuzeit statt.|1896|Frauen durften noch nicht mitmachen.|Olympische_Sommerspiele_1896
+j|s|Kaiserin Elisabeth, „Sisi“, wird in Genf ermordet.|1898|Der Täter stach mit einer Feile zu.|Elisabeth_von_Österreich-Ungarn
+j||Die ersten Nobelpreise werden verliehen.|1901|Röntgen bekam den für Physik.|Nobelpreis
+j|s|Die erste Tour de France startet.|1903|Eine Zeitung wollte damit mehr Exemplare verkaufen.|Tour_de_France
+j||Ein Erdbeben und Feuer zerstören San Francisco.|1906|Rund 3.000 Menschen starben.|Erdbeben_von_San_Francisco_1906
+j|s|Roald Amundsen erreicht als Erster den Südpol.|1911|Robert Scott kam fünf Wochen später an und starb auf dem Rückweg.|Roald_Amundsen
+j||Die Titanic sinkt.|1912|Rund 1.500 Menschen starben.|Titanic_(Schiff)
+j||Der Erste Weltkrieg beginnt.|1914|Auslöser war das Attentat von Sarajevo.|Erster_Weltkrieg
+j||Die Oktoberrevolution bringt in Russland die Bolschewiki an die Macht.|1917|Nach unserem Kalender war es November.|Oktoberrevolution
+j||Der Erste Weltkrieg endet mit dem Waffenstillstand von Compiègne.|1918|Unterschrieben wurde in einem Eisenbahnwagen.|Waffenstillstand_von_Compiègne_(1918)
+j||Walter Gropius gründet das Bauhaus.|1919|Es bestand nur 14 Jahre.|Bauhaus
+j||Der Vertrag von Versailles wird unterschrieben.|1919|Deutschland musste ihn annehmen, ohne mitzuverhandeln.|Friedensvertrag_von_Versailles
+j|s|Franz Kafka stirbt bei Wien.|1924|Er litt an Tuberkulose und wurde 40.|Franz_Kafka
+j||Charles Lindbergh fliegt allein über den Atlantik.|1927|33 Stunden ohne Schlaf.|Charles_Lindbergh
+j||Alexander Fleming entdeckt Penicillin.|1928|Als Medizin gab es das erst in den 1940ern.|Alexander_Fleming
+j|s|Die erste Fußball-Weltmeisterschaft findet in Uruguay statt.|1930|Uruguay gewann zu Hause.|Fußball-Weltmeisterschaft_1930
+j|s|Der Zwergplanet Pluto wird entdeckt.|1930|Den Namen schlug ein elfjähriges Mädchen vor.|Pluto
+j||Adolf Hitler wird Reichskanzler.|1933|Paul von Hindenburg ernannte ihn am 30. Januar.|Adolf_Hitler
+j||Jesse Owens gewinnt in Berlin vier olympische Goldmedaillen.|1936|Der Deutsche Luz Long freundete sich mit ihm an.|Jesse_Owens
+j||Otto Hahn und Fritz Straßmann spalten in Berlin den Atomkern.|1938|Die Erklärung lieferten Lise Meitner und Otto Frisch.|Otto_Hahn
+j||Die Novemberpogrome: In Deutschland brennen die Synagogen.|1938|Feuerwehren sollten nur die Nachbarhäuser schützen.|Novemberpogrome_1938
+j||Der Zweite Weltkrieg beginnt mit dem Überfall auf Polen.|1939|Am 1. September.|Zweiter_Weltkrieg
+j|s|„Citizen Kane“ von Orson Welles kommt ins Kino.|1941|Welles war erst 25.|Citizen_Kane
+j||Sophie Scholl wird in München hingerichtet.|1943|Sie war 21 Jahre alt.|Sophie_Scholl
+j||Die Alliierten landen in der Normandie.|1944|Der 6. Juni heißt D-Day.|Operation_Overlord
+j||Die Atombombe zerstört Hiroshima.|1945|Zehntausende starben sofort.|Atombombenabwürfe_auf_Hiroshima_und_Nagasaki
+j||Die Vereinten Nationen werden gegründet.|1945|51 Staaten waren von Anfang an dabei.|Vereinte_Nationen
+j||Indien wird unabhängig.|1947|Gleichzeitig entstand Pakistan.|Unabhängigkeitstag_(Indien)
+j||Die Allgemeine Erklärung der Menschenrechte wird verkündet.|1948|Eleanor Roosevelt leitete die Kommission.|Allgemeine_Erklärung_der_Menschenrechte
+j||Das Grundgesetz tritt in Kraft, die Bundesrepublik entsteht.|1949|Im selben Jahr wurde die DDR gegründet.|Grundgesetz_für_die_Bundesrepublik_Deutschland
+j||Watson und Crick beschreiben die Doppelhelix der DNA.|1953|Der Artikel war nur gut eine Seite lang.|Desoxyribonukleinsäure
+j||Edmund Hillary und Tenzing Norgay stehen als Erste auf dem Mount Everest.|1953|Oben hinterließ Tenzing Süßigkeiten als Opfer.|Edmund_Hillary
+j||„Das Wunder von Bern“: Deutschland wird zum ersten Mal Fußball-Weltmeister.|1954|3:2 gegen Ungarn, nach 0:2.|Fußball-Weltmeisterschaft_1954
+j||Rosa Parks bleibt im Bus sitzen.|1955|Der Boykott danach dauerte 381 Tage.|Rosa_Parks
+j||Die Sowjetunion schickt Sputnik ins All.|1957|Er piepte 21 Tage lang.|Sputnik_1
+j||Juri Gagarin fliegt als erster Mensch ins All.|1961|Der Flug dauerte 108 Minuten.|Juri_Alexejewitsch_Gagarin
+j||Die Berliner Mauer wird gebaut.|1961|Zwei Monate vorher sagte Ulbricht, niemand habe die Absicht.|Berliner_Mauer
+j||John F. Kennedy wird in Dallas erschossen.|1963|Im Juni war er noch in Berlin gewesen.|John_F._Kennedy
+j||Nelson Mandela wird zu lebenslanger Haft verurteilt.|1964|27 Jahre saß er insgesamt.|Nelson_Mandela
+j|s|Das erste Farbfernsehen startet in der Bundesrepublik.|1967|Willy Brandt drückte auf einen Knopf, der gar nicht angeschlossen war.|Farbfernsehen
+j||Martin Luther King wird ermordet.|1968|Er wurde 39 Jahre alt.|Martin_Luther_King
+j||Sowjetische Panzer beenden den Prager Frühling.|1968|In der Nacht zum 21. August.|Prager_Frühling
+j||Das Festival in Woodstock.|1969|Rund 400.000 Menschen kamen auf eine Wiese.|Woodstock-Festival
+j||Olympia-Attentat in München.|1972|Elf israelische Geiseln starben.|Münchner_Olympia-Attentat
+j||Salvador Allende wird in Chile gestürzt.|1973|Danach herrschte Pinochet 17 Jahre.|Putsch_in_Chile_1973
+j||Der Vietnamkrieg endet mit dem Fall von Saigon.|1975|Hubschrauber flogen die Letzten von den Dächern.|Vietnamkrieg
+j|s|Die Terrakotta-Armee wird von Bauern entdeckt.|1974|Sie gruben eigentlich einen Brunnen.|Mausoleum_Qin_Shihuangdis
+j||Das erste Retortenbaby kommt zur Welt: Louise Brown.|1978|Der Arzt Robert Edwards bekam dafür 2010 den Nobelpreis.|Louise_Brown
+j|s|Die Pocken gelten weltweit als ausgerottet.|1980|Es ist die erste Krankheit, die der Mensch besiegt hat.|Pocken
+j||John Lennon wird in New York erschossen.|1980|Am 8. Dezember vor seinem Haus.|John_Lennon
+j|s|Das angebliche Tagebuch Hitlers im „Stern“ fliegt als Fälschung auf.|1983|Der Fälscher hieß Konrad Kujau.|Hitler-Tagebücher
+j||Die Raumfähre Challenger zerbricht nach dem Start.|1986|73 Sekunden nach dem Abheben.|STS-51-L
+j||Nelson Mandela kommt frei.|1990|Vier Jahre später war er Präsident.|Nelson_Mandela
+j||Nelson Mandela wird Präsident von Südafrika.|1994|Es waren die ersten Wahlen für alle.|Nelson_Mandela
+j||Christo und Jeanne-Claude verhüllen den Reichstag.|1995|Über 20 Jahre hatten sie dafür gekämpft.|Verhüllter_Reichstag
+j||Prinzessin Diana stirbt in Paris.|1997|Sie wurde 36 Jahre alt.|Diana,_Princess_of_Wales
+j||Der erste Band von „Harry Potter“ erscheint.|1997|Zwölf Verlage sollen ihn abgelehnt haben.|Harry_Potter
+j||Der Euro kommt als Bargeld.|2002|In zwölf Ländern auf einmal.|Euro
+j||Die Anschläge auf das World Trade Center.|2001|Fast 3.000 Menschen starben.|Terroranschläge_am_11._September_2001
+j||Wikipedia geht online.|2001|Die deutsche Ausgabe folgte zwei Monate später.|Wikipedia
+j||Facebook startet an der Universität Harvard.|2004|Mark Zuckerberg war 19.|Facebook
+j||Angela Merkel wird zum ersten Mal Bundeskanzlerin.|2005|Sie blieb 16 Jahre.|Angela_Merkel
+j||Barack Obama wird zum Präsidenten der USA gewählt.|2008|Im Januar danach trat er das Amt an.|Barack_Obama
+j|s|Usain Bolt läuft 100 Meter in 9,58 Sekunden.|2009|Im Berliner Olympiastadion.|Usain_Bolt
+j||Die Reaktorkatastrophe von Fukushima.|2011|Deutschland beschloss danach den Atomausstieg.|Nuklearkatastrophe_von_Fukushima
+j|s|Am CERN wird das Higgs-Teilchen gemeldet.|2012|Peter Higgs hatte es 1964 vorhergesagt.|Higgs-Boson
+j||Deutschland gewinnt in Rio die Fußball-WM.|2014|Mario Götze traf in der 113. Minute.|Fußball-Weltmeisterschaft_2014
