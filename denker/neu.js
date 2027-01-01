@@ -2,7 +2,7 @@
 (()=>{const hub=!!document.getElementById('l')&&typeof SPIELE!=='undefined',app=navigator.standalone||matchMedia('(display-mode:standalone),(display-mode:fullscreen)').matches,meta=document.querySelector('meta[name=stand]')?.content;
 const hol=async u=>{const r=await fetch(u,{cache:'reload'});if(!r.ok)throw r.status;return r.text()};
 /* Seite, ihre Skripte und Daten frisch holen, am Browser-Speicher vorbei */
-async function seite(b){const h=await hol(b),L=[...h.matchAll(/<script src="([\w.-]+\.js)"/g)].map(m=>m[1]);if(b.includes('denker'))L.push('fragen.json','logo.svg');if(b.includes('hit'))L.push('songs.json');await Promise.all(L.map(f=>hol(new URL(f,new URL(b,location.href)))))}
+async function seite(b){const h=await hol(b),L=[...h.matchAll(/<script src="([\w.-]+\.js)"/g)].map(m=>m[1]);if(b.includes('denker'))L.push('fragen.json','logo.svg');if(!/hit|denker/.test(b))L.push('logo.svg');if(b.includes('hit'))L.push('songs.json');await Promise.all(L.map(f=>hol(new URL(f,new URL(b,location.href)))))}
 let laeuft=false;
 async function los(){if(laeuft)return;laeuft=true;try{await seite(location.pathname);if(hub)await Promise.all(SPIELE.map(s=>seite(new URL(s.o,location.href).pathname)));navigator.serviceWorker?.getRegistration().then(r=>r?.update()).catch(()=>{});location.reload();return true}catch(e){laeuft=false;return false}}
 window.aktualisieren=los;

@@ -14,9 +14,9 @@ Musik-Partyspiel: Lied hören, Jahr, Interpret und Titel raten, Punkte sammeln.
 
 Die Schriften liegen auf der Webseite unter `/fonts/`.
 
-# HustleBro Denker-Quiz
+# Spielefabrik Denker-Quiz
 
-Alle neuen Spiele heißen „HustleBro“ plus Spielname. `hustlebro/` ist die Startseite der Serie (morningshow2grow.eu/hustlebro).
+Alle neuen Spiele heißen „Spielefabrik“ plus Spielname. `hustlebro/` ist die Startseite der Serie (morningshow2grow.eu/hustlebro).
 
 Quiz allein oder gegen Freunde: Zitate, Denker, Geschichte, Wissen, Mythen, Jahre schätzen. Läuft unter morningshow2grow.eu/denker.
 
@@ -26,6 +26,6 @@ Quiz allein oder gegen Freunde: Zitate, Denker, Geschichte, Wissen, Mythen, Jahr
 - Test: `node tests/denker.js 1` (Ablauf) und `node tests/denker.js 2` (jede Frage einmal).
 - `denker/duell.js`: Modus gegen Freunde (Raum, Joker, Sonderfragen, ewige Rangliste). Verbindung über PeerJS wie beim Hit-Jahrgang. Test: `node tests/duell.js`.
 - `denker/zug.js`: Abwechselnd spielen, ohne gleichzeitig online zu sein. Der Spielstand steckt im Link. Test: `node tests/zug.js`.
-- `bau/logo.py`: zeichnet das HustleBro-Logo (braucht fonttools und brotli).
+- `bau/logo.py`: zeichnet das Spielefabrik-Logo (braucht fonttools und brotli).
 - `hustlebro/`: App mit Menü für alle Spiele, neue Spiele in `spiele.js` eintragen. `bau/app.py` baut alles in die Website, Test: `node tests/app.js WEBSITE-ORDNER`.
 - `denker/post.js`: verschlüsselte Züge und Push über ntfy.sh, `denker/geraet.js`: App und Browser verbinden, Kontakte. Tests: `node tests/post.js ORDNER`, `node tests/geraet.js ORDNER` (ntfy ist dort nachgebaut).
