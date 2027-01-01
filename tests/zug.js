@@ -1,0 +1,29 @@
+/* Abwechselnd spielen: zwei Handys geben den Spielstand nur per Link weiter. node tests/zug.js */
+const R=require('path').join(__dirname,'..'),{chromium}=require('playwright'),fs=require('fs'),http=require('http'),bad=[],er=[];
+http.createServer((q,r)=>{let u=q.url.split('?')[0].replace(/\/$/,'/index.html');fs.readFile(u.startsWith('/fonts/')?R+'/../morningshow2grow-links'+u:R+u,(e,d)=>{r.writeHead(e?404:200,{'content-type':u.endsWith('html')?'text/html':u.endsWith('js')?'text/javascript':'application/octet-stream'});r.end(d)})}).listen(9340);
+(async()=>{const b=await chromium.launch(),U='http://localhost:9340/denker/';
+const mk=async(w,h)=>{const c=await b.newContext({viewport:{width:w,height:h},serviceWorkers:'block'});await c.addInitScript(()=>{delete Navigator.prototype.share;if(navigator.clipboard)navigator.clipboard.writeText=async t=>{window.clip=t}});const p=await c.newPage();p.setDefaultTimeout(8000);p.on('pageerror',e=>er.push(e.message));return p};
+const breit=async(p,w)=>{if(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1||[...document.querySelectorAll('main *:not(.disc):not(.vh)')].some(e=>e.scrollWidth>e.clientWidth+2&&getComputedStyle(e).display!=='inline')))bad.push('zu breit: '+w)};
+const A=await mk(390,844),M=await mk(320,568);await A.goto(U);await A.click('main [data-v=freunde]');await A.click('[data-z=neu]');await A.waitForSelector('text=Gib zuerst deinen Namen');await A.fill('#nm','Leo');await A.click('[data-z=neu]');
+const zug=async(p,ok,foto)=>{await p.click('[data-z=los]');for(let n=0;n<5;n++){await p.waitForSelector('#zb');await breit(p,'Frage');if(foto&&!n)await p.screenshot({path:foto+'1.shot.png'});const f=await p.evaluate(()=>{const{f}=zAkt();return{k:f.k,j:f.j}});await p.waitForFunction(()=>Date.now()>Z.pl.st);
+ if(f.k==='j'){await p.evaluate(y=>zY(y),ok(n)?f.j:f.j>1750?f.j-150:f.j+150);await p.click('[data-z=jahr]')}else await p.click(ok(n)?'[data-zx="0"]':'[data-zx="1"]');await p.waitForSelector('[data-z=weiter]');if(!new RegExp(ok(n)?'Richtig!':'Leider').test(await p.innerText('.er h2')))bad.push(['Antwort',n]);await breit(p,'Antwort');if(foto&&n===1)await p.screenshot({path:foto+'2.shot.png',fullPage:true});await p.click('[data-z=weiter]')}};
+const link=async p=>{await p.click('[data-z=teil]');const t=await p.evaluate(()=>clip);return t.match(/http\S+/)[0]};
+await A.screenshot({path:'zu0.shot.png',fullPage:true});await breit(A,'Thema');await A.click('[data-zt=mix]');await zug(A,n=>n!==2,'zu');await A.waitForSelector('text=Herausforderung schicken');const l1=await link(A);console.log('Link',l1.length);
+if(/"o":1/.test(JSON.stringify(await A.evaluate(()=>Z.g.r[0].q.map(i=>({o:B[i].o}))))))bad.push('Redaktionsfrage');
+await M.goto(l1);await M.waitForSelector('text=Leo fordert dich heraus');await breit(M,'Einladung');await M.screenshot({path:'zu3.shot.png'});await M.fill('#nm','Mia');await M.click('[data-z=ja]');if(/\b\d\d\b/.test(await M.innerText('main h2')))bad.push('verrät');
+/* Mitten im Zug neu laden: Frage ist noch da, die Uhr lief weiter */
+await M.click('[data-z=los]');await M.waitForSelector('#zb');const st=await M.evaluate(()=>Z.pl.st);await M.reload();await M.click('nav [data-v=freunde]');await M.click('[data-zo]');await M.waitForSelector('#zb');if(await M.evaluate(()=>Z.pl.st)!==st)bad.push('Uhr neu');await M.evaluate(()=>{Z.pl.st-=90000});await M.waitForSelector('text=Zeit abgelaufen');await M.click('[data-z=weiter]');
+for(let n=1;n<5;n++){await M.waitForSelector('#zb');await M.waitForFunction(()=>Date.now()>Z.pl.st);await M.evaluate(()=>zWahl(zAkt().f.k==='j'?zAkt().f.j:0));await M.click('[data-z=weiter]')}
+/* Mia sucht Runde 2 aus */
+await M.waitForSelector('text=Such das nächste Thema aus');await breit(M,'Thema 2');await M.click('[data-zt] >> nth=0');const l2=await link(M);await breit(M,'Warten');await M.screenshot({path:'zu4.shot.png',fullPage:true});
+/* Alter Link ändert nichts, neuer wird in der App eingefügt */
+await M.goto('about:blank');await M.goto(l1);await M.waitForSelector('text=Mia, du bist').catch(()=>{});if(await M.evaluate(()=>zuege(Z.g))!==2)bad.push('alter Link überschreibt');
+await A.click('nav [data-v=freunde]');await A.click('[data-z=neu]');await A.waitForSelector('[data-zt]');await A.click('nav [data-v=freunde]');await A.fill('#cd','Leo, du bist dran! '+l2);await A.click('[data-f=code]');await A.waitForSelector('text=Du bist dran!');await A.click('nav [data-v=freunde]');await A.screenshot({path:'zu5.shot.png',fullPage:true});await breit(A,'Liste');if(!/Freunde \(2\)/.test(await A.innerText('nav')))bad.push('Zähler');
+await A.click('[data-zo]:has-text("Mia")');await zug(A,()=>true);const l3=await link(A);
+/* Mia öffnet den Link in einem anderen Browser */
+const M2=await mk(390,844);await M2.goto(l3);await M2.waitForSelector('text=Bist du Mia?');await M2.click('[data-z=ja]');await zug(M2,n=>n>2);const l4=await link(M2);
+await A.goto('about:blank');await A.goto(l4);await A.waitForSelector('text=Such das nächste Thema aus');await A.click('[data-zt] >> nth=1');await zug(A,()=>true);const l5=await link(A);await M.goto('about:blank');await M.goto(l5);await zug(M,()=>true);await M.waitForSelector('text=Endstand');const l6=await link(M);await A.goto('about:blank');await A.goto(l6);await A.waitForSelector('text=Endstand');await breit(A,'Ende');await A.screenshot({path:'zu6.shot.png',fullPage:true});
+const g=await Promise.all([A,M].map(p=>p.evaluate(()=>JSON.stringify(S.games.map(g=>g.r)))));if(g[0]!==g[1]||JSON.parse(g[0]).length!==1)bad.push(['Rangliste',g]);
+/* Kaputte Links */
+for(const x of['#z=abc',l6.slice(l6.indexOf('#'),-9)]){await A.goto('about:blank');await A.goto(U+x);await A.waitForSelector('text=Der Link ist nicht vollständig')}
+if(l5.length>1800)bad.push('Link zu lang');console.log('Link am Ende',l6.length,g[0],{bad,er});process.exit(bad.length||er.length?1:0)})().catch(e=>{console.log(e,bad,er);process.exit(1)});

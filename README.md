@@ -14,7 +14,9 @@ Musik-Partyspiel: Lied hören, Jahr, Interpret und Titel raten, Punkte sammeln.
 
 Die Schriften liegen auf der Webseite unter `/fonts/`.
 
-# Denker-Quiz
+# KiLeo Denker-Quiz
+
+Alle neuen Spiele heißen „KiLeo“ plus Spielname. `kileo/` ist die Startseite der Serie (morningshow2grow.eu/kileo).
 
 Quiz allein oder gegen Freunde: Zitate, Denker, Geschichte, Wissen, Mythen, Jahre schätzen. Läuft unter morningshow2grow.eu/denker.
 
@@ -23,3 +25,4 @@ Quiz allein oder gegen Freunde: Zitate, Denker, Geschichte, Wissen, Mythen, Jahr
 - `bau/fragen.py`: die übrigen Fragen mit Erklärung und Quelle. Nach Änderungen ausführen, es schreibt `denker/fragen.json`. Zahlen als Quelle stehen in `bau/quellen.json`.
 - Test: `node tests/denker.js 1` (Ablauf) und `node tests/denker.js 2` (jede Frage einmal).
 - `denker/duell.js`: Modus gegen Freunde (Raum, Joker, Sonderfragen, ewige Rangliste). Verbindung über PeerJS wie beim Hit-Jahrgang. Test: `node tests/duell.js`.
+- `denker/zug.js`: Abwechselnd spielen, ohne gleichzeitig online zu sein. Der Spielstand steckt im Link. Test: `node tests/zug.js`.
