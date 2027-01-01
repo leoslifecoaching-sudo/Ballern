@@ -5,7 +5,7 @@ Musik-Partyspiel: Lied hören, Jahr, Interpret und Titel raten, Punkte sammeln.
 
 - `hit/`: Fertige Webversion mit QR-Code. Sie läuft unter morningshow2grow.eu/hit. Zum Veröffentlichen den Ordner in das Projekt der Webseite kopieren.
 - `hit/index.html`: direkt bearbeiten. `bau/app.py` übersetzt es für ältere Fernseher-Browser (braucht `npm install`).
-- Spielarten: nur Handys (`#host`, läuft von allein), großer Bildschirm (`#TV`, kurz morningshow2grow.eu/tv), Anzeige eines laufenden Spiels (`#TV` plus Code). Test: `node tests/qr-modi.js WEBSITE-ORDNER`.
+- Spielarten: nur Handys (`#host`, läuft von allein), großer Bildschirm (`#TV`, kurz morningshow2grow.eu/tv), Anzeige eines laufenden Spiels (`#TV` plus Code), Handy hat den QR-Code vom Fernseher gescannt (`#ZU` plus Code). Test: `node tests/qr-modi.js WEBSITE-ORDNER`.
 - `bau/laender.txt`: Herkunftsländer. `bau/laender.py` trägt sie in `hit/songs.json` ein, nach jedem Lauf von `katalog/final.py` ausführen.
 - `bau/hinweise.txt`: Ereignisse je Jahr für die Hinweise im Spiel, mit `|` getrennt.
 - `claude-version/`: Erste Version als Claude-Artifact, ein Handy geht herum. `build.py` setzt die Lieder in `page.html` ein, `ids.py` sucht die YouTube-Links.
