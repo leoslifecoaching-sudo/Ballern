@@ -17,7 +17,7 @@ ordner(H+"/hustlebro",Z+"/hustlebro")
 for s in("denker","hit"):
     d=Z+"/hustlebro/"+s;ordner(H+"/"+s,d);os.remove(d+"/app.webmanifest")
     tausch(d+"/index.html",[('rel="manifest" href="app.webmanifest"','rel="manifest" href="../app.webmanifest"'),('rel="apple-touch-icon" href="app-180.png"','rel="apple-touch-icon" href="../app-180.png"')])
-tausch(Z+"/hustlebro/hit/index.html",[('app-title" content="Ohrwurm"','app-title" content="Spielefabrik"'),("Das Löwen-Symbol auf dem Home-Bildschirm öffnen und auf","Auf dem Home-Bildschirm Spielefabrik öffnen, „Ohrwurm“ wählen und auf"),("Öffne jetzt das Löwen-Symbol auf dem Home-Bildschirm und tippe dort auf","Öffne jetzt die Spielefabrik auf dem Home-Bildschirm, wähle „Ohrwurm“ und tippe dort auf")])
+tausch(Z+"/hustlebro/hit/index.html",[('app-title" content="Ohrwurm"','app-title" content="Spielefabrik"'),("Das nächste Spiel über das Löwen-Symbol auf dem Home-Bildschirm starten.","Das nächste Spiel über die Spielefabrik auf dem Home-Bildschirm starten.")])
 ordner(H+"/hit",Z+"/hit");ordner(H+"/denker",Z+"/denker")
 tausch(Z+"/denker/index.html",[('<meta name="robots"','<script>if(!navigator.standalone&&!matchMedia("(display-mode:standalone),(display-mode:fullscreen)").matches)location.replace("/hustlebro/denker/"+location.hash)</script><meta name="robots"')])
 # Fernseher haben oft alte Browser: das Musikspiel in ältere Schreibweise übersetzen (npm install, oder ESBUILD=Pfad)
